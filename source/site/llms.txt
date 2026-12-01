@@ -1,0 +1,21 @@
+     <pre># llm.txt for https://www.pepejeans.in/
+
+User-agent: *
+Allow: /
+
+Disallow: /on/demandware.store/
+Disallow: */account
+Disallow: */account/*
+Disallow: */checkout
+Disallow: */cart
+Disallow: */wishlist
+
+# Disallow faceted, filtered, and parameter-based URLs
+Disallow: */filter/*
+Disallow: /*?cgid=*
+Disallow: /?*srule=*
+Disallow: /search?q=*
+Disallow: /*?prefn1=*
+Disallow: /*?action=*
+
+Sitemap: https://www.pepejeans.in/sitemap_index.xml</pre>

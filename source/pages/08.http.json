@@ -1,0 +1,54 @@
+{
+  "n": "08",
+  "page_type": "pdp",
+  "category": "shirt",
+  "requested_url": "https://www.pepejeans.in/men-yellow-checks-full-sleeves-shirt/8905875714699.html",
+  "final_url": "https://www.pepejeans.in/men-yellow-checks-full-sleeves-shirt/8905875714699.html",
+  "rendered_final_url": "https://www.pepejeans.in/men-yellow-checks-full-sleeves-shirt/8905875714699.html",
+  "status_code": 200,
+  "rendered_status_code": 200,
+  "redirects": [],
+  "headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "no-cache, no-store, must-revalidate",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a63093c7bb3a22a8-DEL",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-security-policy": "frame-ancestors 'self' https://*.nitrocommerce.ai https://fp.nitrocommerce.io https://t.makehook.ws;",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://*.nitrocommerce.ai 'https://checkout.shopflo.co' https://js.boxx.ai https://p.cquotient.com https://connect.facebook.net https://www.google-analytics.com https://unpkg.com https://www.googletagmanager.com https://cdn.cquotient.com https://code.jquery.com https://*.gokwik.co https://*.netcoresmartech.com https://*.shopflo.com https://swopstore.com https://cdn.moengage.com https://app-cdn.moengage.com 'unsafe-inline' 'unsafe-eval'; script-src-elem 'self' https://*.nitrocommerce.ai https://checkout.shopflo.co https://js.boxx.ai https://p.cquotient.com https://connect.facebook.net https://www.google-analytics.com https://unpkg.com https://www.googletagmanager.com https://cdn.cquotient.com https://code.jquery.com https://*.gokwik.co https://*.netcoresmartech.com https://*.shopflo.com https://swopstore.com https://cdn.moengage.com https://app-cdn.moengage.com 'unsafe-inline'; style-src 'self' https://unpkg.com https://fonts.googleapis.com https://cdn.moengage.com https://app-cdn.moengage.com https://fonts.bunny.net 'unsafe-inline'; img-src 'self' https://*.nitrocommerce.ai https://t.makehook.ws https://www.facebook.com https://www.google.com https://www.google-analytics.com https://*.shopflo.com https://*.gokwik.co https://d1pdzcnm6xgxlz.cloudfront.net https://*.salesforce.com https://moe-email-campaigns.s3.amazonaws.com https://image.moengage.com https://image-eu.moengage.com https://image-ap1.moengage.com https://image-04.moengage.com https://image-06.moengage.com data:; connect-src 'self' https://*.nitrocommerce.ai https://t.makehook.ws https://checkout.shopflo.co https://api.shopflo.co https://loki.boxx.ai https://wdc.netcoresmartech.com https://p.cquotient.com https://www.google-analytics.com https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com https://*.facebook.com https://*.facebook.net https://sdk-01.moengage.com https://sdk-02.moengage.com https://sdk-03.moengage.com https://sdk-04.moengage.com https://sdk-06.moengage.com; font-src 'self' https://unpkg.com https://fonts.gstatic.com https://fonts.bunny.net data:; manifest-src 'self' https://checkout.shopflo.co https://wdc.netcoresmartech.com; media-src 'self' https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com; frame-src 'self' https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com https://cdn.moengage.com; worker-src 'self'; report-uri /on/demandware.store/Sites-MIRAI-Site/default/CSP-Report;",
+    "content-type": "text/html;charset=UTF-8",
+    "date": "Tue, 01 Dec 2026 08:03:47 GMT",
+    "expires": "Thu, 01 Dec 1994 16:00:00 GMT",
+    "pragma": "no-cache",
+    "server": "cloudflare",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=3,cfOrigin;dur=673",
+    "set-cookie": "__cqact=%5B%7B%22activityType%22%3A%22addToCart%22%2C%22parameters%22%3A%7B%22cookieId%22%3A%22%22%2C%22userId%22%3A%22%22%2C%22product%22%3A%7B%22id%22%3A%22PM3091531%22%2C%22sku%22%3A%228905875714699%22%2C%22quantity%22%3A1%2C%22changeQty%22%3A1%7D%2C%22realm%22%3A%22BGRT%22%2C%22siteId%22%3A%22MIRAI%22%2C%22instanceType%22%3A%22prd%22%2C%22locale%22%3A%22default%22%7D%7D%5D; Path=/; Secure; SameSite=None",
+    "speculation-rules": "\"/cdn-cgi/speculation\"",
+    "transfer-encoding": "chunked",
+    "vary": "accept-encoding",
+    "x-content-type-options": "nosniff",
+    "x-dw-request-base-id": "HAaxwWJ_DmsBAAB_"
+  },
+  "raw_bytes": 150029,
+  "rendered_bytes": 300302,
+  "playwright_interactions": {
+    "clicked": [
+      "Product Details",
+      "Model Fit Details",
+      "Care",
+      "Composition",
+      "Additional Details"
+    ],
+    "tabs": [
+      "IN",
+      "CM",
+      "Product Description",
+      "Product Details",
+      "Model Fit Details",
+      "Care",
+      "Composition",
+      "Additional Details"
+    ]
+  }
+}

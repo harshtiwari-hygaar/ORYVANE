@@ -1,0 +1,189 @@
+{
+  "brand_name": "ORYVANE",
+  "support_phone": "18002030543",
+  "support_email": "support@oryvane.example",
+  "home": {
+    "seo": {
+      "title": "Buy Latest Fashion For Men, Women and Kids | ORYVANE",
+      "description": "Grab best buys on premium-quality denim jackets for men, trending t-shirts & latest denim jeans for women from our collection on ORYVANE today!",
+      "keywords": "ORYVANE new collection. Discover the latest trends in fashion and accessories for women, men and kids.",
+      "robots": "index,follow"
+    },
+    "h1": "Shop the latest Jeans For Men & Women Online at ORYVANE.",
+    "alternate_name": "Denim Jeans, Clothing for Men, Clothing for women, Jeans for Men, Jeans for Women, Shirts, T-Shirts, Jackets,",
+    "hero_and_category_tiles": [
+      {
+        "src": "/images/banners/online_exclusive_SMU.jpeg",
+        "alt": "Jackets"
+      },
+      {
+        "src": "/images/banners/circle_tiles_Denims.png",
+        "alt": "Denims"
+      },
+      {
+        "src": "/images/banners/circle_tiles_sweatshirts.png",
+        "alt": "Sweatshirts"
+      },
+      {
+        "src": "/images/banners/circle_tiles_Jacket.png",
+        "alt": "Jackets"
+      },
+      {
+        "src": "/images/banners/circle_tiles_Sneakers.png",
+        "alt": "Sneakers"
+      },
+      {
+        "src": "/images/banners/circle_tiles_Polos.png",
+        "alt": "Polos"
+      },
+      {
+        "src": "/images/banners/circle_tiles_shirts.png",
+        "alt": "Shirts"
+      },
+      {
+        "src": "/images/banners/circle_tiles_Tshirts.png",
+        "alt": "T-Shirts"
+      }
+    ],
+    "seo_blocks": [
+      {
+        "tag": "h3",
+        "text": "All About ORYVANE:"
+      },
+      {
+        "tag": "p",
+        "text": "Established in 1973 on the streets of Portobello, London, ORYVANE is a pioneer that consistently re-invents denim fashion. As an iconic brand, we help you to exude self-confidence, while looking fashionable and feeling comfortable all at the same time. From giving you the latest style options straight from London when Online Shopping for Men’s Clothing and Online Shopping for Women’s Clothing to being one of the top brands in sustainable Casual Denim Wear, our goal has always been to be your go-to for denim & street wear clothing. No matter if you are looking for a perfect pair of classic Regular Fit Jeans for Men or if you want the top trending smart casual outfit that’s fit for both work & after hours, we’ve got you covered. From a wide selection of Denim Jeans for Men to Men's Shirts, T-shirts and Jackets, we have all the wardrobe essentials you need this season. Ladies, don’t worry because we have a great collection for you too. If you want to design a perfect outfit that is trending but at the same time screams YOU, we are the one-stop-shop you are looking for. With our wide range of Jean Styles for Women, from Skinny Jeans to Flare and our collection of Women’s Shirts & Tops, Jackets, Dresses & Jumpsuits, we are a wardrobe must-have for all the go-getters of today. And we have certainly not forgotten about our young and hip audience! If you are looking for the perfect summer holiday outfit for your child or the best kid’s T-Shirts & Jeans for play time with their friends, everything you need is one click away when you are Online Shopping from Our Junior Collection."
+      },
+      {
+        "tag": "h3",
+        "text": "Men’s Clothing:"
+      },
+      {
+        "tag": "p",
+        "text": "Looking for that perfect date night outfit? Or for that concert that you planned months ago? Don’t worry because we’ve got just the thing for you! From classic Denim Jeans for Men, Skinny Fit Jeans, Slim-Fit Jeans or anything in between, we have the perfect fit for you. And let’s not forget about the stylish Shirts for Men, T-Shirts, Jackets for Men and a whole lot more that we have in store to go with the jeans of your choice. So what are you waiting for? Start exploring our Men’s Collection now!"
+      },
+      {
+        "tag": "h3",
+        "text": "Women’s Clothing:"
+      },
+      {
+        "tag": "p",
+        "text": "Want a perfect combination of comfort and chic? Well then look no further because you are on the right page. Get Jeans for Women, Dresses, Jackets and so much more from the comfort of your home with our online shopping for women. With the wide selection of jeans styles, that you can pair with any tops for women and jackets, we have an outfit for all your events. All that’s remaining is for you to start adding your must-haves to the cart!"
+      },
+      {
+        "tag": "h3",
+        "text": "Online Shopping For Boys and Girls:"
+      },
+      {
+        "tag": "p",
+        "text": "Want your outfits to be trending and comfortable at the same time? You are in the right place, my friend! With a very wide range of styles and choices in online shopping for boys and online shopping for girls, we have the IT outfit that’ll make you the center of attention in any room. Choose between Jeans for Boys, Shorts or Pants for Boys and pair them with any of our latest styles of Shirts for Boys, T-Shirts, Jackets or Sweaters for Boys and you are all set for an amazing outing. Girls, we have everything you need and more when it comes to making you look like the boujee-est queen that you are! Between our collection of Jeans for Girls, Pants for Girls, Dresses, Shorts for Girls and Skirts, you are for sure going to turn lots of heads your way. Best part? You can pair any and all of them with our amazing range of Tops for Girls, T-Shirts, Sweaters and Jackets for Girls! So stop scrolling and start the shopping spree that you deserve!"
+      },
+      {
+        "tag": "h3",
+        "text": "Shop For Style In Style:"
+      },
+      {
+        "tag": "p",
+        "text": "Add a splash to your wardrobe with ORYVANE’s Denim Jeans and Casual Wears. The wide range of options in all of our collections gives you the perfect outfit that matches your personality. And with Jeans that are sustainable, stylish and comfortable, you have a complete package just a click away. When all’s said and done, this is the page you want to be on because, for us, you come before everything else!"
+      }
+    ]
+  },
+  "collection": {
+    "path": "/new-arrivals/men",
+    "h1": "New Arrivals for Men",
+    "seo": {
+      "title": "New Arrivals for Men | Shop the Men's Latest and Trendy Jeans, Shirts, T-Shirts and more at ORYVANE!",
+      "description": "Stay ahead of the fashion curve with ORYVANE! Shop the latest and trendiest new arrivals for men and get free delivery across India. Find the best sellers and elevate your style with ORYVANE. Click now to explore the collection and stay ahead of the fashion curve!",
+      "keywords": "ORYVANE new collection. Discover the latest trends in fashion and accessories for women, men and kids.",
+      "robots": "index,follow",
+      "og_title": "New Arrivals for Men | Shop the Men's Latest and Trendy Jeans, Shirts, T-Shirts and more at ORYVANE! online | ORYVANE",
+      "og_description": "Stay ahead of the fashion curve with ORYVANE! Shop the latest and trendiest new arrivals for men and get free delivery across India. Find the best sellers and elevate your style with ORYVANE. Click now to explore the collection and stay ahead of the fashion curve! online | ORYVANE"
+    },
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "New Arrivals",
+        "href": "/new-arrivals/men"
+      },
+      {
+        "text": "Men",
+        "href": null
+      }
+    ],
+    "seo_sections": [
+      {
+        "tag": "h2",
+        "text": "Discover the Latest Men's Fashion Collection from ORYVANE"
+      },
+      {
+        "tag": "p",
+        "text": "You can usually tell where menswear is heading just by looking at the newest drops. A year ago, most collections still leaned heavily toward sharp fits and cleaner silhouettes. Now the shift is obvious. Denim is getting looser, shirts are softer, and most men are choosing clothes that feel easier to wear through the day instead of pieces that only work for photos."
+      },
+      {
+        "tag": "p",
+        "text": "That change is driving a lot of the interest around new clothes for men right now. People still want trend-led fashion, but they also want repeat wear. Clothes need to survive long commutes, humid afternoons, travel plans, and constant rewashing without feeling uncomfortable after two hours outside. That’s partly why the latest arrivals at ORYVANE feel more wearable and less trend-chasing."
+      },
+      {
+        "tag": "p",
+        "text": "The current collection includes relaxed denim, oversized shirts, textured polos, lightweight overshirts, utility-inspired jackets, washed co-ords, and softer neutral colours that work easily with existing wardrobes. The focus now is less about dramatic fashion statements and more about clothes people will genuinely wear multiple times a week."
+      },
+      {
+        "tag": "h2",
+        "text": "What’s changing in men’s fashion right now"
+      },
+      {
+        "tag": "p",
+        "text": "One of the biggest shifts in men’s style has been the move away from ultra-fitted silhouettes. Slim fits still exist, but relaxed cuts are clearly becoming more dominant across denim, shirts, and outerwear."
+      },
+      {
+        "tag": "p",
+        "text": "Straight-fit jeans are replacing super-skinny denim because they work better across different body types and simply feel more comfortable during long wear. The newer denim fits also pair more naturally with oversized shirts and relaxed layering pieces, which is where most menswear trends are heading."
+      },
+      {
+        "tag": "p",
+        "text": "Shirts are evolving quickly too. Earlier, sharper tailoring dominated almost every collection. Now, newer arrivals are leaning toward resort collars, oversized checks, textured cotton fabrics, washed solids, and lighter constructions that feel more breathable in Indian weather."
+      },
+      {
+        "tag": "p",
+        "text": "Colour palettes have changed quietly as well. Loud neons have slowed down significantly, while washed blue, charcoal, faded olive, off-white, muted brown, and softer pinks are becoming more common. They’re easier to style repeatedly, which matters because most buyers now want pieces that still feel wearable after months, not just one season."
+      },
+      {
+        "tag": "p",
+        "text": "Even footwear trends are shifting. Cleaner sneakers and versatile everyday shoes are replacing bulky technical styles in many wardrobes. That’s one reason searches around new arrival shoes for men continue growing alongside casual apparel."
+      },
+      {
+        "tag": "h2",
+        "text": "Why people shop new arrivals differently now"
+      },
+      {
+        "tag": "p",
+        "text": "Most shoppers browsing the latest menswear collections are not trying to completely reinvent their style. Usually, they’re looking for updated versions of clothes they already wear regularly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the latest new clothes for men trending right now?",
+        "answer": "Answer: Relaxed silhouettes are leading most categories right now. Oversized shirts, straight-fit denim, utility trousers, textured polos, washed co-ords, and lightweight jackets are appearing consistently across new menswear collections. Comfort and repeat styling are influencing trends much more now than sharply fitted fashion."
+      },
+      {
+        "question": "Where can I buy new trending clothes for men online?",
+        "answer": "Answer: The best places to shop for the latest men’s fashion online are usually brands that update collections around real wearing habits instead of short-term internet trends. Good new-arrival collections focus on fit, fabric comfort, versatility, and styling practicality rather than only campaign-heavy fashion pieces."
+      },
+      {
+        "question": "What types of new stylish clothes for men are available in new arrivals?",
+        "answer": "Answer: Most current arrivals include relaxed denim, oversized shirts, utility-inspired jackets, textured polos, washed basics, lightweight overshirts, and casual layering pieces. Softer colours and breathable fabrics are becoming more common too because they work better for everyday wear and repeat styling."
+      },
+      {
+        "question": "Which new trending clothes for men are best for casual wear?",
+        "answer": "Answer: Oversized shirts, straight-fit denim, textured t-shirts, washed cargos, and lightweight jackets are some of the easiest pieces to wear casually right now. They feel more relaxed, layer well, and usually work across multiple outfits without needing too much styling effort**.**"
+      },
+      {
+        "question": "What should I look for when buying new fashion clothes for men online?",
+        "answer": "Answer: Fit, fabric, and repeat styling potential matter more than trend value alone. While shopping online, check fabric composition, fit details, and how easily the piece can work with clothes you already own. The best purchases are usually the ones that stay wearable long after the trend cycle moves on**.**"
+      }
+    ]
+  }
+}

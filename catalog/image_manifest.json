@@ -1,0 +1,944 @@
+{
+  "products": {
+    "8905875869849": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwfa5bb7e2/bottoms/8905875869849-9.jpg",
+        "local_path": "/images/products/8905875869849/8905875869849-9.jpg",
+        "alt": "Men Raw Stretchable Bootcut Jeans, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwefb18dd8/bottoms/8905875869849-10.jpg",
+        "local_path": "/images/products/8905875869849/8905875869849-10.jpg",
+        "alt": "Men Raw Stretchable Bootcut Jeans, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw71d0e129/bottoms/8905875869849-11.jpg",
+        "local_path": "/images/products/8905875869849/8905875869849-11.jpg",
+        "alt": "Men Raw Stretchable Bootcut Jeans, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf5f4c88d/bottoms/8905875869849-12.jpg",
+        "local_path": "/images/products/8905875869849/8905875869849-12.jpg",
+        "alt": "Men Raw Stretchable Bootcut Jeans, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc08b1e0a/bottoms/8905875869849-13.jpg",
+        "local_path": "/images/products/8905875869849/8905875869849-13.jpg",
+        "alt": "Men Raw Stretchable Bootcut Jeans, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc77a3f98/bottoms/8905875869849-14.jpg",
+        "local_path": "/images/products/8905875869849/8905875869849-14.jpg",
+        "alt": "Men Raw Stretchable Bootcut Jeans, , large image number 5",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw25263008/bottoms/8905875869849-15.jpg",
+        "local_path": "/images/products/8905875869849/8905875869849-15.jpg",
+        "alt": "Men Raw Stretchable Bootcut Jeans, , large image number 6",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw87580fce/bottoms/8905875869849-16.jpg",
+        "local_path": "/images/products/8905875869849/8905875869849-16.jpg",
+        "alt": "Men Raw Stretchable Bootcut Jeans, , large image number 7",
+        "loading": "lazy"
+      }
+    ],
+    "8905875828396": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw60c26918/bottoms/8905875828396-9.jpg",
+        "local_path": "/images/products/8905875828396/8905875828396-9.jpg",
+        "alt": "Men Blue Slim Fit Mid Rise Jeans, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw614497d2/bottoms/8905875828396-10.jpg",
+        "local_path": "/images/products/8905875828396/8905875828396-10.jpg",
+        "alt": "Men Blue Slim Fit Mid Rise Jeans, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw13fc9593/bottoms/8905875828396-11.jpg",
+        "local_path": "/images/products/8905875828396/8905875828396-11.jpg",
+        "alt": "Men Blue Slim Fit Mid Rise Jeans, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4a2f7d95/bottoms/8905875828396-12.jpg",
+        "local_path": "/images/products/8905875828396/8905875828396-12.jpg",
+        "alt": "Men Blue Slim Fit Mid Rise Jeans, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4872d2ca/bottoms/8905875828396-13.jpg",
+        "local_path": "/images/products/8905875828396/8905875828396-13.jpg",
+        "alt": "Men Blue Slim Fit Mid Rise Jeans, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwfd240ad0/bottoms/8905875828396-14.jpg",
+        "local_path": "/images/products/8905875828396/8905875828396-14.jpg",
+        "alt": "Men Blue Slim Fit Mid Rise Jeans, , large image number 5",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb99197c3/bottoms/8905875828396-15.jpg",
+        "local_path": "/images/products/8905875828396/8905875828396-15.jpg",
+        "alt": "Men Blue Slim Fit Mid Rise Jeans, , large image number 6",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw451e7b15/bottoms/8905875828396-16.jpg",
+        "local_path": "/images/products/8905875828396/8905875828396-16.jpg",
+        "alt": "Men Blue Slim Fit Mid Rise Jeans, , large image number 7",
+        "loading": "lazy"
+      }
+    ],
+    "8905875828679": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9d380bfe/bottoms/8905875828662-9.jpg",
+        "local_path": "/images/products/8905875828679/8905875828662-9.jpg",
+        "alt": "Men Blue Baggy Fit Stretchable Jeans, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw82eb2375/bottoms/8905875828662-10.jpg",
+        "local_path": "/images/products/8905875828679/8905875828662-10.jpg",
+        "alt": "Men Blue Baggy Fit Stretchable Jeans, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb208ce3e/bottoms/8905875828662-11.jpg",
+        "local_path": "/images/products/8905875828679/8905875828662-11.jpg",
+        "alt": "Men Blue Baggy Fit Stretchable Jeans, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw8854036e/bottoms/8905875828662-12.jpg",
+        "local_path": "/images/products/8905875828679/8905875828662-12.jpg",
+        "alt": "Men Blue Baggy Fit Stretchable Jeans, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw280c5fad/bottoms/8905875828662-13.jpg",
+        "local_path": "/images/products/8905875828679/8905875828662-13.jpg",
+        "alt": "Men Blue Baggy Fit Stretchable Jeans, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw081272f5/bottoms/8905875828662-14.jpg",
+        "local_path": "/images/products/8905875828679/8905875828662-14.jpg",
+        "alt": "Men Blue Baggy Fit Stretchable Jeans, , large image number 5",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw1c2c9902/bottoms/8905875828662-15.jpg",
+        "local_path": "/images/products/8905875828679/8905875828662-15.jpg",
+        "alt": "Men Blue Baggy Fit Stretchable Jeans, , large image number 6",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwbb521a28/bottoms/8905875828662-16.jpg",
+        "local_path": "/images/products/8905875828679/8905875828662-16.jpg",
+        "alt": "Men Blue Baggy Fit Stretchable Jeans, , large image number 7",
+        "loading": "lazy"
+      }
+    ],
+    "8905875483007": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw6f1461c7/bottoms/8905875482994-9.jpg",
+        "local_path": "/images/products/8905875483007/8905875482994-9.jpg",
+        "alt": "Men Grey Distressed Slim Fit Low Rise Powerflex Jeans, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw7f675210/bottoms/8905875482994-10.jpg",
+        "local_path": "/images/products/8905875483007/8905875482994-10.jpg",
+        "alt": "Men Grey Distressed Slim Fit Low Rise Powerflex Jeans, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9caa85de/bottoms/8905875482994-11.jpg",
+        "local_path": "/images/products/8905875483007/8905875482994-11.jpg",
+        "alt": "Men Grey Distressed Slim Fit Low Rise Powerflex Jeans, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw27580ace/bottoms/8905875482994-12.jpg",
+        "local_path": "/images/products/8905875483007/8905875482994-12.jpg",
+        "alt": "Men Grey Distressed Slim Fit Low Rise Powerflex Jeans, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwcf86e00b/bottoms/8905875482994-13.jpg",
+        "local_path": "/images/products/8905875483007/8905875482994-13.jpg",
+        "alt": "Men Grey Distressed Slim Fit Low Rise Powerflex Jeans, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4a504c44/bottoms/8905875482994-15.jpg",
+        "local_path": "/images/products/8905875483007/8905875482994-15.jpg",
+        "alt": "Men Grey Distressed Slim Fit Low Rise Powerflex Jeans, , large image number 5",
+        "loading": "lazy"
+      }
+    ],
+    "8905875714132": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwbb28d664/tops/8905875714125-9.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-9.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw68f2f641/tops/8905875714125-10.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-10.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwea5072d4/tops/8905875714125-11.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-11.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9cc38b13/tops/8905875714125-12.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-12.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwda8fd1ac/tops/8905875714125-13.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-13.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwef816f7e/tops/8905875714125-14.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-14.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 5",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwfb8e3dc5/tops/8905875714125-15.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-15.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 6",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa2296fbe/tops/8905875714125-16.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-16.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 7",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwaac0db33/tops/8905875714125-25.jpg",
+        "local_path": "/images/products/8905875714132/8905875714125-25.jpg",
+        "alt": "Men Yellow Solid Long Sleeve Shirt, , large image number 8",
+        "loading": "lazy"
+      }
+    ],
+    "8905875712046": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc7f76e11/tops/8905875712046-9.jpg",
+        "local_path": "/images/products/8905875712046/8905875712046-9.jpg",
+        "alt": "Men Green Striped Resort Collar Shirt, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw48f2c1d2/tops/8905875712046-10.jpg",
+        "local_path": "/images/products/8905875712046/8905875712046-10.jpg",
+        "alt": "Men Green Striped Resort Collar Shirt, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw59844483/tops/8905875712046-11.jpg",
+        "local_path": "/images/products/8905875712046/8905875712046-11.jpg",
+        "alt": "Men Green Striped Resort Collar Shirt, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw83ddbb24/tops/8905875712046-12.jpg",
+        "local_path": "/images/products/8905875712046/8905875712046-12.jpg",
+        "alt": "Men Green Striped Resort Collar Shirt, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4bc99f4e/tops/8905875712046-13.jpg",
+        "local_path": "/images/products/8905875712046/8905875712046-13.jpg",
+        "alt": "Men Green Striped Resort Collar Shirt, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa0f5f731/tops/8905875712046-14.jpg",
+        "local_path": "/images/products/8905875712046/8905875712046-14.jpg",
+        "alt": "Men Green Striped Resort Collar Shirt, , large image number 5",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw331d557a/tops/8905875712046-15.jpg",
+        "local_path": "/images/products/8905875712046/8905875712046-15.jpg",
+        "alt": "Men Green Striped Resort Collar Shirt, , large image number 6",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw73172f10/tops/8905875712046-16.jpg",
+        "local_path": "/images/products/8905875712046/8905875712046-16.jpg",
+        "alt": "Men Green Striped Resort Collar Shirt, , large image number 7",
+        "loading": "lazy"
+      }
+    ],
+    "8905875711032": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw93e5b049/tops/8905875711032-9.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-9.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw353eb271/tops/8905875711032-10.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-10.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw776afe24/tops/8905875711032-11.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-11.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwe896004b/tops/8905875711032-12.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-12.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw71ffab3c/tops/8905875711032-13.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-13.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc8c51e55/tops/8905875711032-14.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-14.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 5",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwceab2f5e/tops/8905875711032-15.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-15.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 6",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw08897ca3/tops/8905875711032-16.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-16.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 7",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw29f66128/tops/8905875711032-25.jpg",
+        "local_path": "/images/products/8905875711032/8905875711032-25.jpg",
+        "alt": "Men Blue Striped Shirt, , large image number 8",
+        "loading": "lazy"
+      }
+    ],
+    "8905875714699": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw3bc7f7e3/tops/8905875714699-9.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-9.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw7ff54647/tops/8905875714699-10.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-10.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf0b6d99d/tops/8905875714699-11.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-11.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwfb3b5ec4/tops/8905875714699-12.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-12.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw55d32480/tops/8905875714699-13.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-13.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwd66f015f/tops/8905875714699-14.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-14.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 5",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4756e9e5/tops/8905875714699-15.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-15.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 6",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw7ead28ce/tops/8905875714699-16.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-16.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 7",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw7c9c7084/tops/8905875714699-25.jpg",
+        "local_path": "/images/products/8905875714699/8905875714699-25.jpg",
+        "alt": "Men Yellow Checks Full Sleeves Shirt, , large image number 8",
+        "loading": "lazy"
+      }
+    ],
+    "8905875831808": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwe0be99c7/tops/8905875831808-9.jpg",
+        "local_path": "/images/products/8905875831808/8905875831808-9.jpg",
+        "alt": "Men Red Printed Slim Fit Short Sleeve T-shirt, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9c53ef42/tops/8905875831808-10.jpg",
+        "local_path": "/images/products/8905875831808/8905875831808-10.jpg",
+        "alt": "Men Red Printed Slim Fit Short Sleeve T-shirt, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw328c8a14/tops/8905875831808-11.jpg",
+        "local_path": "/images/products/8905875831808/8905875831808-11.jpg",
+        "alt": "Men Red Printed Slim Fit Short Sleeve T-shirt, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa8df00ad/tops/8905875831808-12.jpg",
+        "local_path": "/images/products/8905875831808/8905875831808-12.jpg",
+        "alt": "Men Red Printed Slim Fit Short Sleeve T-shirt, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw1078602b/tops/8905875831808-13.jpg",
+        "local_path": "/images/products/8905875831808/8905875831808-13.jpg",
+        "alt": "Men Red Printed Slim Fit Short Sleeve T-shirt, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9811af54/tops/8905875831808-14.jpg",
+        "local_path": "/images/products/8905875831808/8905875831808-14.jpg",
+        "alt": "Men Red Printed Slim Fit Short Sleeve T-shirt, , large image number 5",
+        "loading": "lazy"
+      }
+    ],
+    "8905875725541": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw79852f27/tops/8905875725541-9.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-9.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwaa8093bd/tops/8905875725541-10.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-10.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwd92d8016/tops/8905875725541-11.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-11.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw3af4b2bd/tops/8905875725541-12.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-12.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwfd331c18/tops/8905875725541-13.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-13.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf61068b1/tops/8905875725541-14.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-14.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 5",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwbc621a8e/tops/8905875725541-15.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-15.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 6",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa654648e/tops/8905875725541-16.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-16.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 7",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw2d5da246/tops/8905875725541-25.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-25.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 8",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9faaf53b/tops/8905875725541-26.jpg",
+        "local_path": "/images/products/8905875725541/8905875725541-26.jpg",
+        "alt": "Men Yellow Slim Fit Graphic T-shirt, , large image number 9",
+        "loading": "lazy"
+      }
+    ],
+    "8905875830962": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwe1609220/tops/8905875830962-9.jpg",
+        "local_path": "/images/products/8905875830962/8905875830962-9.jpg",
+        "alt": "Men Yellow Solid Stretchable Polo T-shirt, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw6b4c89e4/tops/8905875830962-10.jpg",
+        "local_path": "/images/products/8905875830962/8905875830962-10.jpg",
+        "alt": "Men Yellow Solid Stretchable Polo T-shirt, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa127c31e/tops/8905875830962-11.jpg",
+        "local_path": "/images/products/8905875830962/8905875830962-11.jpg",
+        "alt": "Men Yellow Solid Stretchable Polo T-shirt, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw968fd2ea/tops/8905875830962-12.jpg",
+        "local_path": "/images/products/8905875830962/8905875830962-12.jpg",
+        "alt": "Men Yellow Solid Stretchable Polo T-shirt, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwcec982c8/tops/8905875830962-13.jpg",
+        "local_path": "/images/products/8905875830962/8905875830962-13.jpg",
+        "alt": "Men Yellow Solid Stretchable Polo T-shirt, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw8f016eeb/tops/8905875830962-14.jpg",
+        "local_path": "/images/products/8905875830962/8905875830962-14.jpg",
+        "alt": "Men Yellow Solid Stretchable Polo T-shirt, , large image number 5",
+        "loading": "lazy"
+      }
+    ],
+    "8905875576709": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw2e2505dc/tops/8905875576709-9.JPG",
+        "local_path": "/images/products/8905875576709/8905875576709-9.JPG",
+        "alt": "Men Sky Blue Regular Fit Polo, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw17db1fae/tops/8905875576709-10.JPG",
+        "local_path": "/images/products/8905875576709/8905875576709-10.JPG",
+        "alt": "Men Sky Blue Regular Fit Polo, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw40dfc311/tops/8905875576709-11.JPG",
+        "local_path": "/images/products/8905875576709/8905875576709-11.JPG",
+        "alt": "Men Sky Blue Regular Fit Polo, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwe5ac787f/tops/8905875576709-12.JPG",
+        "local_path": "/images/products/8905875576709/8905875576709-12.JPG",
+        "alt": "Men Sky Blue Regular Fit Polo, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw8693cf79/tops/8905875576709-13.JPG",
+        "local_path": "/images/products/8905875576709/8905875576709-13.JPG",
+        "alt": "Men Sky Blue Regular Fit Polo, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw6d1ded36/tops/8905875576709-14.JPG",
+        "local_path": "/images/products/8905875576709/8905875576709-14.JPG",
+        "alt": "Men Sky Blue Regular Fit Polo, , large image number 5",
+        "loading": "lazy"
+      }
+    ],
+    "8905875534792": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwe29147ce/tops/8905875534792-9.JPG",
+        "local_path": "/images/products/8905875534792/8905875534792-9.JPG",
+        "alt": "Men Black All Over Print Quilted Puffer Jacket, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw35eedc53/tops/8905875534792-10.JPG",
+        "local_path": "/images/products/8905875534792/8905875534792-10.JPG",
+        "alt": "Men Black All Over Print Quilted Puffer Jacket, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw514997c3/tops/8905875534792-11.JPG",
+        "local_path": "/images/products/8905875534792/8905875534792-11.JPG",
+        "alt": "Men Black All Over Print Quilted Puffer Jacket, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc0fc6c7f/tops/8905875534792-12.JPG",
+        "local_path": "/images/products/8905875534792/8905875534792-12.JPG",
+        "alt": "Men Black All Over Print Quilted Puffer Jacket, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw8cf0deb9/tops/8905875534792-13.JPG",
+        "local_path": "/images/products/8905875534792/8905875534792-13.JPG",
+        "alt": "Men Black All Over Print Quilted Puffer Jacket, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw6d83bec7/tops/8905875534792-14.JPG",
+        "local_path": "/images/products/8905875534792/8905875534792-14.JPG",
+        "alt": "Men Black All Over Print Quilted Puffer Jacket, , large image number 5",
+        "loading": "lazy"
+      }
+    ],
+    "8905875531272": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb7514aa5/tops/8905875531296-9.JPG",
+        "local_path": "/images/products/8905875531272/8905875531296-9.JPG",
+        "alt": "Men Beige Diamond Quilted Jacket, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb591c2df/tops/8905875531296-10.JPG",
+        "local_path": "/images/products/8905875531272/8905875531296-10.JPG",
+        "alt": "Men Beige Diamond Quilted Jacket, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf445239b/tops/8905875531296-11.JPG",
+        "local_path": "/images/products/8905875531272/8905875531296-11.JPG",
+        "alt": "Men Beige Diamond Quilted Jacket, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwefaa587a/tops/8905875531296-12.JPG",
+        "local_path": "/images/products/8905875531272/8905875531296-12.JPG",
+        "alt": "Men Beige Diamond Quilted Jacket, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4455e629/tops/8905875531296-13.JPG",
+        "local_path": "/images/products/8905875531272/8905875531296-13.JPG",
+        "alt": "Men Beige Diamond Quilted Jacket, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb102f3f2/tops/8905875531296-14.JPG",
+        "local_path": "/images/products/8905875531272/8905875531296-14.JPG",
+        "alt": "Men Beige Diamond Quilted Jacket, , large image number 5",
+        "loading": "lazy"
+      }
+    ],
+    "8905875531937": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw0ea41262/tops/8905875531944-9.JPG",
+        "local_path": "/images/products/8905875531937/8905875531944-9.JPG",
+        "alt": "Men Brown Tartan Checkered Regular Fit Jacket, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf5c4b0a7/tops/8905875531944-10.JPG",
+        "local_path": "/images/products/8905875531937/8905875531944-10.JPG",
+        "alt": "Men Brown Tartan Checkered Regular Fit Jacket, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwe0ff6c57/tops/8905875531944-11.JPG",
+        "local_path": "/images/products/8905875531937/8905875531944-11.JPG",
+        "alt": "Men Brown Tartan Checkered Regular Fit Jacket, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwce5676a0/tops/8905875531944-12.JPG",
+        "local_path": "/images/products/8905875531937/8905875531944-12.JPG",
+        "alt": "Men Brown Tartan Checkered Regular Fit Jacket, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw387478dc/tops/8905875531944-13.JPG",
+        "local_path": "/images/products/8905875531937/8905875531944-13.JPG",
+        "alt": "Men Brown Tartan Checkered Regular Fit Jacket, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwd264843d/tops/8905875531944-14.JPG",
+        "local_path": "/images/products/8905875531937/8905875531944-14.JPG",
+        "alt": "Men Brown Tartan Checkered Regular Fit Jacket, , large image number 5",
+        "loading": "lazy"
+      }
+    ],
+    "8905875526230": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw53617c2e/tops/8905875526230-9.jpg",
+        "local_path": "/images/products/8905875526230/8905875526230-9.jpg",
+        "alt": "Men Navy Regular Fit Zip-up Jacket, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4ab66bb6/tops/8905875526230-10.jpg",
+        "local_path": "/images/products/8905875526230/8905875526230-10.jpg",
+        "alt": "Men Navy Regular Fit Zip-up Jacket, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9000492e/tops/8905875526230-11.jpg",
+        "local_path": "/images/products/8905875526230/8905875526230-11.jpg",
+        "alt": "Men Navy Regular Fit Zip-up Jacket, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc97a289e/tops/8905875526230-12.jpg",
+        "local_path": "/images/products/8905875526230/8905875526230-12.jpg",
+        "alt": "Men Navy Regular Fit Zip-up Jacket, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb1b864bc/tops/8905875526230-13.jpg",
+        "local_path": "/images/products/8905875526230/8905875526230-13.jpg",
+        "alt": "Men Navy Regular Fit Zip-up Jacket, , large image number 4",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw1a14dcef/tops/8905875526230-14.jpg",
+        "local_path": "/images/products/8905875526230/8905875526230-14.jpg",
+        "alt": "Men Navy Regular Fit Zip-up Jacket, , large image number 5",
+        "loading": "lazy"
+      }
+    ],
+    "8905875545361": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw0f0dcd66/bottoms/8905875545354-9.jpg",
+        "local_path": "/images/products/8905875545361/8905875545354-9.jpg",
+        "alt": "Men Khaki Mid Rise Straight Fit Chinos, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw557d36da/bottoms/8905875545354-10.jpg",
+        "local_path": "/images/products/8905875545361/8905875545354-10.jpg",
+        "alt": "Men Khaki Mid Rise Straight Fit Chinos, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw2390b204/bottoms/8905875545354-11.jpg",
+        "local_path": "/images/products/8905875545361/8905875545354-11.jpg",
+        "alt": "Men Khaki Mid Rise Straight Fit Chinos, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw6b59ed1c/bottoms/8905875545354-12.jpg",
+        "local_path": "/images/products/8905875545361/8905875545354-12.jpg",
+        "alt": "Men Khaki Mid Rise Straight Fit Chinos, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw8ee98a9c/bottoms/8905875545354-13.jpg",
+        "local_path": "/images/products/8905875545361/8905875545354-13.jpg",
+        "alt": "Men Khaki Mid Rise Straight Fit Chinos, , large image number 4",
+        "loading": "lazy"
+      }
+    ],
+    "8905875555643": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw788c64fd/bottoms/8905875555636-9.jpg",
+        "local_path": "/images/products/8905875555643/8905875555636-9.jpg",
+        "alt": "Men Olive Green Multi-pocket Utility Design Cargo Pants, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw083199fd/bottoms/8905875555636-10.jpg",
+        "local_path": "/images/products/8905875555643/8905875555636-10.jpg",
+        "alt": "Men Olive Green Multi-pocket Utility Design Cargo Pants, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw6014585f/bottoms/8905875555636-11.jpg",
+        "local_path": "/images/products/8905875555643/8905875555636-11.jpg",
+        "alt": "Men Olive Green Multi-pocket Utility Design Cargo Pants, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw1732e944/bottoms/8905875555636-12.jpg",
+        "local_path": "/images/products/8905875555643/8905875555636-12.jpg",
+        "alt": "Men Olive Green Multi-pocket Utility Design Cargo Pants, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9ce0b361/bottoms/8905875555636-13.jpg",
+        "local_path": "/images/products/8905875555643/8905875555636-13.jpg",
+        "alt": "Men Olive Green Multi-pocket Utility Design Cargo Pants, , large image number 4",
+        "loading": "lazy"
+      }
+    ],
+    "8905875459330": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwe159c6ea/bottoms/8905875459323-9.jpg",
+        "local_path": "/images/products/8905875459330/8905875459323-9.jpg",
+        "alt": "Men Brown Mid Rise Straight Fit Cargo Pant, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw137ad846/bottoms/8905875459323-10.jpg",
+        "local_path": "/images/products/8905875459330/8905875459323-10.jpg",
+        "alt": "Men Brown Mid Rise Straight Fit Cargo Pant, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9a82d1e6/bottoms/8905875459323-11.jpg",
+        "local_path": "/images/products/8905875459330/8905875459323-11.jpg",
+        "alt": "Men Brown Mid Rise Straight Fit Cargo Pant, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwae708fd8/bottoms/8905875459323-12.jpg",
+        "local_path": "/images/products/8905875459330/8905875459323-12.jpg",
+        "alt": "Men Brown Mid Rise Straight Fit Cargo Pant, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw242ad6c0/bottoms/8905875459323-13.jpg",
+        "local_path": "/images/products/8905875459330/8905875459323-13.jpg",
+        "alt": "Men Brown Mid Rise Straight Fit Cargo Pant, , large image number 4",
+        "loading": "lazy"
+      }
+    ],
+    "8905875552116": [
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw078851e2/bottoms/8905875552109-9.JPG",
+        "local_path": "/images/products/8905875552116/8905875552109-9.JPG",
+        "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 0",
+        "loading": "eager"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9f9fd9b/bottoms/8905875552109-10.JPG",
+        "local_path": "/images/products/8905875552116/8905875552109-10.JPG",
+        "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 1",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw42946e34/bottoms/8905875552109-11.JPG",
+        "local_path": "/images/products/8905875552116/8905875552109-11.JPG",
+        "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 2",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw093cac48/bottoms/8905875552109-12.JPG",
+        "local_path": "/images/products/8905875552116/8905875552109-12.JPG",
+        "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 3",
+        "loading": "lazy"
+      },
+      {
+        "source_url": "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw85ddf18b/bottoms/8905875552109-13.JPG",
+        "local_path": "/images/products/8905875552116/8905875552109-13.JPG",
+        "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 4",
+        "loading": "lazy"
+      }
+    ]
+  },
+  "banners": {
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw5fde7e9d/bottoms/8905875869849-20.jpg": "/images/swatches/8905875869849-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4b6a0e17/bottoms/8905875828396-20.jpg": "/images/swatches/8905875828396-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw198e1893/bottoms/8905875828662-20.jpg": "/images/swatches/8905875828662-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw09f9b02f/bottoms/8905875482994-20.jpg": "/images/swatches/8905875482994-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc28312cb/tops/8905875714125-20.jpg": "/images/swatches/8905875714125-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw6466108c/tops/8905875714187-20.jpg": "/images/swatches/8905875714187-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa76892b1/tops/8905875714248-20.jpg": "/images/swatches/8905875714248-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw2f14f8ad/tops/8905875714309-20.jpg": "/images/swatches/8905875714309-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw641f73d6/tops/8905875714361-20.jpg": "/images/swatches/8905875714361-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw3c7fe1b5/tops/8905875714422-20.jpg": "/images/swatches/8905875714422-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa0e96721/tops/8905875712046-20.jpg": "/images/swatches/8905875712046-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa071fc66/tops/8905875712107-20.jpg": "/images/swatches/8905875712107-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw93a16f5a/tops/8905875711032-20.jpg": "/images/swatches/8905875711032-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9179f66b/tops/8905875714699-20.jpg": "/images/swatches/8905875714699-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf3e40c36/tops/8905875831808-20.jpg": "/images/swatches/8905875831808-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw217be0b4/tops/8905875831860-20.jpg": "/images/swatches/8905875831860-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwe49cad83/tops/8905875831921-20.jpg": "/images/swatches/8905875831921-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw213f22c0/tops/8905875831983-20.jpg": "/images/swatches/8905875831983-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw41e5df79/tops/8905875725541-20.jpg": "/images/swatches/8905875725541-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw0a76b02b/tops/8905875725602-20.jpg": "/images/swatches/8905875725602-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw96757b59/tops/8905875725664-20.jpg": "/images/swatches/8905875725664-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwcf15c627/tops/8905875725725-20.jpg": "/images/swatches/8905875725725-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw524b9f36/tops/8905875830962-20.jpg": "/images/swatches/8905875830962-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf3041175/tops/8905875831020-20.jpg": "/images/swatches/8905875831020-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw4f03ab6b/tops/8905875831082-20.jpg": "/images/swatches/8905875831082-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa78f014b/tops/8905875831143-20.jpg": "/images/swatches/8905875831143-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw861b8b48/tops/8905875831204-20.jpg": "/images/swatches/8905875831204-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9625f005/tops/8905875831266-20.jpg": "/images/swatches/8905875831266-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwcd66ce18/tops/8905875831327-20.jpg": "/images/swatches/8905875831327-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwefb7484d/tops/8905875831389-20.jpg": "/images/swatches/8905875831389-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc1b5734e/tops/8905875831440-20.jpg": "/images/swatches/8905875831440-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw16b68fa9/tops/8905875576709-20.JPG": "/images/swatches/8905875576709-20.JPG",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb678c52a/tops/8905875576822-20.JPG": "/images/swatches/8905875576822-20.JPG",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw046c4a01/tops/8905875534730-20.JPG": "/images/swatches/8905875534730-20.JPG",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw2eaede27/tops/8905875534792-20.JPG": "/images/swatches/8905875534792-20.JPG",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw83e73884/tops/8905875531296-20.JPG": "/images/swatches/8905875531296-20.JPG",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwa7e4f6b1/tops/8905875531944-20.JPG": "/images/swatches/8905875531944-20.JPG",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf68aacbb/tops/8905875526230-20.jpg": "/images/swatches/8905875526230-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwee1c2b71/bottoms/8905875545354-20.jpg": "/images/swatches/8905875545354-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc612ca24/bottoms/8905875555636-20.jpg": "/images/swatches/8905875555636-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw2aa866ea/bottoms/8905875555704-20.jpg": "/images/swatches/8905875555704-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9f6a4dab/bottoms/8905875459323-20.jpg": "/images/swatches/8905875459323-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb3494372/bottoms/8905875459392-20.jpg": "/images/swatches/8905875459392-20.jpg",
+    "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9eb3d9d6/bottoms/8905875552109-20.JPG": "/images/swatches/8905875552109-20.JPG",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/09_03_2026/online_exclusive_SMU.jpeg": "/images/banners/online_exclusive_SMU.jpeg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/tiles_19_11_2026/circle_tiles_Denims.png": "/images/banners/circle_tiles_Denims.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/tiles_19_11_2026/circle_tiles_sweatshirts.png": "/images/banners/circle_tiles_sweatshirts.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/tiles_19_11_2026/circle_tiles_Jacket.png": "/images/banners/circle_tiles_Jacket.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/tiles_19_11_2026/circle_tiles_Sneakers.png": "/images/banners/circle_tiles_Sneakers.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/tiles_19_11_2026/circle_tiles_Polos.png": "/images/banners/circle_tiles_Polos.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/tiles_19_11_2026/circle_tiles_shirts.png": "/images/banners/circle_tiles_shirts.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/tiles_19_11_2026/circle_tiles_Tshirts.png": "/images/banners/circle_tiles_Tshirts.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Secure+Payments.png": "/images/banners/Secure+Payments.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Quality+Assurance.png": "/images/banners/Quality+Assurance.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Easy+Returns.png": "/images/banners/Easy+Returns.png",
+    "https://www.pepejeans.in/on/demandware.static/Sites-MIRAI-Site/-/default/dw350ab52a/images/india-flag-icon.webp": "/images/banners/india-flag-icon.webp",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/footer/help/contactUs/mobile.png": "/images/banners/mobile.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/footer/help/contactUs/email.png": "/images/banners/email.png",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Denim-fits-top-mobile-banner.webp": "/images/banners/Denim-fits-top-mobile-banner.webp",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/STRAIGHT.webp": "/images/banners/STRAIGHT.webp",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Slim.webp": "/images/banners/Slim.webp",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/skinny.webp": "/images/banners/skinny.webp",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Loose.webp": "/images/banners/Loose.webp",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/footer/company/aboutUs/1810_CSL-fit-guide.jpg": "/images/banners/1810_CSL-fit-guide.jpg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/footer/company/aboutUs/1810_CSL-custom-studio.jpg": "/images/banners/1810_CSL-custom-studio.jpg"
+  },
+  "sizecharts": {
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Bootcut-Fit.jpg": "/images/sizecharts/Bootcut-Fit.jpg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Tapered-Vapour-fit.jpg": "/images/sizecharts/Tapered-Vapour-fit.jpg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Men-Shirt.jpg": "/images/sizecharts/Men-Shirt.jpg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/Size+Guide/Tshirt_topwear.jpg": "/images/sizecharts/Tshirt_topwear.jpg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Mens_Polos_check.jpg": "/images/sizecharts/Mens_Polos_check.jpg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Mens-Jacket.jpg": "/images/sizecharts/Mens-Jacket.jpg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Mens-Bottomwear.jpg": "/images/sizecharts/Mens-Bottomwear.jpg",
+    "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/Size+Guide/Cargo-Straight-fit.jpg": "/images/sizecharts/Cargo-Straight-fit.jpg"
+  },
+  "favicon": "/favicon.ico"
+}

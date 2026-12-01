@@ -1,0 +1,21 @@
+# Dependencies & environments
+node_modules/
+.venv/
+scripts/node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local environment secrets
+.env*
+!.env.example
+
+# Large rendered HTML snapshots (kept locally for audit/comparison)
+/source/pages/*.rendered.html
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

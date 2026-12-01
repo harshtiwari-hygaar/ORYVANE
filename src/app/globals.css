@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-lato: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  font-family: var(--font-lato);
+  color: #111827;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+.policy-prose h1 {
+  font-size: 1.875rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.25rem;
+  color: #111827;
+}
+
+.policy-prose h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+}
+
+.policy-prose h3,
+.policy-prose h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.policy-prose p {
+  margin-bottom: 0.85rem;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.policy-prose ul,
+.policy-prose ol {
+  margin: 0.75rem 0 1rem 1.5rem;
+  list-style: disc;
+  color: #374151;
+}
+
+.policy-prose li {
+  margin-bottom: 0.4rem;
+  line-height: 1.6;
+}
+
+.policy-prose a {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.policy-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.policy-prose th,
+.policy-prose td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.policy-prose th {
+  background-color: #f9fafb;
+  font-weight: 700;
+}

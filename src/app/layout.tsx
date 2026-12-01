@@ -1,0 +1,53 @@
+import type { Metadata } from "next";
+import { Lato } from "next/font/google";
+import "./globals.css";
+import { CartProvider } from "@/components/CartContext";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { getSiteUrl } from "@/lib/siteConfig";
+
+const lato = Lato({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-lato",
+  display: "swap",
+});
+
+const siteUrl = getSiteUrl();
+
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "196x196", type: "image/x-icon" },
+      { url: "/favicon.ico", sizes: "96x96", type: "image/x-icon" },
+      { url: "/favicon.ico", sizes: "32x32", type: "image/x-icon" },
+      { url: "/favicon.ico", sizes: "16x16", type: "image/x-icon" },
+    ],
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className={lato.variable}>
+      <head>
+        <meta httpEquiv="x-ua-compatible" content="ie=edge" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+      </head>
+      <body className="flex min-h-screen flex-col bg-white text-gray-900">
+        <CartProvider>
+          <Header />
+          <main id="maincontent" className="flex-1">
+            {children}
+          </main>
+          <Footer />
+        </CartProvider>
+      </body>
+    </html>
+  );
+}

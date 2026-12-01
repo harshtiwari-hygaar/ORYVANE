@@ -1,0 +1,771 @@
+{
+  "n": "30",
+  "page_type": "policy",
+  "category": "about",
+  "http": {
+    "requested_url": "https://www.pepejeans.in/about-us.html",
+    "final_url": "https://www.pepejeans.in/about-us.html",
+    "rendered_final_url": "https://www.pepejeans.in/about-us.html",
+    "status_code": 200,
+    "rendered_status_code": 200,
+    "redirects": [],
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "no-cache, no-store, must-revalidate",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a6309cda48915649-DEL",
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-security-policy": "frame-ancestors 'self' https://*.nitrocommerce.ai https://fp.nitrocommerce.io https://t.makehook.ws;",
+      "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://*.nitrocommerce.ai 'https://checkout.shopflo.co' https://js.boxx.ai https://p.cquotient.com https://connect.facebook.net https://www.google-analytics.com https://unpkg.com https://www.googletagmanager.com https://cdn.cquotient.com https://code.jquery.com https://*.gokwik.co https://*.netcoresmartech.com https://*.shopflo.com https://swopstore.com https://cdn.moengage.com https://app-cdn.moengage.com 'unsafe-inline' 'unsafe-eval'; script-src-elem 'self' https://*.nitrocommerce.ai https://checkout.shopflo.co https://js.boxx.ai https://p.cquotient.com https://connect.facebook.net https://www.google-analytics.com https://unpkg.com https://www.googletagmanager.com https://cdn.cquotient.com https://code.jquery.com https://*.gokwik.co https://*.netcoresmartech.com https://*.shopflo.com https://swopstore.com https://cdn.moengage.com https://app-cdn.moengage.com 'unsafe-inline'; style-src 'self' https://unpkg.com https://fonts.googleapis.com https://cdn.moengage.com https://app-cdn.moengage.com https://fonts.bunny.net 'unsafe-inline'; img-src 'self' https://*.nitrocommerce.ai https://t.makehook.ws https://www.facebook.com https://www.google.com https://www.google-analytics.com https://*.shopflo.com https://*.gokwik.co https://d1pdzcnm6xgxlz.cloudfront.net https://*.salesforce.com https://moe-email-campaigns.s3.amazonaws.com https://image.moengage.com https://image-eu.moengage.com https://image-ap1.moengage.com https://image-04.moengage.com https://image-06.moengage.com data:; connect-src 'self' https://*.nitrocommerce.ai https://t.makehook.ws https://checkout.shopflo.co https://api.shopflo.co https://loki.boxx.ai https://wdc.netcoresmartech.com https://p.cquotient.com https://www.google-analytics.com https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com https://*.facebook.com https://*.facebook.net https://sdk-01.moengage.com https://sdk-02.moengage.com https://sdk-03.moengage.com https://sdk-04.moengage.com https://sdk-06.moengage.com; font-src 'self' https://unpkg.com https://fonts.gstatic.com https://fonts.bunny.net data:; manifest-src 'self' https://checkout.shopflo.co https://wdc.netcoresmartech.com; media-src 'self' https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com; frame-src 'self' https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com https://cdn.moengage.com; worker-src 'self'; report-uri /on/demandware.store/Sites-MIRAI-Site/default/CSP-Report;",
+      "content-type": "text/html;charset=UTF-8",
+      "date": "Tue, 01 Dec 2026 08:09:58 GMT",
+      "expires": "Thu, 01 Dec 1994 16:00:00 GMT",
+      "pragma": "no-cache",
+      "server": "cloudflare",
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=3,cfOrigin;dur=280",
+      "set-cookie": "dw_dnt=0; Path=/; Secure; SameSite=None",
+      "speculation-rules": "\"/cdn-cgi/speculation\"",
+      "transfer-encoding": "chunked",
+      "vary": "accept-encoding",
+      "x-content-type-options": "nosniff",
+      "x-dw-request-base-id": "HAYr19aADmsBAAB_"
+    },
+    "raw_bytes": 71886,
+    "rendered_bytes": 100559,
+    "playwright_interactions": {
+      "clicked": [],
+      "tabs": []
+    }
+  },
+  "raw": {
+    "head": {
+      "html_attrs": {
+        "lang": "en"
+      },
+      "lang": "en",
+      "title": "Store Locater & Custom Studio | About Us | Pepe Jeans India",
+      "description": "Searching for a Pepe Jeans store near you or looking to customise your own identity into one of our products? Do not fret. Find it all on Pepe Jeans India.",
+      "robots": null,
+      "keywords": "Pepe Jeans London new collection. Discover the latest trends in fashion and accessories for women, men and kids.",
+      "viewport": "width=device-width, initial-scale=1",
+      "theme_color": null,
+      "canonical": [
+        "https://www.pepejeans.in/about-us.html"
+      ],
+      "hreflang": [
+        {
+          "hreflang": "x-default",
+          "href": "https://www.pepejeans.in/about-us.html"
+        }
+      ],
+      "prev_next": [],
+      "og": {},
+      "product_og": {},
+      "twitter": {},
+      "favicons_and_manifest": [
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "196x196",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "96x96",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "32x32",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "16x16",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "128x128",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "48x48",
+          "type": "image/x-icon"
+        }
+      ],
+      "resource_hints": [
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://fonts.googleapis.com",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://fonts.gstatic.com",
+          "as": null,
+          "crossorigin": ""
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://cdn.moengage.com/",
+          "as": null,
+          "crossorigin": "anonymous"
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://cdn.moengage.com/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://sdk-03.moengage.com/",
+          "as": null,
+          "crossorigin": "anonymous"
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://sdk-03.moengage.com/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://d1pdzcnm6xgxlz.cloudfront.net/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preload"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/v1796106891798/css/global_nc.css",
+          "as": "style",
+          "crossorigin": null
+        }
+      ],
+      "verification_meta_tags": [
+        {
+          "name": "google-site-verification",
+          "content": "UmxcfA8EHVu0U0dS1TukFD3sna6F2fLpgbjZO4VlVHM"
+        },
+        {
+          "name": "facebook-domain-verification",
+          "content": "szslohhpwiqw6ho52u6afi8oudd4ac"
+        }
+      ],
+      "other_meta_names": {
+        "google-site-verification": [
+          "UmxcfA8EHVu0U0dS1TukFD3sna6F2fLpgbjZO4VlVHM"
+        ],
+        "facebook-domain-verification": [
+          "szslohhpwiqw6ho52u6afi8oudd4ac"
+        ]
+      }
+    },
+    "structured_data": {
+      "block_count": 1,
+      "product_block_count": 0,
+      "product_block_valid_count": 0,
+      "blocks": [
+        {
+          "index": 1,
+          "location": "head",
+          "is_valid_json": true,
+          "top_type": "Organization",
+          "all_types": [
+            "Organization",
+            "ContactPoint"
+          ],
+          "parsed": {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Pepe Jeans India",
+            "url": "https://www.pepejeans.in/",
+            "logo": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/logo%402x.png",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "18002030543",
+              "contactType": "customer service",
+              "contactOption": "TollFree",
+              "areaServed": "IN"
+            },
+            "sameAs": [
+              "https://www.facebook.com/pepejeansindia",
+              "https://www.instagram.com/pepejeansindia/",
+              "https://www.youtube.com/channel/UCwV2hkDh20emLXr7nIgeBlw"
+            ]
+          },
+          "parse_error": null,
+          "parsed_prefix_recovered": null,
+          "trailing_unparsed": null,
+          "raw_fallback": null
+        }
+      ]
+    },
+    "microdata_rdfa": {
+      "microdata_itemscope_count": 0,
+      "microdata_itemtypes": [],
+      "microdata_itemprop_count": 0,
+      "microdata_itemprops_sample": [],
+      "rdfa_count": 0
+    },
+    "embedded_data": {
+      "has_next_data": false,
+      "has_initial_state": false,
+      "has_shopify_analytics": false,
+      "datalayer_pushes": [
+        "{\n'event': 'page_details',\n'pageType': 'contentPage',\n'pageTitle': pageTitle,\n'pageURL': 'https://www.pepejeans.in/about-us.html',\n'userId': '',\n'loggedIn': 'false',\n'email': '',\n...(pageType !== 'contentPage' && { \"contentGroup\": contentGroupName }",
+        "{\n      \"contentGroup\": \"Company Information Pages\" // Replace with dynamic content group name depending on visited section\n    }"
+      ],
+      "req_custom_datalayer": null,
+      "cquotient_params": [
+        "//<!-- /* <![CDATA[ (head-cquotient.js) */ var CQuotient = window.CQuotient = {}; CQuotient.clientId = 'bgrt-MIRAI'; CQuotient.realm = 'BGRT'; CQuotient.siteId = 'MIRAI'; CQuotient.instanceType = 'prd'; CQuotient.locale = 'default'; CQuotient.fbPixelId = '__UNKNOWN__'; CQuotient.activities = []; CQuotient.cqcid=''; CQuotient.cquid=''; CQuotient.cqeid=''; CQuotient.cqlid=''; CQuotient.apiHost='api.cquotient.com'; /* Turn this on to test against Staging Einstein */ /* CQuotient.useTest= true; */ CQuotient.useTest = ('true' === 'false'); CQuotient.initFromCookies = function () { var ca = document"
+      ],
+      "gtm_container_ids": [
+        "GTM-KBGXWM3"
+      ],
+      "sfcc_inline_vars": [
+        "//<!-- /* <![CDATA[ (head-active_data.js) */ var dw = (window.dw || {}); dw.ac = { _analytics: null, _events: [], _category: \"\", _searchData: \"\", _anact: \"\", _anact_nohit_tag: \"\", _analytics_enabled: \"true\", _timeZone: \"Asia/Calcutta\", _capture: function(configs) { if (Object.prototype.toString.call(configs) === \"[object Array]\") { configs.forEach(captureObject); return; } dw.ac._events.push(configs); }, capture: function() { dw.ac._capture(arguments); // send to CQ as well: if (window.CQuotient",
+        "//<!-- /* <![CDATA[ (head-cquotient.js) */ var CQuotient = window.CQuotient = {}; CQuotient.clientId = 'bgrt-MIRAI'; CQuotient.realm = 'BGRT'; CQuotient.siteId = 'MIRAI'; CQuotient.instanceType = 'prd'; CQuotient.locale = 'default'; CQuotient.fbPixelId = '__UNKNOWN__'; CQuotient.activities = []; CQuotient.cqcid=''; CQuotient.cquid=''; CQuotient.cqeid=''; CQuotient.cqlid=''; CQuotient.apiHost='api.cquotient.com'; /* Turn this on to test against Staging Einstein */ /* CQuotient.useTest= true; */ C",
+        "//<!-- /* <![CDATA[ */ function trackPage() { try{ var trackingUrl = \"https://www.pepejeans.in/on/demandware.store/Sites-MIRAI-Site/default/__Analytics-Start\"; var dwAnalytics = dw.__dwAnalytics.getTracker(trackingUrl); if (typeof dw.ac == \"undefined\") { dwAnalytics.trackPageView(); } else { dw.ac.setDWAnalytics(dwAnalytics); } }catch(err) {}; } /* ]]> */ // -->"
+      ],
+      "dom_data_attributes": []
+    },
+    "headings_h1_h3": [
+      {
+        "tag": "h1",
+        "text": "Pepe Jeans London",
+        "classes": [
+          "u-text-bold"
+        ]
+      },
+      {
+        "tag": "h2",
+        "text": "Store Locator",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "Custom Studio",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "Pepe Jeans Newsletter",
+        "classes": [
+          "subscribe-title"
+        ]
+      }
+    ],
+    "breadcrumbs": [],
+    "top_level_sections": [
+      "div#.container-fluid mt-3 about-us-section",
+      "div#cart-footer-container.d-none",
+      "div#page-footer"
+    ],
+    "content_and_attributes": {
+      "accordions": [],
+      "attributes": {},
+      "highlights": [],
+      "size_charts": [],
+      "delivery_returns_snippets": [],
+      "reviews_summary": null
+    },
+    "variants_and_pricing": {
+      "pid": null,
+      "sku_text": null,
+      "price_block_text": null,
+      "sale_price": null,
+      "mrp_compare_at": null,
+      "discount_label": null,
+      "colours": [],
+      "sizes": []
+    },
+    "images": {
+      "count": 5,
+      "gallery_count": 0,
+      "images": [
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/footer/company/aboutUs/1810_CSL-fit-guide.jpg",
+          "data_src": null,
+          "srcset": null,
+          "alt": null,
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": " https://d1pdzcnm6xgxlz.cloudfront.net/content/images/footer/company/aboutUs/1810_CSL-custom-studio.jpg",
+          "data_src": null,
+          "srcset": null,
+          "alt": null,
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Secure+Payments.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Secure Payments",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Quality+Assurance.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Easy Returns",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Easy+Returns.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Quality Assurance",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        }
+      ],
+      "other_main_images": []
+    },
+    "urls_and_links": {
+      "url_pattern": {
+        "path": "/about-us.html",
+        "segments": [
+          "about-us.html"
+        ],
+        "ends_with_html": true,
+        "trailing_slash": false,
+        "query": ""
+      },
+      "related_sections": [],
+      "collection": null
+    },
+    "main_text_length": 2091,
+    "main_text_preview": "Home / About Us Pepe Jeans London Born in 1973 on the streets of Portobello, worn around the world today. Pepe Jeans India is a part of AWWG (All We Wear Group). As a denim pioneer we have consistently reinvented the definition of denim to keep up with the trends. We are an iconic brand that is synonymously associated with denim and limitless creativity. Pepe Jeans in India has 180+ exclusive retail outlets, is available across leading department and multi-brand stores. We are available across leading ecommerce platforms. You can find our widest range on our direct to consumer channel www.pepejeans.in AWWG is a global fashion group that brings together the iconic brands Pepe Jeans London, Hackett, and Façonnable. The group also holds the Iberia Agency (Spain & Portugal) for PVH (Tommy Hilfiger & Calvin Klein) and the Iberia agency for G-III (Karl Lagerfeld, DKNY, Donna Karan & Converse). We’re a group that focuses on building brand equity & operations excellence through enhancing our p"
+  },
+  "rendered": {
+    "head": {
+      "html_attrs": {
+        "lang": "en"
+      },
+      "lang": "en",
+      "title": "Store Locater & Custom Studio | About Us | Pepe Jeans India",
+      "description": "Searching for a Pepe Jeans store near you or looking to customise your own identity into one of our products? Do not fret. Find it all on Pepe Jeans India.",
+      "robots": null,
+      "keywords": "Pepe Jeans London new collection. Discover the latest trends in fashion and accessories for women, men and kids.",
+      "viewport": "width=device-width, initial-scale=1",
+      "theme_color": null,
+      "canonical": [
+        "https://www.pepejeans.in/about-us.html"
+      ],
+      "hreflang": [
+        {
+          "hreflang": "x-default",
+          "href": "https://www.pepejeans.in/about-us.html"
+        }
+      ],
+      "prev_next": [],
+      "og": {},
+      "product_og": {},
+      "twitter": {},
+      "favicons_and_manifest": [
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "196x196",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "96x96",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "32x32",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "16x16",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "128x128",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "48x48",
+          "type": "image/x-icon"
+        }
+      ],
+      "resource_hints": [
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://fonts.googleapis.com",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://fonts.gstatic.com",
+          "as": null,
+          "crossorigin": ""
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://cdn.moengage.com/",
+          "as": null,
+          "crossorigin": "anonymous"
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://cdn.moengage.com/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://sdk-03.moengage.com/",
+          "as": null,
+          "crossorigin": "anonymous"
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://sdk-03.moengage.com/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://d1pdzcnm6xgxlz.cloudfront.net/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://pdp.gokwik.co",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://api.gokwik.co",
+          "as": null,
+          "crossorigin": null
+        }
+      ],
+      "verification_meta_tags": [
+        {
+          "name": "google-site-verification",
+          "content": "UmxcfA8EHVu0U0dS1TukFD3sna6F2fLpgbjZO4VlVHM"
+        },
+        {
+          "name": "facebook-domain-verification",
+          "content": "szslohhpwiqw6ho52u6afi8oudd4ac"
+        }
+      ],
+      "other_meta_names": {
+        "google-site-verification": [
+          "UmxcfA8EHVu0U0dS1TukFD3sna6F2fLpgbjZO4VlVHM"
+        ],
+        "facebook-domain-verification": [
+          "szslohhpwiqw6ho52u6afi8oudd4ac"
+        ]
+      }
+    },
+    "structured_data": {
+      "block_count": 1,
+      "product_block_count": 0,
+      "product_block_valid_count": 0,
+      "blocks": [
+        {
+          "index": 1,
+          "location": "head",
+          "is_valid_json": true,
+          "top_type": "Organization",
+          "all_types": [
+            "Organization",
+            "ContactPoint"
+          ],
+          "parsed": {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Pepe Jeans India",
+            "url": "https://www.pepejeans.in/",
+            "logo": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/logo%402x.png",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "18002030543",
+              "contactType": "customer service",
+              "contactOption": "TollFree",
+              "areaServed": "IN"
+            },
+            "sameAs": [
+              "https://www.facebook.com/pepejeansindia",
+              "https://www.instagram.com/pepejeansindia/",
+              "https://www.youtube.com/channel/UCwV2hkDh20emLXr7nIgeBlw"
+            ]
+          },
+          "parse_error": null,
+          "parsed_prefix_recovered": null,
+          "trailing_unparsed": null,
+          "raw_fallback": null
+        }
+      ]
+    },
+    "microdata_rdfa": {
+      "microdata_itemscope_count": 0,
+      "microdata_itemtypes": [],
+      "microdata_itemprop_count": 0,
+      "microdata_itemprops_sample": [],
+      "rdfa_count": 0
+    },
+    "embedded_data": {
+      "has_next_data": false,
+      "has_initial_state": false,
+      "has_shopify_analytics": false,
+      "datalayer_pushes": [
+        "{\n'event': 'page_details',\n'pageType': 'contentPage',\n'pageTitle': pageTitle,\n'pageURL': 'https://www.pepejeans.in/about-us.html',\n'userId': '',\n'loggedIn': 'false',\n'email': '',\n...(pageType !== 'contentPage' && { \"contentGroup\": contentGroupName }",
+        "{\n      \"contentGroup\": \"Company Information Pages\" // Replace with dynamic content group name depending on visited section\n    }"
+      ],
+      "req_custom_datalayer": null,
+      "cquotient_params": [
+        "//<!-- /* <![CDATA[ (head-cquotient.js) */ var CQuotient = window.CQuotient = {}; CQuotient.clientId = 'bgrt-MIRAI'; CQuotient.realm = 'BGRT'; CQuotient.siteId = 'MIRAI'; CQuotient.instanceType = 'prd'; CQuotient.locale = 'default'; CQuotient.fbPixelId = '__UNKNOWN__'; CQuotient.activities = []; CQuotient.cqcid=''; CQuotient.cquid=''; CQuotient.cqeid=''; CQuotient.cqlid=''; CQuotient.apiHost='api.cquotient.com'; /* Turn this on to test against Staging Einstein */ /* CQuotient.useTest= true; */ CQuotient.useTest = ('true' === 'false'); CQuotient.initFromCookies = function () { var ca = document"
+      ],
+      "gtm_container_ids": [
+        "GTM-KBGXWM3"
+      ],
+      "sfcc_inline_vars": [
+        "//<!-- /* <![CDATA[ (head-active_data.js) */ var dw = (window.dw || {}); dw.ac = { _analytics: null, _events: [], _category: \"\", _searchData: \"\", _anact: \"\", _anact_nohit_tag: \"\", _analytics_enabled: \"true\", _timeZone: \"Asia/Calcutta\", _capture: function(configs) { if (Object.prototype.toString.call(configs) === \"[object Array]\") { configs.forEach(captureObject); return; } dw.ac._events.push(configs); }, capture: function() { dw.ac._capture(arguments); // send to CQ as well: if (window.CQuotient",
+        "//<!-- /* <![CDATA[ (head-cquotient.js) */ var CQuotient = window.CQuotient = {}; CQuotient.clientId = 'bgrt-MIRAI'; CQuotient.realm = 'BGRT'; CQuotient.siteId = 'MIRAI'; CQuotient.instanceType = 'prd'; CQuotient.locale = 'default'; CQuotient.fbPixelId = '__UNKNOWN__'; CQuotient.activities = []; CQuotient.cqcid=''; CQuotient.cquid=''; CQuotient.cqeid=''; CQuotient.cqlid=''; CQuotient.apiHost='api.cquotient.com'; /* Turn this on to test against Staging Einstein */ /* CQuotient.useTest= true; */ C",
+        "//<!-- /* <![CDATA[ */ function trackPage() { try{ var trackingUrl = \"https://www.pepejeans.in/on/demandware.store/Sites-MIRAI-Site/default/__Analytics-Start\"; var dwAnalytics = dw.__dwAnalytics.getTracker(trackingUrl); if (typeof dw.ac == \"undefined\") { dwAnalytics.trackPageView(); } else { dw.ac.setDWAnalytics(dwAnalytics); } }catch(err) {}; } /* ]]> */ // -->"
+      ],
+      "dom_data_attributes": []
+    },
+    "headings_h1_h3": [
+      {
+        "tag": "h1",
+        "text": "Pepe Jeans London",
+        "classes": [
+          "u-text-bold"
+        ]
+      },
+      {
+        "tag": "h2",
+        "text": "Store Locator",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "Custom Studio",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "Pepe Jeans Newsletter",
+        "classes": [
+          "subscribe-title"
+        ]
+      }
+    ],
+    "breadcrumbs": [],
+    "top_level_sections": [
+      "div#.container-fluid mt-3 about-us-section",
+      "div#cart-footer-container.d-none",
+      "div#page-footer"
+    ],
+    "content_and_attributes": {
+      "accordions": [],
+      "attributes": {},
+      "highlights": [],
+      "size_charts": [],
+      "delivery_returns_snippets": [],
+      "reviews_summary": null
+    },
+    "variants_and_pricing": {
+      "pid": null,
+      "sku_text": null,
+      "price_block_text": null,
+      "sale_price": null,
+      "mrp_compare_at": null,
+      "discount_label": null,
+      "colours": [],
+      "sizes": []
+    },
+    "images": {
+      "count": 6,
+      "gallery_count": 0,
+      "images": [
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/footer/company/aboutUs/1810_CSL-fit-guide.jpg",
+          "data_src": null,
+          "srcset": null,
+          "alt": null,
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": " https://d1pdzcnm6xgxlz.cloudfront.net/content/images/footer/company/aboutUs/1810_CSL-custom-studio.jpg",
+          "data_src": null,
+          "srcset": null,
+          "alt": null,
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Secure+Payments.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Secure Payments",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Quality+Assurance.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Easy Returns",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Easy+Returns.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Quality Assurance",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw350ab52a/images/india-flag-icon.webp",
+          "data_src": null,
+          "srcset": null,
+          "alt": "",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        }
+      ],
+      "other_main_images": []
+    },
+    "urls_and_links": {
+      "url_pattern": {
+        "path": "/about-us.html",
+        "segments": [
+          "about-us.html"
+        ],
+        "ends_with_html": true,
+        "trailing_slash": false,
+        "query": ""
+      },
+      "related_sections": [],
+      "collection": null
+    },
+    "main_text_length": 2091,
+    "main_text_preview": "Home / About Us Pepe Jeans London Born in 1973 on the streets of Portobello, worn around the world today. Pepe Jeans India is a part of AWWG (All We Wear Group). As a denim pioneer we have consistently reinvented the definition of denim to keep up with the trends. We are an iconic brand that is synonymously associated with denim and limitless creativity. Pepe Jeans in India has 180+ exclusive retail outlets, is available across leading department and multi-brand stores. We are available across leading ecommerce platforms. You can find our widest range on our direct to consumer channel www.pepejeans.in AWWG is a global fashion group that brings together the iconic brands Pepe Jeans London, Hackett, and Façonnable. The group also holds the Iberia Agency (Spain & Portugal) for PVH (Tommy Hilfiger & Calvin Klein) and the Iberia agency for G-III (Karl Lagerfeld, DKNY, Donna Karan & Converse). We’re a group that focuses on building brand equity & operations excellence through enhancing our p"
+  },
+  "rendered_only_diff": {
+    "images_added_by_js": [
+      "/on/demandware.static/Sites-MIRAI-Site/-/default/dw350ab52a/images/india-flag-icon.webp"
+    ],
+    "main_text_length_raw": 2091,
+    "main_text_length_rendered": 2091,
+    "text_delta_chars": 0
+  }
+}

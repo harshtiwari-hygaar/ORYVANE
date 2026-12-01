@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <sitemap>
+        <loc>https://www.pepejeans.in/sitemap_0-product.xml</loc>
+        <lastmod>2026-11-30T05:16:46+00:00</lastmod>
+    </sitemap>
+    <sitemap>
+        <loc>https://www.pepejeans.in/sitemap_1-image.xml</loc>
+        <lastmod>2026-11-30T05:16:46+00:00</lastmod>
+    </sitemap>
+    <sitemap>
+        <loc>https://www.pepejeans.in/sitemap_2-category.xml</loc>
+        <lastmod>2026-11-30T05:16:46+00:00</lastmod>
+    </sitemap>
+    <sitemap>
+        <loc>https://www.pepejeans.in/sitemap_3-content.xml</loc>
+        <lastmod>2026-11-30T05:16:46+00:00</lastmod>
+    </sitemap>
+    <sitemap>
+        <loc>https://www.pepejeans.in/sitemap_4.xml</loc>
+        <lastmod>2026-11-30T05:16:46+00:00</lastmod>
+    </sitemap>
+</sitemapindex>

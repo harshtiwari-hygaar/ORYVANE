@@ -1,0 +1,297 @@
+{
+  "collection_url": "https://www.pepejeans.in/new-arrivals/men",
+  "robots_txt_note": "Filter/sort URLs (/search/show/?cgid=...&prefn1=..., /?*srule=..., /*?cgid=*) are disallowed in robots.txt and therefore were not fetched; observed from 21.html DOM only.",
+  "probes": [
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "tile_count": 12,
+      "sample_tiles": [
+        "/men-raw-stretchable-bootcut-jeans/8905875869849.html",
+        "/men-bootcut-mid-rise-stretchable-jeans/8905875828860.html",
+        "/men-dark-wash-stretchable-bootcut-jeans/8905875869726.html",
+        "/men-black-baggy-fit-mid-rise-jeans/8905875828938.html",
+        "/men-blue-mid-rise-stretchable-jeans/8905875870050.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?page=2",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?page=2",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men?page=2"
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "tile_count": 12,
+      "sample_tiles": [
+        "/men-navy-printed-slim-fit-short-sleeve-t-shirt/8905875831860.html",
+        "/men-green-printed-slim-fit-short-sleeve-t-shirt/8905875831921.html",
+        "/men-beige-printed-slim-fit-short-sleeve-t-shirt/8905875831983.html",
+        "/men-yellow-solid-stretchable-polo-t-shirt/8905875830962.html",
+        "/men-orange-solid-stretchable-polo-t-shirt/8905875831020.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "tile_count": 60,
+      "sample_tiles": [
+        "/men-raw-stretchable-bootcut-jeans/8905875869849.html",
+        "/men-bootcut-mid-rise-stretchable-jeans/8905875828860.html",
+        "/men-dark-wash-stretchable-bootcut-jeans/8905875869726.html",
+        "/men-black-baggy-fit-mid-rise-jeans/8905875828938.html",
+        "/men-blue-mid-rise-stretchable-jeans/8905875870050.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?start=60&sz=60",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?start=60&sz=60",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "tile_count": 60,
+      "sample_tiles": [
+        "/men-pink-solid-short-sleeve-shirt/8905875710660.html",
+        "/men-blue-solid-short-sleeve-shirt/8905875710721.html",
+        "/men-green-solid-short-sleeve-shirt/8905875710783.html",
+        "/men-green-solid-short-sleeve-shirt/8905875710844.html",
+        "/men-beige-solid-short-sleeve-shirt/8905875710905.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?start=120&sz=60",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?start=120&sz=60",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "tile_count": 60,
+      "sample_tiles": [
+        "/men-dark-blue-mid-rise-slim-fit-stretchable-jeans/8905875495895.html",
+        "/men-grey-textured-logo-print-sweatshirt/8905875550334.html",
+        "/men-olive-green-multi-pocket-utility-jacket/8905875529590.html",
+        "/men-white-self-textured-casual-shirt/8905875514305.html",
+        "/men-grey-oversized-utility-pockets-denim-shirt/8905875511892.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?start=180&sz=60",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?start=180&sz=60",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "tile_count": 60,
+      "sample_tiles": [
+        "/men-green-botanical-leaf-print-full-sleeve-shirt/8905875555612.html",
+        "/men-white-check-full-sleeve-shirt/8905875504108.html",
+        "/men-ivory-textured-zip-neck-polo/8905875453628.html",
+        "/men-dark-blue-mid-rise-straight-fit-cargo-denim/8905875496151.html",
+        "/men-green-overdyed-mid-rise-utility-stretch-cargo-pants/8905875457350.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?start=240&sz=60",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?start=240&sz=60",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "tile_count": 60,
+      "sample_tiles": [
+        "/men-blue-mid-rise-slim-fit-powerflex-jeans/8905875493099.html",
+        "/men-grey-skinny-fit-ankle-length-gymindigo-jeans/8905875483410.html",
+        "/men-blue-mid-rise-slim-fit-distressed-powerflex-jeans/8905875499428.html",
+        "/men-black-low-rise-slim-fit-tapered-jeans/8905875496298.html",
+        "/men-blue-mid-rise-slim-fit-stretchable-jeans/8905875498193.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?start=300&sz=60",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?start=300&sz=60",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "tile_count": 60,
+      "sample_tiles": [
+        "/men-ecru-graphic-print-relaxed-fit-t-shirt/8905875452133.html",
+        "/men-green-horizontal-stripe-relaxed-fit-t-shirt/8905875460770.html",
+        "/men-grey-horizontal-stripe-relaxed-fit-t-shirt/8905875460824.html",
+        "/men-black-washed-denim-short/8905875502050.html",
+        "/men-black-all-over-floral-print-crew-neck-t-shirt/8905875463979.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?start=360&sz=60",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?start=360&sz=60",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "tile_count": 1,
+      "sample_tiles": [
+        "/men-sky-blue-all-over-print-short-sleeve-t-shirt/8905875459859.html"
+      ]
+    },
+    {
+      "url": "https://www.pepejeans.in/new-arrivals/men?sz=200",
+      "final_url": "https://www.pepejeans.in/new-arrivals/men?sz=200",
+      "status_code": 200,
+      "canonical": [
+        "https://www.pepejeans.in/new-arrivals/men"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "tile_count": 200,
+      "sample_tiles": [
+        "/men-raw-stretchable-bootcut-jeans/8905875869849.html",
+        "/men-bootcut-mid-rise-stretchable-jeans/8905875828860.html",
+        "/men-dark-wash-stretchable-bootcut-jeans/8905875869726.html",
+        "/men-black-baggy-fit-mid-rise-jeans/8905875828938.html",
+        "/men-blue-mid-rise-stretchable-jeans/8905875870050.html"
+      ]
+    }
+  ],
+  "total_unique_products_seen_across_sz60_slices": 361,
+  "selected_20_pdps_verified_in_collection_count": 20,
+  "selected_20_pdps_found": [
+    {
+      "n": "01",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 1
+    },
+    {
+      "n": "02",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 7
+    },
+    {
+      "n": "03",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 6
+    },
+    {
+      "n": "04",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=180&sz=60",
+      "index_in_slice": 51
+    },
+    {
+      "n": "05",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 50
+    },
+    {
+      "n": "06",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 56
+    },
+    {
+      "n": "07",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 48
+    },
+    {
+      "n": "08",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=60&sz=60",
+      "index_in_slice": 10
+    },
+    {
+      "n": "09",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 12
+    },
+    {
+      "n": "10",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 39
+    },
+    {
+      "n": "11",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?sz=60",
+      "index_in_slice": 16
+    },
+    {
+      "n": "12",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=60&sz=60",
+      "index_in_slice": 46
+    },
+    {
+      "n": "13",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=60&sz=60",
+      "index_in_slice": 49
+    },
+    {
+      "n": "14",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=60&sz=60",
+      "index_in_slice": 19
+    },
+    {
+      "n": "15",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=60&sz=60",
+      "index_in_slice": 28
+    },
+    {
+      "n": "16",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=120&sz=60",
+      "index_in_slice": 11
+    },
+    {
+      "n": "17",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=180&sz=60",
+      "index_in_slice": 27
+    },
+    {
+      "n": "18",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=60&sz=60",
+      "index_in_slice": 57
+    },
+    {
+      "n": "19",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=120&sz=60",
+      "index_in_slice": 46
+    },
+    {
+      "n": "20",
+      "probe_url": "https://www.pepejeans.in/new-arrivals/men?start=120&sz=60",
+      "index_in_slice": 48
+    }
+  ],
+  "selected_20_pdps_missing": []
+}

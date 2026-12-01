@@ -1,0 +1,2591 @@
+{
+  "n": "20",
+  "page_type": "pdp",
+  "category": "trouser",
+  "http": {
+    "requested_url": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+    "final_url": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+    "rendered_final_url": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+    "status_code": 200,
+    "rendered_status_code": 200,
+    "redirects": [],
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "no-cache, no-store, must-revalidate",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a6309a166f175649-DEL",
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-security-policy": "frame-ancestors 'self' https://*.nitrocommerce.ai https://fp.nitrocommerce.io https://t.makehook.ws;",
+      "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://*.nitrocommerce.ai 'https://checkout.shopflo.co' https://js.boxx.ai https://p.cquotient.com https://connect.facebook.net https://www.google-analytics.com https://unpkg.com https://www.googletagmanager.com https://cdn.cquotient.com https://code.jquery.com https://*.gokwik.co https://*.netcoresmartech.com https://*.shopflo.com https://swopstore.com https://cdn.moengage.com https://app-cdn.moengage.com 'unsafe-inline' 'unsafe-eval'; script-src-elem 'self' https://*.nitrocommerce.ai https://checkout.shopflo.co https://js.boxx.ai https://p.cquotient.com https://connect.facebook.net https://www.google-analytics.com https://unpkg.com https://www.googletagmanager.com https://cdn.cquotient.com https://code.jquery.com https://*.gokwik.co https://*.netcoresmartech.com https://*.shopflo.com https://swopstore.com https://cdn.moengage.com https://app-cdn.moengage.com 'unsafe-inline'; style-src 'self' https://unpkg.com https://fonts.googleapis.com https://cdn.moengage.com https://app-cdn.moengage.com https://fonts.bunny.net 'unsafe-inline'; img-src 'self' https://*.nitrocommerce.ai https://t.makehook.ws https://www.facebook.com https://www.google.com https://www.google-analytics.com https://*.shopflo.com https://*.gokwik.co https://d1pdzcnm6xgxlz.cloudfront.net https://*.salesforce.com https://moe-email-campaigns.s3.amazonaws.com https://image.moengage.com https://image-eu.moengage.com https://image-ap1.moengage.com https://image-04.moengage.com https://image-06.moengage.com data:; connect-src 'self' https://*.nitrocommerce.ai https://t.makehook.ws https://checkout.shopflo.co https://api.shopflo.co https://loki.boxx.ai https://wdc.netcoresmartech.com https://p.cquotient.com https://www.google-analytics.com https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com https://*.facebook.com https://*.facebook.net https://sdk-01.moengage.com https://sdk-02.moengage.com https://sdk-03.moengage.com https://sdk-04.moengage.com https://sdk-06.moengage.com; font-src 'self' https://unpkg.com https://fonts.gstatic.com https://fonts.bunny.net data:; manifest-src 'self' https://checkout.shopflo.co https://wdc.netcoresmartech.com; media-src 'self' https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com; frame-src 'self' https://*.shopflo.com https://*.gokwik.co https://*.netcoresmartech.com https://d1pdzcnm6xgxlz.cloudfront.net https://swopstore.com https://cdn.moengage.com; worker-src 'self'; report-uri /on/demandware.store/Sites-MIRAI-Site/default/CSP-Report;",
+      "content-type": "text/html;charset=UTF-8",
+      "date": "Tue, 01 Dec 2026 08:08:05 GMT",
+      "expires": "Thu, 01 Dec 1994 16:00:00 GMT",
+      "pragma": "no-cache",
+      "server": "cloudflare",
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=5,cfOrigin;dur=720",
+      "set-cookie": "__cqact=%5B%7B%22activityType%22%3A%22addToCart%22%2C%22parameters%22%3A%7B%22cookieId%22%3A%22%22%2C%22userId%22%3A%22%22%2C%22product%22%3A%7B%22id%22%3A%22PM2100063%22%2C%22sku%22%3A%228905875552116%22%2C%22quantity%22%3A1%2C%22changeQty%22%3A1%7D%2C%22realm%22%3A%22BGRT%22%2C%22siteId%22%3A%22MIRAI%22%2C%22instanceType%22%3A%22prd%22%2C%22locale%22%3A%22default%22%7D%7D%5D; Path=/; Secure; SameSite=None",
+      "speculation-rules": "\"/cdn-cgi/speculation\"",
+      "transfer-encoding": "chunked",
+      "vary": "accept-encoding",
+      "x-content-type-options": "nosniff",
+      "x-dw-request-base-id": "HAYhhWSADmsBAAB_"
+    },
+    "raw_bytes": 147854,
+    "rendered_bytes": 291163,
+    "playwright_interactions": {
+      "clicked": [
+        "Product Details",
+        "Model Fit Details",
+        "Care",
+        "Composition",
+        "Additional Details"
+      ],
+      "tabs": [
+        "IN",
+        "CM",
+        "Product Description",
+        "Product Details",
+        "Model Fit Details",
+        "Care",
+        "Composition",
+        "Additional Details"
+      ]
+    }
+  },
+  "raw": {
+    "head": {
+      "html_attrs": {
+        "lang": "en"
+      },
+      "lang": "en",
+      "title": "Men Green Mid Rise Straight Fit Sweatpant | Pepe Jeans India",
+      "description": "Buy Men Green Mid Rise Straight Fit Sweatpant online at Pepe Jeans India. Discover a great selection of Pants clothing online.",
+      "robots": "index, follow",
+      "keywords": "Pepe Jeans London new collection. Discover the latest trends in fashion and accessories for women, men and kids.",
+      "viewport": "width=device-width, initial-scale=1",
+      "theme_color": null,
+      "canonical": [
+        "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html"
+      ],
+      "hreflang": [
+        {
+          "hreflang": "x-default",
+          "href": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html"
+        }
+      ],
+      "prev_next": [],
+      "og": {
+        "og:type": [
+          "product"
+        ],
+        "og:site_name": [
+          "Pepe Jeans India"
+        ],
+        "og:price:amount": [
+          "1999.00"
+        ],
+        "og:price:currency": [
+          "INR"
+        ],
+        "og:title": [
+          "Men Green Mid Rise Straight Fit Sweatpant | Pepe Jeans India"
+        ],
+        "og:url": [
+          "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html"
+        ],
+        "og:description": [
+          "Buy Men Green Mid Rise Straight Fit Sweatpant online at Pepe Jeans India. Discover a great selection of online."
+        ]
+      },
+      "product_og": {},
+      "twitter": {},
+      "favicons_and_manifest": [
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "196x196",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "96x96",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "32x32",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "16x16",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "128x128",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "48x48",
+          "type": "image/x-icon"
+        }
+      ],
+      "resource_hints": [
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://fonts.googleapis.com",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://fonts.gstatic.com",
+          "as": null,
+          "crossorigin": ""
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://cdn.moengage.com/",
+          "as": null,
+          "crossorigin": "anonymous"
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://cdn.moengage.com/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://sdk-03.moengage.com/",
+          "as": null,
+          "crossorigin": "anonymous"
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://sdk-03.moengage.com/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://d1pdzcnm6xgxlz.cloudfront.net/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preload"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/v1796106891798/css/global_nc.css",
+          "as": "style",
+          "crossorigin": null
+        }
+      ],
+      "verification_meta_tags": [
+        {
+          "name": "google-site-verification",
+          "content": "UmxcfA8EHVu0U0dS1TukFD3sna6F2fLpgbjZO4VlVHM"
+        },
+        {
+          "name": "facebook-domain-verification",
+          "content": "szslohhpwiqw6ho52u6afi8oudd4ac"
+        }
+      ],
+      "other_meta_names": {
+        "google-site-verification": [
+          "UmxcfA8EHVu0U0dS1TukFD3sna6F2fLpgbjZO4VlVHM"
+        ],
+        "facebook-domain-verification": [
+          "szslohhpwiqw6ho52u6afi8oudd4ac"
+        ]
+      }
+    },
+    "structured_data": {
+      "block_count": 2,
+      "product_block_count": 2,
+      "product_block_valid_count": 0,
+      "blocks": [
+        {
+          "index": 1,
+          "location": "head",
+          "is_valid_json": true,
+          "top_type": "Organization",
+          "all_types": [
+            "Organization",
+            "ContactPoint"
+          ],
+          "parsed": {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Pepe Jeans India",
+            "url": "https://www.pepejeans.in/",
+            "logo": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/logo%402x.png",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "18002030543",
+              "contactType": "customer service",
+              "contactOption": "TollFree",
+              "areaServed": "IN"
+            },
+            "sameAs": [
+              "https://www.facebook.com/pepejeansindia",
+              "https://www.instagram.com/pepejeansindia/",
+              "https://www.youtube.com/channel/UCwV2hkDh20emLXr7nIgeBlw"
+            ]
+          },
+          "parse_error": null,
+          "parsed_prefix_recovered": null,
+          "trailing_unparsed": null,
+          "raw_fallback": null
+        },
+        {
+          "index": 2,
+          "location": "body",
+          "is_valid_json": false,
+          "top_type": "Product",
+          "all_types": [
+            "Product",
+            "Brand",
+            "ProductGroup",
+            "Offer"
+          ],
+          "parsed": null,
+          "parse_error": "Extra data: line 37 column 13 (char 2912)",
+          "parsed_prefix_recovered": {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "Men Green Mid Rise Straight Fit Sweatpant",
+            "url": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+            "image": [
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw078851e2/bottoms/8905875552109-9.JPG",
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9f9fd9b/bottoms/8905875552109-10.JPG",
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw42946e34/bottoms/8905875552109-11.JPG",
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw093cac48/bottoms/8905875552109-12.JPG",
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw85ddf18b/bottoms/8905875552109-13.JPG"
+            ],
+            "description": "Stay comfortable and effortlessly stylish with these Men’s Dark Green Straight-Leg Fleece Sweatpants, designed for everyday wear and ultimate ease. Crafted from a premium blend of soft fleece fabric, these sweatpants offer a cozy, plush feel that keeps you warm while maintaining breathability. The rich dark green color adds a refined yet casual touch, making them versatile for lounging at home, casual outings, or light workouts. Featuring a relaxed straight-leg fit, these sweatpants provide unrestricted movement, while the elasticated waistband with an adjustable drawstring ensures a secure, personalized fit. The fabric’s smooth finish on the outside and gentle brushed texture inside create an ideal balance of durability and comfort. Minimalist in design, these sweatpants can be effortlessly paired with hoodies, t-shirts, or sweatshirts, giving you a go-to piece for all seasons. Rib-free hems maintain a classic straight fall, making them suitable for a slightly more polished athleisure look. Perfect for pairing with sneakers for a laid-back vibe, they bring together functionality, comfort, and style in one staple garment. Whether you’re relaxing indoors or stepping out for errands, these sweatpants deliver unmatched ease and timeless appeal.",
+            "brand": {
+              "@type": "Brand",
+              "name": "Pepe Jeans"
+            },
+            "sku": "PM2100063678XL",
+            "gtin13": "8905875552116",
+            "size": "XL",
+            "mpn": "PM2100063",
+            "isVariantOf": {
+              "@type": "ProductGroup",
+              "productGroupID": "PM2100063",
+              "name": "Men Green Mid Rise Straight Fit Sweatpant",
+              "url": "https://www.pepejeans.in/men-black-mid-rise-straight-fit-sweatpant/PM2100063.html"
+            },
+            "offers": {
+              "@type": "Offer",
+              "url": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+              "priceCurrency": "INR",
+              "price": "1999.00",
+              "availability": "https://schema.org/InStock"
+            }
+          },
+          "trailing_unparsed": ",\n            \"aggregateRating\": {\n                \"@type\": \"AggregateRating\",\n                \"ratingValue\": \"1.0\",\n                \"reviewCount\": 1\n            }",
+          "raw_fallback": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Product\",\n    \"name\": \"Men Green Mid Rise Straight Fit Sweatpant\",\n    \"url\": \"https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html\",\n    \"image\": [\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw078851e2/bottoms/8905875552109-9.JPG\",\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9f9fd9b/bottoms/8905875552109-10.JPG\",\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw42946e34/bottoms/8905875552109-11.JPG\",\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw093cac48/bottoms/8905875552109-12.JPG\",\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw85ddf18b/bottoms/8905875552109-13.JPG\"\n    ],\n    \"description\": \"Stay comfortable and effortlessly stylish with these Men’s Dark Green Straight-Leg Fleece Sweatpants, designed for everyday wear and ultimate ease. Crafted from a premium blend of soft fleece fabric, these sweatpants offer a cozy, plush feel that keeps you warm while maintaining breathability. The rich dark green color adds a refined yet casual touch, making them versatile for lounging at home, casual outings, or light workouts. Featuring a relaxed straight-leg fit, these sweatpants provide unrestricted movement, while the elasticated waistband with an adjustable drawstring ensures a secure, personalized fit. The fabric’s smooth finish on the outside and gentle brushed texture inside create an ideal balance of durability and comfort. Minimalist in design, these sweatpants can be effortlessly paired with hoodies, t-shirts, or sweatshirts, giving you a go-to piece for all seasons. Rib-free hems maintain a classic straight fall, making them suitable for a slightly more polished athleisure look. Perfect for pairing with sneakers for a laid-back vibe, they bring together functionality, comfort, and style in one staple garment. Whether you’re relaxing indoors or stepping out for errands, these sweatpants deliver unmatched ease and timeless appeal.\",\n    \"brand\": {\n        \"@type\": \"Brand\",\n        \"name\": \"Pepe Jeans\"\n    },\n    \"sku\": \"PM2100063678XL\",\n    \"gtin13\": \"8905875552116\",\n    \"size\": \"XL\",\n    \"mpn\": \"PM2100063\",\n    \"isVariantOf\": {\n        \"@type\": \"ProductGroup\",\n        \"productGroupID\": \"PM2100063\",\n        \"name\": \"Men Green Mid Rise Straight Fit Sweatpant\",\n        \"url\": \"https://www.pepejeans.in/men-black-mid-rise-straight-fit-sweatpant/PM2100063.html\"\n    },\n    \"offers\": {\n        \"@type\": \"Offer\",\n        \"url\": \"https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html\",\n        \"priceCurrency\": \"INR\",\n        \"price\": \"1999.00\",\n        \"availability\": \"https://schema.org/InStock\"\n    }\n}\n        \n            ,\n            \"aggregateRating\": {\n                \"@type\": \"AggregateRating\",\n                \"ratingValue\": \"1.0\",\n                \"reviewCount\": 1\n            }"
+        }
+      ]
+    },
+    "microdata_rdfa": {
+      "microdata_itemscope_count": 0,
+      "microdata_itemtypes": [],
+      "microdata_itemprop_count": 10,
+      "microdata_itemprops_sample": [
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        }
+      ],
+      "rdfa_count": 0
+    },
+    "embedded_data": {
+      "has_next_data": false,
+      "has_initial_state": false,
+      "has_shopify_analytics": false,
+      "datalayer_pushes": [
+        "{\n'event': 'page_details',\n'pageType': 'pdp',\n'pageTitle': pageTitle,\n'pageURL': 'https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html',\n'userId': '',\n'loggedIn': 'false',\n'email': '',\n...(pageType !== 'contentPage' && { \"contentGroup\": contentGroupName }",
+        "{ ecommerce: null }"
+      ],
+      "req_custom_datalayer": [
+        {
+          "event": "view_item",
+          "ecommerce": {
+            "items": [
+              {
+                "item_name": "Men Green Mid Rise Straight Fit Sweatpant",
+                "item_id": "8905875552116",
+                "price": 1999,
+                "style_code": "PM2100063",
+                "sku_code": "PM2100063678XL",
+                "option_id": "PM2100063_DEEP GREEN",
+                "material_sku_code": "PM2100063_DEEP GREEN_XL",
+                "item_variant": "{\"color\":\"DEEP GREEN\",\"size\":\"XL\"}",
+                "item_brand": "Pepe Jeans London, India",
+                "item_category3": "Pants",
+                "item_category2": "Clothing",
+                "item_category": "Men",
+                "index": 1,
+                "item_list_name": "Search Results",
+                "quantity": 1
+              }
+            ]
+          }
+        }
+      ],
+      "cquotient_params": [
+        "//<!-- /* <![CDATA[ (head-cquotient.js) */ var CQuotient = window.CQuotient = {}; CQuotient.clientId = 'bgrt-MIRAI'; CQuotient.realm = 'BGRT'; CQuotient.siteId = 'MIRAI'; CQuotient.instanceType = 'prd'; CQuotient.locale = 'default'; CQuotient.fbPixelId = '__UNKNOWN__'; CQuotient.activities = []; CQuotient.cqcid=''; CQuotient.cquid=''; CQuotient.cqeid=''; CQuotient.cqlid=''; CQuotient.apiHost='api.cquotient.com'; /* Turn this on to test against Staging Einstein */ /* CQuotient.useTest= true; */ CQuotient.useTest = ('true' === 'false'); CQuotient.initFromCookies = function () { var ca = document",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.product = { id: 'PM2100063', sku: '8905875552116', type: '', alt_id: '' }; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; cq_params.instanceType = \"prd\"; window.CQuotient.trackViewProduct(cq_params); } } catch(err) {} })(); /* ]]> */ // -->"
+      ],
+      "gtm_container_ids": [
+        "GTM-KBGXWM3"
+      ],
+      "sfcc_inline_vars": [
+        "//<!-- /* <![CDATA[ (head-active_data.js) */ var dw = (window.dw || {}); dw.ac = { _analytics: null, _events: [], _category: \"\", _searchData: \"\", _anact: \"\", _anact_nohit_tag: \"\", _analytics_enabled: \"true\", _timeZone: \"Asia/Calcutta\", _capture: function(configs) { if (Object.prototype.toString.call(configs) === \"[object Array]\") { configs.forEach(captureObject); return; } dw.ac._events.push(configs); }, capture: function() { dw.ac._capture(arguments); // send to CQ as well: if (window.CQuotient",
+        "//<!-- /* <![CDATA[ (head-cquotient.js) */ var CQuotient = window.CQuotient = {}; CQuotient.clientId = 'bgrt-MIRAI'; CQuotient.realm = 'BGRT'; CQuotient.siteId = 'MIRAI'; CQuotient.instanceType = 'prd'; CQuotient.locale = 'default'; CQuotient.fbPixelId = '__UNKNOWN__'; CQuotient.activities = []; CQuotient.cqcid=''; CQuotient.cquid=''; CQuotient.cqeid=''; CQuotient.cqlid=''; CQuotient.apiHost='api.cquotient.com'; /* Turn this on to test against Staging Einstein */ /* CQuotient.useTest= true; */ C",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.product = { id: 'PM2100063', sku: '8905875552116', type: '', alt_id: '' }; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; cq_params.instanceType = \"prd\"; window.CQuotient.trackViewProduct(cq_params); } } catch(err) {} })(); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"8905875552116\", type: \"detail\"}); /* ]]> */ // -->",
+        "var reqCustomDataLayer = [{\"event\":\"view_item\",\"ecommerce\":{\"items\":[{\"item_name\":\"Men Green Mid Rise Straight Fit Sweatpant\",\"item_id\":\"8905875552116\",\"price\":1999,\"style_code\":\"PM2100063\",\"sku_code\":\"PM2100063678XL\",\"option_id\":\"PM2100063_DEEP GREEN\",\"material_sku_code\":\"PM2100063_DEEP GREEN_XL\",\"item_variant\":\"{\\\"color\\\":\\\"DEEP GREEN\\\",\\\"size\\\":\\\"XL\\\"}\",\"item_brand\":\"Pepe Jeans London, India\",\"item_category3\":\"Pants\",\"item_category2\":\"Clothing\",\"item_category\":\"Men\",\"index\":1,\"item_list_name\"",
+        "//<!-- /* <![CDATA[ */ function trackPage() { try{ var trackingUrl = \"https://www.pepejeans.in/on/demandware.store/Sites-MIRAI-Site/default/__Analytics-Start\"; var dwAnalytics = dw.__dwAnalytics.getTracker(trackingUrl); if (typeof dw.ac == \"undefined\") { dwAnalytics.trackPageView(); } else { dw.ac.setDWAnalytics(dwAnalytics); } }catch(err) {}; } /* ]]> */ // -->"
+      ],
+      "dom_data_attributes": [
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "container-fluid",
+              "product-detail",
+              "product-detail-wrapper"
+            ],
+            "data-pid": "8905875552116"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "container-fluid",
+              "product-extra-wrapper",
+              "product-detail",
+              "product-detail-wrapper"
+            ]
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "container-fluid",
+              "product-detail",
+              "product-detail-wrapper"
+            ],
+            "data-pid": "8905875552116"
+          }
+        },
+        {
+          "tag": "button",
+          "attrs": {
+            "data-url": "/on/demandware.store/Sites-MIRAI-Site/default/Cart-BuyNow",
+            "class": [
+              "btn",
+              "btn-primary",
+              "btn-block",
+              "buy-now"
+            ],
+            "data-available": "true",
+            "data-master-product": "false",
+            "data-pid": "8905875552116",
+            "data-mid": "19g6iljfidrbh"
+          }
+        },
+        {
+          "tag": "button",
+          "attrs": {
+            "class": [
+              "add-to-cart-custom",
+              "btn",
+              "btn-primary",
+              "btn-block",
+              "add-to-cart"
+            ],
+            "data-available": "true",
+            "data-master-product": "false",
+            "data-pid": "8905875552116"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "data-pid": "8905875552116"
+          }
+        }
+      ]
+    },
+    "headings_h1_h3": [
+      {
+        "tag": "h1",
+        "text": "Men Green Mid Rise Straight Fit Sweatpant",
+        "classes": [
+          "product-name"
+        ]
+      },
+      {
+        "tag": "h3",
+        "text": "₹3,999",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "₹1,999",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "Men Pants- Size Chart",
+        "classes": [
+          "text-center",
+          "text-uppercase"
+        ]
+      },
+      {
+        "tag": "h3",
+        "text": "₹3,999",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "₹1,999",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Product Description",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Product Details",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Model Fit Details",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Care",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Composition",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Additional Details",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "My Review",
+        "classes": [
+          "review-modal__title"
+        ]
+      },
+      {
+        "tag": "h2",
+        "text": "Pepe Jeans Newsletter",
+        "classes": [
+          "subscribe-title"
+        ]
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Men",
+        "href": "https://www.pepejeans.in/men"
+      },
+      {
+        "text": "Clothing",
+        "href": "https://www.pepejeans.in/men/clothing"
+      },
+      {
+        "text": "Pants",
+        "href": "https://www.pepejeans.in/men/clothing/pants"
+      },
+      {
+        "text": "Men Green Mid Rise Straight Fit Sweatpant",
+        "href": null
+      }
+    ],
+    "top_level_sections": [
+      "div#.container-fluid product-detail product-detail-wrapper",
+      "div#.container-fluid product-extra-wrapper product-detail product-detail-wrapper",
+      "div#pdp-lazy"
+    ],
+    "content_and_attributes": {
+      "accordions": [
+        {
+          "title": "Product Description",
+          "expanded_in_dom": true,
+          "content": "Stay comfortable and effortlessly stylish with these Men’s Dark Green Straight-Leg Fleece Sweatpants, designed for everyday wear and ultimate ease. Crafted from a premium blend of soft fleece fabric, these sweatpants offer a cozy, plush feel that keeps you warm while maintaining breathability. The rich dark green color adds a refined yet casual touch, making them versatile for lounging at home, casual outings, or light workouts. Featuring a relaxed straight-leg fit, these sweatpants provide unrestricted movement, while the elasticated waistband with an adjustable drawstring ensures a secure, personalized fit. The fabric’s smooth finish on the outside and gentle brushed texture inside create an ideal balance of durability and comfort. Minimalist in design, these sweatpants can be effortlessly paired with hoodies, t-shirts, or sweatshirts, giving you a go-to piece for all seasons. Rib-free hems maintain a classic straight fall, making them suitable for a slightly more polished athleisure look. Perfect for pairing with sneakers for a laid-back vibe, they bring together functionality, comfort, and style in one staple garment. Whether you’re relaxing indoors or stepping out for errands, these sweatpants deliver unmatched ease and timeless appeal."
+        },
+        {
+          "title": "Product Details",
+          "expanded_in_dom": false,
+          "content": "Sweatpant\nMid Rise\nRegular Thigh\nStraight Knee\nStraight Leg\nElasticated with Adjustable Drawstring\nSlip-on with Drawcord\nTwo Side Pockets"
+        },
+        {
+          "title": "Model Fit Details",
+          "expanded_in_dom": false,
+          "content": "Model Height 6.1, Wearing Size L"
+        },
+        {
+          "title": "Care",
+          "expanded_in_dom": false,
+          "content": "Machine wash cold\nDo not bleach\nTumble dry low\nWarm iron if needed\nDo not dry clean\nWash and dry inside out with like colours\nMild detergent is recommended\nDo not iron on decorations"
+        },
+        {
+          "title": "Composition",
+          "expanded_in_dom": false,
+          "content": "60% Cotton + 40% Polyester"
+        },
+        {
+          "title": "Additional Details",
+          "expanded_in_dom": false,
+          "content": "Country of Origin: India\nManufactured by:Spin Knits Mullai Nagar 2Nd Street Karumarampalayam 641607 Tirupur Tamil Nadu\nMarketed by: Pepe Jeans India Ltd, 7th Floor,E-Wing , Times Square Building ,Marol, Gamdevi, Andheri Kurla Road, Andheri East, Mumbai – 400059, Email: customercare@pepejeans.in, Call: 022-61330100"
+        }
+      ],
+      "attributes": {
+        "Product Details (tags)": [
+          "Sweatpant",
+          "Mid Rise",
+          "Regular Thigh",
+          "Straight Knee",
+          "Straight Leg",
+          "Elasticated with Adjustable Drawstring",
+          "Slip-on with Drawcord",
+          "Two Side Pockets"
+        ],
+        "Model Fit Details": "Model Height 6.1, Wearing Size L",
+        "Care": "Machine wash cold\nDo not bleach\nTumble dry low\nWarm iron if needed\nDo not dry clean\nWash and dry inside out with like colours\nMild detergent is recommended\nDo not iron on decorations",
+        "Composition": "60% Cotton + 40% Polyester",
+        "Country of Origin": "India",
+        "Manufactured by": "Spin Knits Mullai Nagar 2Nd Street Karumarampalayam 641607 Tirupur Tamil Nadu",
+        "Marketed by": "Pepe Jeans India Ltd, 7th Floor,E-Wing , Times Square Building ,Marol, Gamdevi, Andheri Kurla Road, Andheri East, Mumbai – 400059, Email: customercare@pepejeans.in, Call: 022-61330100"
+      },
+      "highlights": [],
+      "size_charts": [
+        {
+          "chart_title": "Men Pants- Size Chart",
+          "unit_tab_id": "casualclothing",
+          "rows": [
+            [
+              "LABEL SIZE",
+              "FIT TO WAIST",
+              "SEAT",
+              "RISE",
+              "THIGH",
+              "LEG OPENING",
+              "INSEAM LENGTH",
+              "OUTSEAM LENGTH",
+              "FOOT LENGTH"
+            ],
+            [
+              "S",
+              "28.0",
+              "38.6",
+              "10.0",
+              "23.2",
+              "14.2",
+              "29.9",
+              "40.0",
+              "40.0"
+            ],
+            [
+              "M",
+              "30.0",
+              "40.6",
+              "10.5",
+              "24.2",
+              "14.6",
+              "29.9",
+              "40.5",
+              "40.5"
+            ],
+            [
+              "L",
+              "32.0",
+              "42.5",
+              "11.0",
+              "25.2",
+              "15.0",
+              "29.9",
+              "40.9",
+              "40.9"
+            ],
+            [
+              "XL",
+              "34.0",
+              "44.5",
+              "11.5",
+              "26.2",
+              "15.4",
+              "29.9",
+              "41.4",
+              "41.4"
+            ],
+            [
+              "XXL",
+              "36.0",
+              "46.5",
+              "12.0",
+              "27.2",
+              "15.7",
+              "29.9",
+              "41.9",
+              "41.9"
+            ],
+            [
+              "XXXL",
+              "38.0",
+              "48.4",
+              "12.5",
+              "28.1",
+              "16.1",
+              "29.9",
+              "42.4",
+              "42.4"
+            ]
+          ]
+        },
+        {
+          "chart_title": "Men Pants- Size Chart",
+          "unit_tab_id": "outdoorclothing",
+          "rows": [
+            [
+              "LABEL SIZE",
+              "FIT TO WAIST",
+              "SEAT",
+              "RISE",
+              "THIGH",
+              "LEG OPENING",
+              "INSEAM LENGTH",
+              "OUTSEAM LENGTH",
+              "FOOT LENGTH"
+            ],
+            [
+              "S",
+              "71.1",
+              "98.0",
+              "25.5",
+              "59.0",
+              "36.0",
+              "76.0",
+              "101.5",
+              "101.5"
+            ],
+            [
+              "M",
+              "76.2",
+              "103.0",
+              "26.8",
+              "61.5",
+              "37.0",
+              "76.0",
+              "102.7",
+              "102.7"
+            ],
+            [
+              "L",
+              "81.3",
+              "108.0",
+              "28.0",
+              "64.0",
+              "38.0",
+              "76.0",
+              "104.0",
+              "104.0"
+            ],
+            [
+              "XL",
+              "86.4",
+              "113.0",
+              "29.3",
+              "66.5",
+              "39.0",
+              "76.0",
+              "105.3",
+              "105.3"
+            ],
+            [
+              "XXL",
+              "91.4",
+              "118.0",
+              "30.5",
+              "69.0",
+              "40.0",
+              "76.0",
+              "106.5",
+              "106.5"
+            ],
+            [
+              "XXXL",
+              "96.5",
+              "123.0",
+              "31.8",
+              "71.5",
+              "41.0",
+              "76.0",
+              "107.8",
+              "107.8"
+            ]
+          ]
+        }
+      ],
+      "delivery_returns_snippets": [
+        "Select Delivery Location Enter the pincode of your area to check product availability and delivery options This field is required. Please enter valid pincode. Edit Check Free delivery by 3 - 5 days Please enter PIN code to check delivery time"
+      ],
+      "reviews_summary": null
+    },
+    "variants_and_pricing": {
+      "pid": "8905875552116",
+      "sku_text": "8905875552116",
+      "price_block_text": "Price reduced from ₹3,999 to ₹1,999 -50% Inclusive of all taxes",
+      "sale_price": "₹1,999",
+      "mrp_compare_at": "₹3,999",
+      "discount_label": "-50%",
+      "colours": [
+        {
+          "label": "Select color DEEP GREEN",
+          "value": null,
+          "href": null,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_size=XL&pid=PM2100063&quantity=1",
+          "selected": true,
+          "style": null
+        }
+      ],
+      "sizes": [
+        {
+          "size": "S",
+          "attr_value": "S",
+          "in_stock": false,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=S&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "M",
+          "attr_value": "M",
+          "in_stock": false,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=M&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "L",
+          "attr_value": "L",
+          "in_stock": false,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=L&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "XL",
+          "attr_value": "XL",
+          "in_stock": true,
+          "selected": true,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "XXL",
+          "attr_value": "XXL",
+          "in_stock": true,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=XXL&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "XXXL",
+          "attr_value": "XXXL",
+          "in_stock": false,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=XXXL&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        }
+      ]
+    },
+    "images": {
+      "count": 5,
+      "gallery_count": 5,
+      "images": [
+        {
+          "order": 1,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw078851e2/bottoms/8905875552109-9.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw078851e2/bottoms/8905875552109-9.JPG",
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 0",
+          "width": null,
+          "height": null,
+          "loading": "eager",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        },
+        {
+          "order": 2,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9f9fd9b/bottoms/8905875552109-10.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9f9fd9b/bottoms/8905875552109-10.JPG",
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 1",
+          "width": null,
+          "height": null,
+          "loading": "lazy",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        },
+        {
+          "order": 3,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw42946e34/bottoms/8905875552109-11.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw42946e34/bottoms/8905875552109-11.JPG",
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 2",
+          "width": null,
+          "height": null,
+          "loading": "lazy",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        },
+        {
+          "order": 4,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw093cac48/bottoms/8905875552109-12.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw093cac48/bottoms/8905875552109-12.JPG",
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 3",
+          "width": null,
+          "height": null,
+          "loading": "lazy",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        },
+        {
+          "order": 5,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw85ddf18b/bottoms/8905875552109-13.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw85ddf18b/bottoms/8905875552109-13.JPG",
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 4",
+          "width": null,
+          "height": null,
+          "loading": "lazy",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        }
+      ],
+      "other_main_images": [
+        {
+          "src": "/on/demandware.static/Sites-MIRAI-Site/-/default/dwe719c731/images/bestprice.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Mega Deals",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9eb3d9d6/bottoms/8905875552109-20.JPG",
+          "data_src": null,
+          "srcset": null,
+          "alt": "color",
+          "width": "16",
+          "height": "16",
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Mens-Bottomwear.jpg",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Mens Pants- Size Chart",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "/on/demandware.static/Sites-MIRAI-Site/-/default/dwc2b45068/images/delivery-truck-icon.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        }
+      ]
+    },
+    "urls_and_links": {
+      "url_pattern": {
+        "path": "/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+        "segments": [
+          "men-green-mid-rise-straight-fit-sweatpant",
+          "8905875552116.html"
+        ],
+        "ends_with_html": true,
+        "trailing_slash": false,
+        "query": ""
+      },
+      "related_sections": [],
+      "collection": null
+    },
+    "main_text_length": 4078,
+    "main_text_preview": "Men Clothing Pants Men Green Mid Rise Straight Fit Sweatpant Previous Next bestseller Men Clothing Pants Men Green Mid Rise Straight Fit Sweatpant 8905875552116 PM2100063678XL Men Green Mid Rise Straight Fit Sweatpant Price reduced from ₹3,999 to ₹1,999 -50% Inclusive of all taxes Buy this at ₹1,899 Additional ₹100 OFF on prepaid orders Coupon copied to clipboard! × 8905875552116 The product has b"
+  },
+  "rendered": {
+    "head": {
+      "html_attrs": {
+        "lang": "en"
+      },
+      "lang": "en",
+      "title": "Men Green Mid Rise Straight Fit Sweatpant | Pepe Jeans India",
+      "description": "Buy Men Green Mid Rise Straight Fit Sweatpant online at Pepe Jeans India. Discover a great selection of Pants clothing online.",
+      "robots": "index, follow",
+      "keywords": "Pepe Jeans London new collection. Discover the latest trends in fashion and accessories for women, men and kids.",
+      "viewport": "width=device-width, initial-scale=1",
+      "theme_color": null,
+      "canonical": [
+        "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html"
+      ],
+      "hreflang": [
+        {
+          "hreflang": "x-default",
+          "href": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html"
+        }
+      ],
+      "prev_next": [],
+      "og": {
+        "og:type": [
+          "product"
+        ],
+        "og:site_name": [
+          "Pepe Jeans India"
+        ],
+        "og:price:amount": [
+          "1999.00"
+        ],
+        "og:price:currency": [
+          "INR"
+        ],
+        "og:title": [
+          "Men Green Mid Rise Straight Fit Sweatpant | Pepe Jeans India"
+        ],
+        "og:url": [
+          "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html"
+        ],
+        "og:description": [
+          "Buy Men Green Mid Rise Straight Fit Sweatpant online at Pepe Jeans India. Discover a great selection of online."
+        ]
+      },
+      "product_og": {},
+      "twitter": {},
+      "favicons_and_manifest": [
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "196x196",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "96x96",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "32x32",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "16x16",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "128x128",
+          "type": "image/x-icon"
+        },
+        {
+          "rel": [
+            "icon"
+          ],
+          "href": "/on/demandware.static/Sites-MIRAI-Site/-/default/dw4b834d5f/images/favicon.ico",
+          "sizes": "48x48",
+          "type": "image/x-icon"
+        }
+      ],
+      "resource_hints": [
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://fonts.googleapis.com",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://fonts.gstatic.com",
+          "as": null,
+          "crossorigin": ""
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://cdn.moengage.com/",
+          "as": null,
+          "crossorigin": "anonymous"
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://cdn.moengage.com/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "preconnect"
+          ],
+          "href": "https://sdk-03.moengage.com/",
+          "as": null,
+          "crossorigin": "anonymous"
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://sdk-03.moengage.com/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://d1pdzcnm6xgxlz.cloudfront.net/",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://pdp.gokwik.co",
+          "as": null,
+          "crossorigin": null
+        },
+        {
+          "rel": [
+            "dns-prefetch"
+          ],
+          "href": "https://api.gokwik.co",
+          "as": null,
+          "crossorigin": null
+        }
+      ],
+      "verification_meta_tags": [
+        {
+          "name": "google-site-verification",
+          "content": "UmxcfA8EHVu0U0dS1TukFD3sna6F2fLpgbjZO4VlVHM"
+        },
+        {
+          "name": "facebook-domain-verification",
+          "content": "szslohhpwiqw6ho52u6afi8oudd4ac"
+        }
+      ],
+      "other_meta_names": {
+        "google-site-verification": [
+          "UmxcfA8EHVu0U0dS1TukFD3sna6F2fLpgbjZO4VlVHM"
+        ],
+        "facebook-domain-verification": [
+          "szslohhpwiqw6ho52u6afi8oudd4ac"
+        ]
+      }
+    },
+    "structured_data": {
+      "block_count": 2,
+      "product_block_count": 2,
+      "product_block_valid_count": 0,
+      "blocks": [
+        {
+          "index": 1,
+          "location": "head",
+          "is_valid_json": true,
+          "top_type": "Organization",
+          "all_types": [
+            "Organization",
+            "ContactPoint"
+          ],
+          "parsed": {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Pepe Jeans India",
+            "url": "https://www.pepejeans.in/",
+            "logo": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/logo%402x.png",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "18002030543",
+              "contactType": "customer service",
+              "contactOption": "TollFree",
+              "areaServed": "IN"
+            },
+            "sameAs": [
+              "https://www.facebook.com/pepejeansindia",
+              "https://www.instagram.com/pepejeansindia/",
+              "https://www.youtube.com/channel/UCwV2hkDh20emLXr7nIgeBlw"
+            ]
+          },
+          "parse_error": null,
+          "parsed_prefix_recovered": null,
+          "trailing_unparsed": null,
+          "raw_fallback": null
+        },
+        {
+          "index": 2,
+          "location": "body",
+          "is_valid_json": false,
+          "top_type": "Product",
+          "all_types": [
+            "Product",
+            "Brand",
+            "ProductGroup",
+            "Offer"
+          ],
+          "parsed": null,
+          "parse_error": "Extra data: line 37 column 13 (char 2912)",
+          "parsed_prefix_recovered": {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "Men Green Mid Rise Straight Fit Sweatpant",
+            "url": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+            "image": [
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw078851e2/bottoms/8905875552109-9.JPG",
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9f9fd9b/bottoms/8905875552109-10.JPG",
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw42946e34/bottoms/8905875552109-11.JPG",
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw093cac48/bottoms/8905875552109-12.JPG",
+              "https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw85ddf18b/bottoms/8905875552109-13.JPG"
+            ],
+            "description": "Stay comfortable and effortlessly stylish with these Men’s Dark Green Straight-Leg Fleece Sweatpants, designed for everyday wear and ultimate ease. Crafted from a premium blend of soft fleece fabric, these sweatpants offer a cozy, plush feel that keeps you warm while maintaining breathability. The rich dark green color adds a refined yet casual touch, making them versatile for lounging at home, casual outings, or light workouts. Featuring a relaxed straight-leg fit, these sweatpants provide unrestricted movement, while the elasticated waistband with an adjustable drawstring ensures a secure, personalized fit. The fabric’s smooth finish on the outside and gentle brushed texture inside create an ideal balance of durability and comfort. Minimalist in design, these sweatpants can be effortlessly paired with hoodies, t-shirts, or sweatshirts, giving you a go-to piece for all seasons. Rib-free hems maintain a classic straight fall, making them suitable for a slightly more polished athleisure look. Perfect for pairing with sneakers for a laid-back vibe, they bring together functionality, comfort, and style in one staple garment. Whether you’re relaxing indoors or stepping out for errands, these sweatpants deliver unmatched ease and timeless appeal.",
+            "brand": {
+              "@type": "Brand",
+              "name": "Pepe Jeans"
+            },
+            "sku": "PM2100063678XL",
+            "gtin13": "8905875552116",
+            "size": "XL",
+            "mpn": "PM2100063",
+            "isVariantOf": {
+              "@type": "ProductGroup",
+              "productGroupID": "PM2100063",
+              "name": "Men Green Mid Rise Straight Fit Sweatpant",
+              "url": "https://www.pepejeans.in/men-black-mid-rise-straight-fit-sweatpant/PM2100063.html"
+            },
+            "offers": {
+              "@type": "Offer",
+              "url": "https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+              "priceCurrency": "INR",
+              "price": "1999.00",
+              "availability": "https://schema.org/InStock"
+            }
+          },
+          "trailing_unparsed": ",\n            \"aggregateRating\": {\n                \"@type\": \"AggregateRating\",\n                \"ratingValue\": \"1.0\",\n                \"reviewCount\": 1\n            }",
+          "raw_fallback": "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Product\",\n    \"name\": \"Men Green Mid Rise Straight Fit Sweatpant\",\n    \"url\": \"https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html\",\n    \"image\": [\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw078851e2/bottoms/8905875552109-9.JPG\",\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9f9fd9b/bottoms/8905875552109-10.JPG\",\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw42946e34/bottoms/8905875552109-11.JPG\",\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw093cac48/bottoms/8905875552109-12.JPG\",\n        \"https://www.pepejeans.in/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw85ddf18b/bottoms/8905875552109-13.JPG\"\n    ],\n    \"description\": \"Stay comfortable and effortlessly stylish with these Men’s Dark Green Straight-Leg Fleece Sweatpants, designed for everyday wear and ultimate ease. Crafted from a premium blend of soft fleece fabric, these sweatpants offer a cozy, plush feel that keeps you warm while maintaining breathability. The rich dark green color adds a refined yet casual touch, making them versatile for lounging at home, casual outings, or light workouts. Featuring a relaxed straight-leg fit, these sweatpants provide unrestricted movement, while the elasticated waistband with an adjustable drawstring ensures a secure, personalized fit. The fabric’s smooth finish on the outside and gentle brushed texture inside create an ideal balance of durability and comfort. Minimalist in design, these sweatpants can be effortlessly paired with hoodies, t-shirts, or sweatshirts, giving you a go-to piece for all seasons. Rib-free hems maintain a classic straight fall, making them suitable for a slightly more polished athleisure look. Perfect for pairing with sneakers for a laid-back vibe, they bring together functionality, comfort, and style in one staple garment. Whether you’re relaxing indoors or stepping out for errands, these sweatpants deliver unmatched ease and timeless appeal.\",\n    \"brand\": {\n        \"@type\": \"Brand\",\n        \"name\": \"Pepe Jeans\"\n    },\n    \"sku\": \"PM2100063678XL\",\n    \"gtin13\": \"8905875552116\",\n    \"size\": \"XL\",\n    \"mpn\": \"PM2100063\",\n    \"isVariantOf\": {\n        \"@type\": \"ProductGroup\",\n        \"productGroupID\": \"PM2100063\",\n        \"name\": \"Men Green Mid Rise Straight Fit Sweatpant\",\n        \"url\": \"https://www.pepejeans.in/men-black-mid-rise-straight-fit-sweatpant/PM2100063.html\"\n    },\n    \"offers\": {\n        \"@type\": \"Offer\",\n        \"url\": \"https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html\",\n        \"priceCurrency\": \"INR\",\n        \"price\": \"1999.00\",\n        \"availability\": \"https://schema.org/InStock\"\n    }\n}\n        \n            ,\n            \"aggregateRating\": {\n                \"@type\": \"AggregateRating\",\n                \"ratingValue\": \"1.0\",\n                \"reviewCount\": 1\n            }"
+        }
+      ]
+    },
+    "microdata_rdfa": {
+      "microdata_itemscope_count": 0,
+      "microdata_itemtypes": [],
+      "microdata_itemprop_count": 21,
+      "microdata_itemprops_sample": [
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        },
+        {
+          "itemprop": "image",
+          "tag": "img",
+          "content": ""
+        }
+      ],
+      "rdfa_count": 0
+    },
+    "embedded_data": {
+      "has_next_data": false,
+      "has_initial_state": false,
+      "has_shopify_analytics": false,
+      "datalayer_pushes": [
+        "{\n'event': 'page_details',\n'pageType': 'pdp',\n'pageTitle': pageTitle,\n'pageURL': 'https://www.pepejeans.in/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html',\n'userId': '',\n'loggedIn': 'false',\n'email': '',\n...(pageType !== 'contentPage' && { \"contentGroup\": contentGroupName }",
+        "{ ecommerce: null }"
+      ],
+      "req_custom_datalayer": [
+        {
+          "event": "view_item",
+          "ecommerce": {
+            "items": [
+              {
+                "item_name": "Men Green Mid Rise Straight Fit Sweatpant",
+                "item_id": "8905875552116",
+                "price": 1999,
+                "style_code": "PM2100063",
+                "sku_code": "PM2100063678XL",
+                "option_id": "PM2100063_DEEP GREEN",
+                "material_sku_code": "PM2100063_DEEP GREEN_XL",
+                "item_variant": "{\"color\":\"DEEP GREEN\",\"size\":\"XL\"}",
+                "item_brand": "Pepe Jeans London, India",
+                "item_category3": "Pants",
+                "item_category2": "Clothing",
+                "item_category": "Men",
+                "index": 1,
+                "item_list_name": "Search Results",
+                "quantity": 1
+              }
+            ]
+          }
+        }
+      ],
+      "cquotient_params": [
+        "//<!-- /* <![CDATA[ (head-cquotient.js) */ var CQuotient = window.CQuotient = {}; CQuotient.clientId = 'bgrt-MIRAI'; CQuotient.realm = 'BGRT'; CQuotient.siteId = 'MIRAI'; CQuotient.instanceType = 'prd'; CQuotient.locale = 'default'; CQuotient.fbPixelId = '__UNKNOWN__'; CQuotient.activities = []; CQuotient.cqcid=''; CQuotient.cquid=''; CQuotient.cqeid=''; CQuotient.cqlid=''; CQuotient.apiHost='api.cquotient.com'; /* Turn this on to test against Staging Einstein */ /* CQuotient.useTest= true; */ CQuotient.useTest = ('true' === 'false'); CQuotient.initFromCookies = function () { var ca = document",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.product = { id: 'PM2100063', sku: '8905875552116', type: '', alt_id: '' }; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; cq_params.instanceType = \"prd\"; window.CQuotient.trackViewProduct(cq_params); } } catch(err) {} })(); /* ]]> */ // -->"
+      ],
+      "gtm_container_ids": [
+        "GTM-KBGXWM3"
+      ],
+      "sfcc_inline_vars": [
+        "//<!-- /* <![CDATA[ (head-active_data.js) */ var dw = (window.dw || {}); dw.ac = { _analytics: null, _events: [], _category: \"\", _searchData: \"\", _anact: \"\", _anact_nohit_tag: \"\", _analytics_enabled: \"true\", _timeZone: \"Asia/Calcutta\", _capture: function(configs) { if (Object.prototype.toString.call(configs) === \"[object Array]\") { configs.forEach(captureObject); return; } dw.ac._events.push(configs); }, capture: function() { dw.ac._capture(arguments); // send to CQ as well: if (window.CQuotient",
+        "//<!-- /* <![CDATA[ (head-cquotient.js) */ var CQuotient = window.CQuotient = {}; CQuotient.clientId = 'bgrt-MIRAI'; CQuotient.realm = 'BGRT'; CQuotient.siteId = 'MIRAI'; CQuotient.instanceType = 'prd'; CQuotient.locale = 'default'; CQuotient.fbPixelId = '__UNKNOWN__'; CQuotient.activities = []; CQuotient.cqcid=''; CQuotient.cquid=''; CQuotient.cqeid=''; CQuotient.cqlid=''; CQuotient.apiHost='api.cquotient.com'; /* Turn this on to test against Staging Einstein */ /* CQuotient.useTest= true; */ C",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.product = { id: 'PM2100063', sku: '8905875552116', type: '', alt_id: '' }; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; cq_params.instanceType = \"prd\"; window.CQuotient.trackViewProduct(cq_params); } } catch(err) {} })(); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"8905875552116\", type: \"detail\"}); /* ]]> */ // -->",
+        "(function(){ // window.CQuotient is provided on the page by the Analytics code: var cq = window.CQuotient; var dc = window.DataCloud; var isCQ = false; var isDC = false; if (cq && ('function' == typeof cq.getCQUserId) && ('function' == typeof cq.getCQCookieId) && ('function' == typeof cq.getCQHashedEmail) && ('function' == typeof cq.getCQHashedLogin)) { isCQ = true; } if (dc && ('function' == typeof dc.getDCUserId)) { isDC = true; } if (isCQ || isDC) { var recommender = '[[&quot;product-to-produ",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'PM2100070', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; c",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"PM2100070\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'RM580006', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; cq",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"RM580006\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'RM210002', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; cq",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"RM210002\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'PM207940Q039', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"PM207940Q039\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'PM2100069', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; c",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"PM2100069\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'PM3091000', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; c",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"PM3091000\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'RM210004R', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; c",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"RM210004R\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'PM208033S911', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"PM208033S911\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'PM208123Q071', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"PM208123Q071\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'PM207942Q019', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'product-to-product'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"PM207942Q019\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "(function(){ // window.CQuotient is provided on the page by the Analytics code: var cq = window.CQuotient; var dc = window.DataCloud; var isCQ = false; var isDC = false; if (cq && ('function' == typeof cq.getCQUserId) && ('function' == typeof cq.getCQCookieId) && ('function' == typeof cq.getCQHashedEmail) && ('function' == typeof cq.getCQHashedLogin)) { isCQ = true; } if (dc && ('function' == typeof dc.getDCUserId)) { isDC = true; } if (isCQ || isDC) { var recommender = '[[&quot;complete-the-set",
+        "//<!-- /* <![CDATA[ */ (function(){ try { if(window.CQuotient) { var cq_params = {}; cq_params.cookieId = window.CQuotient.getCQCookieId(); cq_params.userId = window.CQuotient.getCQUserId(); cq_params.emailId = CQuotient.getCQHashedEmail(); cq_params.loginId = CQuotient.getCQHashedLogin(); cq_params.accumulate = true; cq_params.products = [{ id: 'PM3091068', sku: '', type: '', alt_id: '' }]; cq_params.recommenderName = 'complete-the-set'; cq_params.realm = \"BGRT\"; cq_params.siteId = \"MIRAI\"; cq_",
+        "//<!-- /* <![CDATA[ (viewProduct-active_data.js) */ dw.ac._capture({id: \"PM3091068\", type: \"recommendation\"}); /* ]]> */ // -->",
+        "var reqCustomDataLayer = [{\"event\":\"view_item\",\"ecommerce\":{\"items\":[{\"item_name\":\"Men Green Mid Rise Straight Fit Sweatpant\",\"item_id\":\"8905875552116\",\"price\":1999,\"style_code\":\"PM2100063\",\"sku_code\":\"PM2100063678XL\",\"option_id\":\"PM2100063_DEEP GREEN\",\"material_sku_code\":\"PM2100063_DEEP GREEN_XL\",\"item_variant\":\"{\\\"color\\\":\\\"DEEP GREEN\\\",\\\"size\\\":\\\"XL\\\"}\",\"item_brand\":\"Pepe Jeans London, India\",\"item_category3\":\"Pants\",\"item_category2\":\"Clothing\",\"item_category\":\"Men\",\"index\":1,\"item_list_name\"",
+        "//<!-- /* <![CDATA[ */ function trackPage() { try{ var trackingUrl = \"https://www.pepejeans.in/on/demandware.store/Sites-MIRAI-Site/default/__Analytics-Start\"; var dwAnalytics = dw.__dwAnalytics.getTracker(trackingUrl); if (typeof dw.ac == \"undefined\") { dwAnalytics.trackPageView(); } else { dw.ac.setDWAnalytics(dwAnalytics); } }catch(err) {}; } /* ]]> */ // -->"
+      ],
+      "dom_data_attributes": [
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "container-fluid",
+              "product-detail",
+              "product-detail-wrapper"
+            ],
+            "data-pid": "8905875552116"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "container-fluid",
+              "product-extra-wrapper",
+              "product-detail",
+              "product-detail-wrapper"
+            ]
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "container-fluid",
+              "product-detail",
+              "product-detail-wrapper"
+            ],
+            "data-pid": "8905875552116"
+          }
+        },
+        {
+          "tag": "button",
+          "attrs": {
+            "data-url": "/on/demandware.store/Sites-MIRAI-Site/default/Cart-BuyNow",
+            "class": [
+              "btn",
+              "btn-primary",
+              "btn-block",
+              "buy-now"
+            ],
+            "data-available": "true",
+            "data-master-product": "false",
+            "data-pid": "8905875552116",
+            "data-mid": "19g6iljfidrbh"
+          }
+        },
+        {
+          "tag": "button",
+          "attrs": {
+            "class": [
+              "add-to-cart-custom",
+              "btn",
+              "btn-primary",
+              "btn-block",
+              "add-to-cart"
+            ],
+            "data-available": "true",
+            "data-master-product": "false",
+            "data-pid": "8905875552116"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "data-pid": "8905875552116"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "PM2100070"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "RM580006"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "RM210002"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "PM207940Q039"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "PM2100069"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "PM3091000"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "RM210004R"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "PM208033S911"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "PM208123Q071"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "PM207942Q019"
+          }
+        },
+        {
+          "tag": "div",
+          "attrs": {
+            "class": [
+              "product"
+            ],
+            "data-pid": "PM3091068"
+          }
+        }
+      ]
+    },
+    "headings_h1_h3": [
+      {
+        "tag": "h1",
+        "text": "Men Green Mid Rise Straight Fit Sweatpant",
+        "classes": [
+          "product-name"
+        ]
+      },
+      {
+        "tag": "h3",
+        "text": "₹3,999",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "₹1,999",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "Men Pants- Size Chart",
+        "classes": [
+          "text-center",
+          "text-uppercase"
+        ]
+      },
+      {
+        "tag": "h3",
+        "text": "₹3,999",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "₹1,999",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Product Description",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Product Details",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Model Fit Details",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Care",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Composition",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Additional Details",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "My Review",
+        "classes": [
+          "review-modal__title"
+        ]
+      },
+      {
+        "tag": "h3",
+        "text": "You may also like",
+        "classes": [
+          "carousel-title",
+          "font-400",
+          "mb-3",
+          "mt-3",
+          "pb-0",
+          "text-capitalize"
+        ]
+      },
+      {
+        "tag": "h3",
+        "text": "Men Navy Mid Rise Straight Fit Chinos",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Red Rull Racing X Pepe Jeans Track Suit Jogger",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Red Bull Racing X Pepe Jeans Cotton Sweat Stretch Jogger",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Dark Blue Mid Rise Tapered Jogger",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Men Dark Olive Multi-pocket Utility Design Cargo Pants",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Men Olive Utility Flap Pockets Casual Shirt",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Red Bull Racing X Pepe Jeans Cotton Cargo Trousers",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Black Mid Rise Straight Gymindigo Cargos",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Grey Mid Rise Gymindigo Straight Jeans",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Black Mid Rise Tapered Jogger",
+        "classes": []
+      },
+      {
+        "tag": "h3",
+        "text": "Complete the look",
+        "classes": [
+          "carousel-title",
+          "font-400",
+          "mb-3",
+          "mt-3",
+          "pb-0",
+          "text-capitalize"
+        ]
+      },
+      {
+        "tag": "h3",
+        "text": "Men Dark Green Striped Regular Fit Shirt",
+        "classes": []
+      },
+      {
+        "tag": "h2",
+        "text": "Pepe Jeans Newsletter",
+        "classes": [
+          "subscribe-title"
+        ]
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Men",
+        "href": "https://www.pepejeans.in/men"
+      },
+      {
+        "text": "Clothing",
+        "href": "https://www.pepejeans.in/men/clothing"
+      },
+      {
+        "text": "Pants",
+        "href": "https://www.pepejeans.in/men/clothing/pants"
+      },
+      {
+        "text": "Men Green Mid Rise Straight Fit Sweatpant",
+        "href": null
+      }
+    ],
+    "top_level_sections": [
+      "div#.container-fluid product-detail product-detail-wrapper",
+      "div#.container-fluid product-extra-wrapper product-detail product-detail-wrapper",
+      "div#pdp-lazy"
+    ],
+    "content_and_attributes": {
+      "accordions": [
+        {
+          "title": "Product Description",
+          "expanded_in_dom": true,
+          "content": "Stay comfortable and effortlessly stylish with these Men’s Dark Green Straight-Leg Fleece Sweatpants, designed for everyday wear and ultimate ease. Crafted from a premium blend of soft fleece fabric, these sweatpants offer a cozy, plush feel that keeps you warm while maintaining breathability. The rich dark green color adds a refined yet casual touch, making them versatile for lounging at home, casual outings, or light workouts. Featuring a relaxed straight-leg fit, these sweatpants provide unrestricted movement, while the elasticated waistband with an adjustable drawstring ensures a secure, personalized fit. The fabric’s smooth finish on the outside and gentle brushed texture inside create an ideal balance of durability and comfort. Minimalist in design, these sweatpants can be effortlessly paired with hoodies, t-shirts, or sweatshirts, giving you a go-to piece for all seasons. Rib-free hems maintain a classic straight fall, making them suitable for a slightly more polished athleisure look. Perfect for pairing with sneakers for a laid-back vibe, they bring together functionality, comfort, and style in one staple garment. Whether you’re relaxing indoors or stepping out for errands, these sweatpants deliver unmatched ease and timeless appeal."
+        },
+        {
+          "title": "Product Details",
+          "expanded_in_dom": true,
+          "content": "Sweatpant\nMid Rise\nRegular Thigh\nStraight Knee\nStraight Leg\nElasticated with Adjustable Drawstring\nSlip-on with Drawcord\nTwo Side Pockets"
+        },
+        {
+          "title": "Model Fit Details",
+          "expanded_in_dom": true,
+          "content": "Model Height 6.1, Wearing Size L"
+        },
+        {
+          "title": "Care",
+          "expanded_in_dom": true,
+          "content": "Machine wash cold\nDo not bleach\nTumble dry low\nWarm iron if needed\nDo not dry clean\nWash and dry inside out with like colours\nMild detergent is recommended\nDo not iron on decorations"
+        },
+        {
+          "title": "Composition",
+          "expanded_in_dom": true,
+          "content": "60% Cotton + 40% Polyester"
+        },
+        {
+          "title": "Additional Details",
+          "expanded_in_dom": true,
+          "content": "Country of Origin: India\nManufactured by:Spin Knits Mullai Nagar 2Nd Street Karumarampalayam 641607 Tirupur Tamil Nadu\nMarketed by: Pepe Jeans India Ltd, 7th Floor,E-Wing , Times Square Building ,Marol, Gamdevi, Andheri Kurla Road, Andheri East, Mumbai – 400059, Email: customercare@pepejeans.in, Call: 022-61330100"
+        }
+      ],
+      "attributes": {
+        "Product Details (tags)": [
+          "Sweatpant",
+          "Mid Rise",
+          "Regular Thigh",
+          "Straight Knee",
+          "Straight Leg",
+          "Elasticated with Adjustable Drawstring",
+          "Slip-on with Drawcord",
+          "Two Side Pockets"
+        ],
+        "Model Fit Details": "Model Height 6.1, Wearing Size L",
+        "Care": "Machine wash cold\nDo not bleach\nTumble dry low\nWarm iron if needed\nDo not dry clean\nWash and dry inside out with like colours\nMild detergent is recommended\nDo not iron on decorations",
+        "Composition": "60% Cotton + 40% Polyester",
+        "Country of Origin": "India",
+        "Manufactured by": "Spin Knits Mullai Nagar 2Nd Street Karumarampalayam 641607 Tirupur Tamil Nadu",
+        "Marketed by": "Pepe Jeans India Ltd, 7th Floor,E-Wing , Times Square Building ,Marol, Gamdevi, Andheri Kurla Road, Andheri East, Mumbai – 400059, Email: customercare@pepejeans.in, Call: 022-61330100"
+      },
+      "highlights": [],
+      "size_charts": [
+        {
+          "chart_title": "Men Pants- Size Chart",
+          "unit_tab_id": "casualclothing",
+          "rows": [
+            [
+              "LABEL SIZE",
+              "FIT TO WAIST",
+              "SEAT",
+              "RISE",
+              "THIGH",
+              "LEG OPENING",
+              "INSEAM LENGTH",
+              "OUTSEAM LENGTH",
+              "FOOT LENGTH"
+            ],
+            [
+              "S",
+              "28.0",
+              "38.6",
+              "10.0",
+              "23.2",
+              "14.2",
+              "29.9",
+              "40.0",
+              "40.0"
+            ],
+            [
+              "M",
+              "30.0",
+              "40.6",
+              "10.5",
+              "24.2",
+              "14.6",
+              "29.9",
+              "40.5",
+              "40.5"
+            ],
+            [
+              "L",
+              "32.0",
+              "42.5",
+              "11.0",
+              "25.2",
+              "15.0",
+              "29.9",
+              "40.9",
+              "40.9"
+            ],
+            [
+              "XL",
+              "34.0",
+              "44.5",
+              "11.5",
+              "26.2",
+              "15.4",
+              "29.9",
+              "41.4",
+              "41.4"
+            ],
+            [
+              "XXL",
+              "36.0",
+              "46.5",
+              "12.0",
+              "27.2",
+              "15.7",
+              "29.9",
+              "41.9",
+              "41.9"
+            ],
+            [
+              "XXXL",
+              "38.0",
+              "48.4",
+              "12.5",
+              "28.1",
+              "16.1",
+              "29.9",
+              "42.4",
+              "42.4"
+            ]
+          ]
+        },
+        {
+          "chart_title": "Men Pants- Size Chart",
+          "unit_tab_id": "outdoorclothing",
+          "rows": [
+            [
+              "LABEL SIZE",
+              "FIT TO WAIST",
+              "SEAT",
+              "RISE",
+              "THIGH",
+              "LEG OPENING",
+              "INSEAM LENGTH",
+              "OUTSEAM LENGTH",
+              "FOOT LENGTH"
+            ],
+            [
+              "S",
+              "71.1",
+              "98.0",
+              "25.5",
+              "59.0",
+              "36.0",
+              "76.0",
+              "101.5",
+              "101.5"
+            ],
+            [
+              "M",
+              "76.2",
+              "103.0",
+              "26.8",
+              "61.5",
+              "37.0",
+              "76.0",
+              "102.7",
+              "102.7"
+            ],
+            [
+              "L",
+              "81.3",
+              "108.0",
+              "28.0",
+              "64.0",
+              "38.0",
+              "76.0",
+              "104.0",
+              "104.0"
+            ],
+            [
+              "XL",
+              "86.4",
+              "113.0",
+              "29.3",
+              "66.5",
+              "39.0",
+              "76.0",
+              "105.3",
+              "105.3"
+            ],
+            [
+              "XXL",
+              "91.4",
+              "118.0",
+              "30.5",
+              "69.0",
+              "40.0",
+              "76.0",
+              "106.5",
+              "106.5"
+            ],
+            [
+              "XXXL",
+              "96.5",
+              "123.0",
+              "31.8",
+              "71.5",
+              "41.0",
+              "76.0",
+              "107.8",
+              "107.8"
+            ]
+          ]
+        }
+      ],
+      "delivery_returns_snippets": [
+        "Select Delivery Location Enter the pincode of your area to check product availability and delivery options This field is required. Please enter valid pincode. Edit Check Free delivery by 3 - 5 days Please enter PIN code to check delivery time"
+      ],
+      "reviews_summary": null
+    },
+    "variants_and_pricing": {
+      "pid": "8905875552116",
+      "sku_text": "8905875552116",
+      "price_block_text": "Price reduced from ₹3,999 to ₹1,999 -50% Inclusive of all taxes",
+      "sale_price": "₹1,999",
+      "mrp_compare_at": "₹3,999",
+      "discount_label": "-50%",
+      "colours": [
+        {
+          "label": "Select color DEEP GREEN",
+          "value": null,
+          "href": null,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_size=XL&pid=PM2100063&quantity=1",
+          "selected": true,
+          "style": null
+        }
+      ],
+      "sizes": [
+        {
+          "size": "S",
+          "attr_value": "S",
+          "in_stock": false,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=S&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "M",
+          "attr_value": "M",
+          "in_stock": false,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=M&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "L",
+          "attr_value": "L",
+          "in_stock": false,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=L&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "XL",
+          "attr_value": "XL",
+          "in_stock": true,
+          "selected": true,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "XXL",
+          "attr_value": "XXL",
+          "in_stock": true,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=XXL&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        },
+        {
+          "size": "XXXL",
+          "attr_value": "XXXL",
+          "in_stock": false,
+          "selected": false,
+          "data_url": "https://www.pepejeans.in/product/?dwvar_PM2100063_color=DEEP%20GREEN&dwvar_PM2100063_size=XXXL&pid=PM2100063&quantity=1",
+          "classes": [
+            "color-attribute",
+            "last-attribute-button"
+          ]
+        }
+      ]
+    },
+    "images": {
+      "count": 5,
+      "gallery_count": 5,
+      "images": [
+        {
+          "order": 1,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw078851e2/bottoms/8905875552109-9.JPG",
+          "data_src": null,
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 0",
+          "width": null,
+          "height": null,
+          "loading": "eager",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        },
+        {
+          "order": 2,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9f9fd9b/bottoms/8905875552109-10.JPG",
+          "data_src": null,
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 1",
+          "width": null,
+          "height": null,
+          "loading": "lazy",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        },
+        {
+          "order": 3,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw42946e34/bottoms/8905875552109-11.JPG",
+          "data_src": null,
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 2",
+          "width": null,
+          "height": null,
+          "loading": "lazy",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        },
+        {
+          "order": 4,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw093cac48/bottoms/8905875552109-12.JPG",
+          "data_src": null,
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 3",
+          "width": null,
+          "height": null,
+          "loading": "lazy",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        },
+        {
+          "order": 5,
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw85ddf18b/bottoms/8905875552109-13.JPG",
+          "data_src": null,
+          "srcset": null,
+          "sizes": null,
+          "alt": "Men Green Mid Rise Straight Fit Sweatpant, , large image number 4",
+          "width": null,
+          "height": null,
+          "loading": "lazy",
+          "classes": [
+            "d-block",
+            "img-fluid",
+            "zoom-img"
+          ]
+        }
+      ],
+      "other_main_images": [
+        {
+          "src": "https://assets.snapmint.com/assets/merchant/snapmint_logo_black_text.svg",
+          "data_src": null,
+          "srcset": null,
+          "alt": null,
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "snap_widget_logo_merchant"
+          ]
+        },
+        {
+          "src": "https://assets.snapmint.com/assets/merchant/serta-buyonemi.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": null,
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "snap-widget-buyonemi"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/Sites-MIRAI-Site/-/default/dwe719c731/images/bestprice.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Mega Deals",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw9eb3d9d6/bottoms/8905875552109-20.JPG",
+          "data_src": null,
+          "srcset": null,
+          "alt": "color",
+          "width": "16",
+          "height": "16",
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "https://d1pdzcnm6xgxlz.cloudfront.net/content/images/banners/FEB2024/Mens-Bottomwear.jpg",
+          "data_src": null,
+          "srcset": null,
+          "alt": "Mens Pants- Size Chart",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "/on/demandware.static/Sites-MIRAI-Site/-/default/dwc2b45068/images/delivery-truck-icon.png",
+          "data_src": null,
+          "srcset": null,
+          "alt": "",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": []
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9330e7c/bottoms/PM2100070-18.jpg",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb9330e7c/bottoms/PM2100070-18.jpg",
+          "srcset": null,
+          "alt": "Men Navy Mid Rise Straight Fit Chinos",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc5630384/bottoms/RM580006-18.jpg",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwc5630384/bottoms/RM580006-18.jpg",
+          "srcset": null,
+          "alt": "Red Rull Racing X Pepe Jeans Track Suit Jogger",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwaeb18ce5/bottoms/RM210002-18.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwaeb18ce5/bottoms/RM210002-18.JPG",
+          "srcset": null,
+          "alt": "Red Bull Racing X Pepe Jeans Cotton Sweat Stretch Jogger",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw8882c9df/bottoms/PM207940Q039-18.jpg",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw8882c9df/bottoms/PM207940Q039-18.jpg",
+          "srcset": null,
+          "alt": "Dark Blue Mid Rise Tapered Jogger",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb4bb255c/bottoms/PM2100069-18.jpg",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwb4bb255c/bottoms/PM2100069-18.jpg",
+          "srcset": null,
+          "alt": "Men Dark Olive Multi-pocket Utility Design Cargo Pants",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwd2a31d85/tops/PM3091000-18.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwd2a31d85/tops/PM3091000-18.JPG",
+          "srcset": null,
+          "alt": "Men Olive Utility Flap Pockets Casual Shirt",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image",
+            "owl-lazy",
+            "lazy"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw227d82f3/bottoms/PM208033S911-18.jpg",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw227d82f3/bottoms/PM208033S911-18.jpg",
+          "srcset": null,
+          "alt": "Black Mid Rise Straight Gymindigo Cargos",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image",
+            "owl-lazy",
+            "lazy"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw430651a6/bottoms/PM208123Q071-18.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dw430651a6/bottoms/PM208123Q071-18.JPG",
+          "srcset": null,
+          "alt": "Grey Mid Rise Gymindigo Straight Jeans",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image",
+            "owl-lazy",
+            "lazy"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf31dfce7/bottoms/PM207942Q019-18.jpg",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf31dfce7/bottoms/PM207942Q019-18.jpg",
+          "srcset": null,
+          "alt": "Black Mid Rise Tapered Jogger",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image",
+            "owl-lazy",
+            "lazy"
+          ]
+        },
+        {
+          "src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf09e6f95/tops/PM3091068-18.JPG",
+          "data_src": "/on/demandware.static/-/Sites-masterCatalog_Pepe/default/dwf09e6f95/tops/PM3091068-18.JPG",
+          "srcset": null,
+          "alt": "Men Dark Green Striped Regular Fit Shirt",
+          "width": null,
+          "height": null,
+          "loading": null,
+          "classes": [
+            "tile-image"
+          ]
+        }
+      ]
+    },
+    "urls_and_links": {
+      "url_pattern": {
+        "path": "/men-green-mid-rise-straight-fit-sweatpant/8905875552116.html",
+        "segments": [
+          "men-green-mid-rise-straight-fit-sweatpant",
+          "8905875552116.html"
+        ],
+        "ends_with_html": true,
+        "trailing_slash": false,
+        "query": ""
+      },
+      "related_sections": [
+        {
+          "heading": "You may also like",
+          "product_links": [
+            "/men-navy-mid-rise-straight-fit-chinos/PM2100070.html",
+            "/red-rull-racing-x-pepe-jeans-track-suit-jogger/RM580006.html",
+            "/red-bull-racing-x-pepe-jeans-cotton-sweat-stretch-jogger/RM210002.html",
+            "/dark-blue-mid-rise-tapered-jogger/PM207940Q039.html",
+            "/men-dark-olive-multi-pocket-utility-design-cargo-pants/PM2100069.html",
+            "/men-olive-utility-flap-pockets-casual-shirt/PM3091000.html",
+            "/red-bull-racing-x-pepe-jeans-cotton-cargo-trousers/RM210004R.html",
+            "/black-mid-rise-straight-gymindigo-cargos/PM208033S911.html",
+            "/grey-mid-rise-gymindigo-straight-jeans/PM208123Q071.html",
+            "/black-mid-rise-tapered-jogger/PM207942Q019.html"
+          ]
+        },
+        {
+          "heading": "Complete the look",
+          "product_links": [
+            "/men-dark-green-striped-regular-fit-shirt/PM3091068.html"
+          ]
+        }
+      ],
+      "collection": null
+    },
+    "main_text_length": 5498,
+    "main_text_preview": "Men Clothing Pants Men Green Mid Rise Straight Fit Sweatpant Previous Next bestseller Men Clothing Pants Men Green Mid Rise Straight Fit Sweatpant 8905875552116 PM2100063678XL Men Green Mid Rise Straight Fit Sweatpant Price reduced from ₹3,999 to ₹1,999 -50% Inclusive of all taxes Documentor₹500/month (4 months) via Buy this at ₹1709 Additional ₹100 OFF on prepaid orders Rs350 Off On 2499 Prepaid "
+  },
+  "rendered_only_diff": {
+    "headings_added_by_js": [
+      [
+        "h3",
+        "You may also like"
+      ],
+      [
+        "h3",
+        "Men Navy Mid Rise Straight Fit Chinos"
+      ],
+      [
+        "h3",
+        "Red Rull Racing X Pepe Jeans Track Suit Jogger"
+      ],
+      [
+        "h3",
+        "Red Bull Racing X Pepe Jeans Cotton Sweat Stretch Jogger"
+      ],
+      [
+        "h3",
+        "Dark Blue Mid Rise Tapered Jogger"
+      ],
+      [
+        "h3",
+        "Men Dark Olive Multi-pocket Utility Design Cargo Pants"
+      ],
+      [
+        "h3",
+        "Men Olive Utility Flap Pockets Casual Shirt"
+      ],
+      [
+        "h3",
+        "Red Bull Racing X Pepe Jeans Cotton Cargo Trousers"
+      ],
+      [
+        "h3",
+        "Black Mid Rise Straight Gymindigo Cargos"
+      ],
+      [
+        "h3",
+        "Grey Mid Rise Gymindigo Straight Jeans"
+      ],
+      [
+        "h3",
+        "Black Mid Rise Tapered Jogger"
+      ],
+      [
+        "h3",
+        "Complete the look"
+      ],
+      [
+        "h3",
+        "Men Dark Green Striped Regular Fit Shirt"
+      ]
+    ],
+    "accordions_expanded_by_interaction": [
+      "Product Details",
+      "Model Fit Details",
+      "Care",
+      "Composition",
+      "Additional Details"
+    ],
+    "related_sections_changed": {
+      "raw_count": 0,
+      "rendered_count": 2
+    },
+    "main_text_length_raw": 4078,
+    "main_text_length_rendered": 5498,
+    "text_delta_chars": 1420
+  }
+}
