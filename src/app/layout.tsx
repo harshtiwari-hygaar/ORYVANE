@@ -36,6 +36,10 @@ export default function RootLayout({
     <html lang="en" className={lato.variable}>
       <head>
         <meta httpEquiv="x-ua-compatible" content="ie=edge" />
+        <meta
+          name="google-site-verification"
+          content="EagwCIBjXrXQAS9QPNWoNaGcVJAfVcbciMkrq61Os8Y"
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
