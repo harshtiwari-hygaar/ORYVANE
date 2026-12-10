@@ -1,40 +1,40 @@
-﻿sku,handle,shopify_category_attribute,verified_value
-PM2086340AA0200030,,Fit,Bootcut
-PM2086340AA0200030,,Color,RAW
-PM2086340AA0200030,,Fabric,Stretchable denim
-PM2086340AA0200030,,Target gender,Men
-PM2086340AA0200030,,Pattern,Raw wash
-PM2086340AA0200030,,Occasion,casual to smart-casual occasions
-PM2086340AA0200030,,Age group,adult
-PM210007071530,,Fit,Straight Fit
-PM210007071530,,Color,LIGHT KHAKI GREEN
-PM210007071530,,Fabric,cotton-blend fabric
-PM210007071530,,Target gender,Men
-PM210007071530,,Pattern,neutral beige tone
-PM210007071530,,Occasion,casual
-PM210007071530,,Age group,adult
-PM3091529043XL,,Fit,Regular fit
-PM3091529043XL,,Color,"YELLOW, PEACH ORANGE, AQUA BLUE, MINT GREEN, OLIVE GREEN, NATURAL BEIGE"
-PM3091529043XL,,Fabric,woven fabric
-PM3091529043XL,,Target gender,Men
-PM3091529043XL,,Pattern,Solid
-PM3091529043XL,,Occasion,"casual workdays, travel, or social occasions"
-PM3091529043XL,,Age group,Adult
-PM3091529043XL,,Sleeve length type,Long sleeves
-PM4027231999S,,Fit,Regular fit
-PM4027231999S,,Color,"WHITE, BLACK"
-PM4027231999S,,Fabric,quilted polyester
-PM4027231999S,,Target gender,Men
-PM4027231999S,,Pattern,All-over tonal print featuring a subtle text-inspired design
-PM4027231999S,,Occasion,casual
-PM4027231999S,,Age group,adult
-PM4027231999S,,Sleeve length type,full sleeve
-PM5010800255S,,Fit,Slim Fit
-PM5010800255S,,Color,"RED, NAVY, OLIVE GREEN, BEIGE"
-PM5010800255S,,Fabric,single jersey
-PM5010800255S,,Target gender,Men
-PM5010800255S,,Pattern,Printed
-PM5010800255S,,Neckline,Round Neck
-PM5010800255S,,Occasion,casual
-PM5010800255S,,Age group,Adult
-PM5010800255S,,Sleeve length type,Short Sleeve
+﻿sku,url,handle,shopify_category_attribute,verified_value
+PM2086340AA0200030,https://oryvane-beta.vercel.app/men-raw-stretchable-bootcut-jeans/8905875869849.html,,Fit,Bootcut
+PM2086340AA0200030,https://oryvane-beta.vercel.app/men-raw-stretchable-bootcut-jeans/8905875869849.html,,Color,RAW
+PM2086340AA0200030,https://oryvane-beta.vercel.app/men-raw-stretchable-bootcut-jeans/8905875869849.html,,Fabric,Stretchable denim
+PM2086340AA0200030,https://oryvane-beta.vercel.app/men-raw-stretchable-bootcut-jeans/8905875869849.html,,Target gender,Men
+PM2086340AA0200030,https://oryvane-beta.vercel.app/men-raw-stretchable-bootcut-jeans/8905875869849.html,,Pattern,Raw wash
+PM2086340AA0200030,https://oryvane-beta.vercel.app/men-raw-stretchable-bootcut-jeans/8905875869849.html,,Occasion,casual to smart-casual occasions
+PM2086340AA0200030,https://oryvane-beta.vercel.app/men-raw-stretchable-bootcut-jeans/8905875869849.html,,Age group,adult
+PM210007071530,https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html,,Fit,Straight Fit
+PM210007071530,https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html,,Color,LIGHT KHAKI GREEN
+PM210007071530,https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html,,Fabric,cotton-blend fabric
+PM210007071530,https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html,,Target gender,Men
+PM210007071530,https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html,,Pattern,neutral beige tone
+PM210007071530,https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html,,Occasion,casual
+PM210007071530,https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html,,Age group,adult
+PM3091529043XL,https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html,,Fit,Regular fit
+PM3091529043XL,https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html,,Color,"YELLOW, PEACH ORANGE, AQUA BLUE, MINT GREEN, OLIVE GREEN, NATURAL BEIGE"
+PM3091529043XL,https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html,,Fabric,woven fabric
+PM3091529043XL,https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html,,Target gender,Men
+PM3091529043XL,https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html,,Pattern,Solid
+PM3091529043XL,https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html,,Occasion,"casual workdays, travel, or social occasions"
+PM3091529043XL,https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html,,Age group,Adult
+PM3091529043XL,https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html,,Sleeve length type,Long sleeves
+PM4027231999S,https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html,,Fit,Regular fit
+PM4027231999S,https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html,,Color,"WHITE, BLACK"
+PM4027231999S,https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html,,Fabric,quilted polyester
+PM4027231999S,https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html,,Target gender,Men
+PM4027231999S,https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html,,Pattern,All-over tonal print featuring a subtle text-inspired design
+PM4027231999S,https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html,,Occasion,casual
+PM4027231999S,https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html,,Age group,adult
+PM4027231999S,https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html,,Sleeve length type,full sleeve
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Fit,Slim Fit
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Color,"RED, NAVY, OLIVE GREEN, BEIGE"
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Fabric,single jersey
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Target gender,Men
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Pattern,Printed
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Neckline,Round Neck
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Occasion,casual
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Age group,Adult
+PM5010800255S,https://oryvane-beta.vercel.app/men-red-printed-slim-fit-short-sleeve-t-shirt/8905875831808.html,,Sleeve length type,Short Sleeve

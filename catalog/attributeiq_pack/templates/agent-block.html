@@ -1,7 +1,18 @@
-<!-- AttributeIQ product details. Server-render into the product page; replace the {{ }} parts. -->
+<!-- AttributeIQ product details: the same component as html/{sku}.html, with placeholders for
+     sites that build it themselves. Server-render it into the product page; replace the {{ }} parts.
+     Include templates/agent-block.css and templates/agent-block.js once per page (see README). -->
 <script type="application/ld+json">{{ product_jsonld_with_your_live_offers }}</script>
 <div class="hygaar-geo" data-hygaar-geo-block>
-  <details><summary>Product details</summary><div>{{ details }}</div></details>
-  <details><summary>Specifications</summary><table>{{ one <tr><th>name</th><td>value</td></tr> per spec }}</table></details>
-  <details><summary>Questions &amp; answers</summary><dl>{{ one <dt>question</dt><dd>answer</dd> per FAQ }}</dl></details>
+  <button type="button" class="hygaar-geo__open" data-hygaar-geo-open aria-haspopup="dialog">{{ View specifications & FAQs }}</button>
+  <dialog class="hygaar-geo__dialog" aria-labelledby="hygaar-geo-title-{{ sku }}">
+    <div class="hygaar-geo__sheet">
+      <div class="hygaar-geo__top"><p class="hygaar-geo__title" id="hygaar-geo-title-{{ sku }}">{{ product title }}</p><button type="button" class="hygaar-geo__close" data-hygaar-geo-close aria-label="Close">&times;</button></div>
+      <section class="hygaar-geo__section"><h3 class="hygaar-geo__h">Highlights</h3><ul class="hygaar-geo__list">{{ one <li> per highlight }}</ul></section>
+      <section class="hygaar-geo__section"><h3 class="hygaar-geo__h">Specifications</h3><dl class="hygaar-geo__specs">{{ one <div><dt>name</dt><dd>value</dd></div> per spec, then Care }}</dl></section>
+      <section class="hygaar-geo__section"><h3 class="hygaar-geo__h">Questions &amp; answers</h3>{{ one <div class="hygaar-geo__qa"><p class="hygaar-geo__q">question</p><p>answer</p></div> per FAQ }}</section>
+    </div>
+  </dialog>
 </div>
+<!-- Optional "rows" layout instead of the link and window (no JavaScript needed): replace the button and
+     <dialog> with one <details class="hygaar-geo__row"><summary>Specifications</summary>
+     <div class="hygaar-geo__body">...</div></details> per section. agent-block.css styles both. -->

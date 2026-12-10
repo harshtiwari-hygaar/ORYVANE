@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Lato } from "next/font/google";
 import "./globals.css";
+// AttributeIQ details block styles and open/close script (from the delivery pack)
+import "../../catalog/attributeiq_pack/templates/agent-block.css";
+import Script from "next/script";
 import { CartProvider } from "@/components/CartContext";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -51,6 +54,7 @@ export default function RootLayout({
           </main>
           <Footer />
         </CartProvider>
+        <Script src="/attributeiq/agent-block.js" strategy="afterInteractive" />
       </body>
     </html>
   );

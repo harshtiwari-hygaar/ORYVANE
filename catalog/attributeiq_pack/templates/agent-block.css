@@ -1,0 +1,47 @@
+/* AttributeIQ product details: one theme-independent component (2026-12-09).
+   "link" (default): an underlined text link in the theme's own font and colour opens a window
+   on the same page with highlights, specifications and questions & answers.
+   "rows": closed rows. Everything is in the page HTML, so search engines and AI assistants read it,
+   and every word is one click away for shoppers. */
+.hygaar-geo { margin: 12px 0; }
+.hygaar-geo__open { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: 6px;
+  cursor: pointer; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.hygaar-geo__open:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.hygaar-geo__open svg { width: 1em; height: 1em; flex-shrink: 0; }
+
+.hygaar-geo__dialog { box-sizing: border-box; padding: 0; border: 0; border-radius: 12px;
+  width: min(640px, calc(100vw - 32px)); max-width: none; max-height: min(85vh, 820px);
+  background: #fff; color: #1a1a1a; color-scheme: light; font: inherit; line-height: 1.5;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28); }
+.hygaar-geo__dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
+.hygaar-geo__sheet { box-sizing: border-box; max-height: inherit; overflow: auto; padding: 0 24px 24px; }
+.hygaar-geo__top { position: sticky; top: 0; z-index: 1; display: flex; align-items: flex-start;
+  justify-content: space-between; gap: 16px; padding: 20px 0 12px; background: #fff; border-bottom: 1px solid #ececec; }
+.hygaar-geo__title { margin: 0; font-size: 1.05em; font-weight: 600; }
+.hygaar-geo__close { all: unset; cursor: pointer; font-size: 1.6em; line-height: 1; padding: 0 4px; color: inherit; }
+.hygaar-geo__close:focus-visible { outline: 2px solid currentColor; }
+@media (max-width: 640px) {
+  .hygaar-geo__dialog { width: 100vw; margin: auto 0 0; border-radius: 16px 16px 0 0; max-height: 88vh; }
+  .hygaar-geo__sheet { padding: 0 18px 20px; }
+}
+
+.hygaar-geo__section { padding-top: 18px; }
+.hygaar-geo__h { margin: 0 0 10px; font-size: 0.78em; font-weight: 600; letter-spacing: 0.06em;
+  text-transform: uppercase; opacity: 0.7; }
+.hygaar-geo__list { margin: 0; padding-left: 1.1em; }
+.hygaar-geo__list li + li { margin-top: 4px; }
+.hygaar-geo__specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 20px; margin: 0; }
+.hygaar-geo__specs dt { font-size: 0.8em; opacity: 0.7; }
+.hygaar-geo__specs dd { margin: 2px 0 0; font-weight: 500; }
+.hygaar-geo__qa + .hygaar-geo__qa { margin-top: 12px; }
+.hygaar-geo__qa p { margin: 0; }
+.hygaar-geo__q { font-weight: 600; margin-bottom: 2px; }
+
+.hygaar-geo__row { border-bottom: 1px solid rgba(127, 127, 127, 0.25); }
+.hygaar-geo__row:first-child { border-top: 1px solid rgba(127, 127, 127, 0.25); }
+.hygaar-geo__row > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 14px 0; font-weight: 600; cursor: pointer; list-style: none; }
+.hygaar-geo__row > summary::-webkit-details-marker { display: none; }
+.hygaar-geo__row > summary::after { content: "+"; font-weight: 400; font-size: 1.2em; line-height: 1; }
+.hygaar-geo__row[open] > summary::after { content: "−"; }
+.hygaar-geo__row > .hygaar-geo__body { padding: 0 0 16px; }

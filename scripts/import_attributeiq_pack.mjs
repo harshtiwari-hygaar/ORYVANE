@@ -67,6 +67,12 @@ if (fs.existsSync(path.join(packDir, "manifest.json"))) {
   }
 }
 
+// The open/close script must be served as its own file (frameworks don't run scripts inside inserted HTML).
+const jsSrc = path.join(packDir, "templates", "agent-block.js");
+const jsDir = path.join(root, "public", "attributeiq");
+fs.mkdirSync(jsDir, { recursive: true });
+if (fs.existsSync(jsSrc)) fs.copyFileSync(jsSrc, path.join(jsDir, "agent-block.js"));
+
 fs.writeFileSync(outFile, JSON.stringify(out, null, 2) + "\n");
 console.log(
   out.pack

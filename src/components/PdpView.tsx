@@ -43,7 +43,14 @@ function resolveSwatchColor(name: string): string {
   return "#64748b";
 }
 
-export function PdpView({ product }: { product: Product }) {
+export function PdpView({
+  product,
+  attributeIqHtml,
+}: {
+  product: Product;
+  attributeIqHtml?: string | null;
+}) {
+
   const router = useRouter();
   const { addItem } = useCart();
 
@@ -337,6 +344,13 @@ export function PdpView({ product }: { product: Product }) {
                 Buy Now
               </button>
             </div>
+
+            {attributeIqHtml && (
+              <div
+                className="attributeiq-details mt-4 text-sm text-gray-900"
+                dangerouslySetInnerHTML={{ __html: attributeIqHtml }}
+              />
+            )}
 
             {/* Delivery PIN Checker */}
             <div className="delivery-box mt-6 rounded-lg border border-gray-200 p-4">

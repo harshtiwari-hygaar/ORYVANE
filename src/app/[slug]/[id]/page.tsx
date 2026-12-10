@@ -90,15 +90,8 @@ export default async function ProductDetailPage({
 
       <div className="mx-auto max-w-7xl px-4 py-6">
         {/* Main PDP Interactive + Server Content */}
-        <PdpView product={product} />
-
-        {/* AttributeIQ approved details: closed rows, server-rendered (pack rule 2) */}
-        {approved?.html && (
-          <section
-            className="attributeiq-details mt-10"
-            dangerouslySetInnerHTML={{ __html: approved.html }}
-          />
-        )}
+        {/* AttributeIQ approved details render under the Add to Bag buttons (server-rendered HTML) */}
+        <PdpView product={product} attributeIqHtml={approved?.html} />
 
         {/* Server-rendered Recommendations (Section 4.4 upgrade over JS-only #pdp-lazy) */}
         <section id="pdp-lazy" className="mt-14 space-y-12 border-t border-gray-200 pt-10">
