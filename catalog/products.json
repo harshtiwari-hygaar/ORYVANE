@@ -5923,13 +5923,13 @@
     ],
     "pricing": {
       "currency": "INR",
-      "sale_price": 1749,
-      "sale_price_formatted": "₹1,749",
-      "sale_price_decimal": "1749.00",
+      "sale_price": 1699,
+      "sale_price_formatted": "₹1,699",
+      "sale_price_decimal": "1699.00",
       "mrp": 3499,
       "mrp_formatted": "₹3,499",
-      "discount_percent": 50,
-      "discount_label": "-50%",
+      "discount_percent": 51,
+      "discount_label": "-51%",
       "tax_label": "Inclusive of all taxes"
     },
     "colours": [
@@ -6274,7 +6274,7 @@
         "site_name": "ORYVANE",
         "title": "Men Khaki Mid Rise Straight Fit Chinos | ORYVANE",
         "description": "Buy Men Khaki Mid Rise Straight Fit Chinos online at ORYVANE. Discover a great selection of online.",
-        "price_amount": "1749.00",
+        "price_amount": "1699.00",
         "price_currency": "INR"
       }
     },
