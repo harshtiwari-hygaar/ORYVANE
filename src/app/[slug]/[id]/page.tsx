@@ -7,6 +7,7 @@ import {
 } from "@/lib/catalog";
 import { getSiteUrl } from "@/lib/siteConfig";
 import { buildOrganizationJsonLd, buildProductJsonLd } from "@/lib/seo";
+import { getAttributeIq, mergeProductJsonLd } from "@/lib/attributeiq";
 import { JsonLd } from "@/components/JsonLd";
 import { PdpView } from "@/components/PdpView";
 import { ProductCard } from "@/components/ProductCard";
@@ -33,10 +34,11 @@ export async function generateMetadata({
   if (!match) return {};
   const { product } = match;
   const siteUrl = getSiteUrl();
+  const approvedSeo = getAttributeIq(product.sku)?.seo;
 
   return {
-    title: product.seo.title,
-    description: product.seo.description,
+    title: approvedSeo?.title || product.seo.title,
+    description: approvedSeo?.description || product.seo.description,
     keywords: product.seo.keywords,
     robots: product.seo.robots,
     alternates: {
@@ -64,7 +66,11 @@ export default async function ProductDetailPage({
   const canonicalUrl = `${siteUrl}${product.url_path}`;
 
   const orgLd = buildOrganizationJsonLd(siteUrl);
-  const productLd = buildProductJsonLd(product, siteUrl, isMasterRoute);
+  const approved = getAttributeIq(product.sku);
+  const productLd = mergeProductJsonLd(
+    buildProductJsonLd(product, siteUrl, isMasterRoute),
+    approved
+  );
 
   const youMayLike = getProductsByNs(product.related.you_may_like);
   const completeLook = getProductsByNs(product.related.complete_the_look);
@@ -85,6 +91,14 @@ export default async function ProductDetailPage({
       <div className="mx-auto max-w-7xl px-4 py-6">
         {/* Main PDP Interactive + Server Content */}
         <PdpView product={product} />
+
+        {/* AttributeIQ approved details: closed rows, server-rendered (pack rule 2) */}
+        {approved?.html && (
+          <section
+            className="attributeiq-details mt-10"
+            dangerouslySetInnerHTML={{ __html: approved.html }}
+          />
+        )}
 
         {/* Server-rendered Recommendations (Section 4.4 upgrade over JS-only #pdp-lazy) */}
         <section id="pdp-lazy" className="mt-14 space-y-12 border-t border-gray-200 pt-10">

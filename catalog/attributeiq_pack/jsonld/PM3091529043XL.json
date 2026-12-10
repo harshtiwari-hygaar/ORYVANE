@@ -1,0 +1,155 @@
+{
+  "sku": "PM3091529043XL",
+  "url": "https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html",
+  "name": "Men Yellow Solid Long Sleeve Shirt",
+  "@type": "Product",
+  "brand": {
+    "name": "ORYVANE",
+    "@type": "Brand"
+  },
+  "image": [
+    "https://oryvane-beta.vercel.app/images/products/8905875714132/8905875714125-9.jpg"
+  ],
+  "@context": "https://schema.org",
+  "description": "This men’s solid yellow shirt is crafted from a woven cotton and linen blend for a breathable and light feel. It features a structured shirt collar, a buttoned front closure, and a single chest patch pocket for practical use. The design is finished with a rounded hemline and full-length sleeves, offering a polished look suitable for casual workdays, travel, or social events.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Fit",
+      "value": "Regular fit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Color",
+      "value": "YELLOW, PEACH ORANGE, AQUA BLUE, MINT GREEN, OLIVE GREEN, NATURAL BEIGE"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fabric",
+      "value": "woven fabric"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Gender",
+      "value": "Men"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pattern",
+      "value": "Solid"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Occasion",
+      "value": "casual workdays, travel, or social occasions"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Age group",
+      "value": "Adult"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Hem style",
+      "value": "Rounded hemline"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Size range",
+      "value": "S, M, L, XL, XXL, XXXL"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Style code",
+      "value": "8905875714132"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Collar type",
+      "value": "Shirt collar"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Composition",
+      "value": "85% Cotton + 15% Linen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pocket count",
+      "value": "Single chest patch pocket"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sleeve style",
+      "value": "Regular sleeves"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Transparency",
+      "value": "Opaque"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sleeve length",
+      "value": "Long sleeves"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fit and details",
+      "value": "Solid; Long sleeves; Shirt collar; Buttoned front closure; Single chest patch pocket; Rounded hemline"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Secondary colour",
+      "value": "peach orange, aqua blue, mint green, olive green, natural beige"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Country of origin",
+      "value": "India"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Care",
+      "value": "Machine wash cold, Do not bleach, Tumble dry low, Warm iron if needed, Do not dry clean, Wash and dry inside out with like colors, Mild detergent is recommended, Do not iron on decorations"
+    }
+  ],
+  "@id": "https://oryvane-beta.vercel.app/men-yellow-solid-long-sleeve-shirt/8905875714132.html#product",
+  "subjectOf": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the material of this shirt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "This shirt is made from a woven fabric blend of 85% cotton and 15% linen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How should I care for this garment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Machine wash cold and inside out with like colors using mild detergent. Tumble dry low and use a warm iron if needed, but do not bleach, do not dry clean, and do not iron on decorations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this shirt have any pockets?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, it features a single chest patch pocket."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What kind of hem does this shirt have?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The shirt is designed with a rounded hemline."
+        }
+      }
+    ]
+  }
+}

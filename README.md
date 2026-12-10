@@ -33,3 +33,14 @@ npx next start -p 3099
 # 3. Run full parity & Schema.org verification against running server
 python .\scripts\compare.py --base-url http://127.0.0.1:3099
 ```
+
+## AttributeIQ approved details (delivery pack)
+
+Product pages show approved details from AttributeIQ: the SEO title and meta description, three folded rows under the product ("Product details", "Specifications", "Questions & answers"), and the approved specifications and Q&A merged into the page's single Product JSON-LD. The store's own price, stock, URL, images and variant group stay as they are. Products that aren't in the pack are unchanged.
+
+To update after new approvals:
+
+1. AttributeIQ → Enrichment → open the batch → **Download developer pack**.
+2. Unzip it and replace the whole `catalog/attributeiq_pack/` folder with the unzipped `attributeiq_pack_vN` folder (keep the folder name `attributeiq_pack`).
+3. Commit and push. Vercel runs `npm run build`, which first runs `scripts/import_attributeiq_pack.mjs` to turn the pack into `catalog/attributeiq.json` (generated, not committed). Locally, `npm run import-pack` does the same.
+4. In AttributeIQ, open each product → **Check live page** to confirm what AI assistants can now read.

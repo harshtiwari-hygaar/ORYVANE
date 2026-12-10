@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "pack_version": 4,
+  "created_at": "2026-12-10T05:48:11.699158+00:00",
+  "workspace": "ORYVANE",
+  "product_count": 5,
+  "scope": {
+    "batch_id": "113",
+    "category": "all",
+    "sku_ids": []
+  },
+  "files": [
+    "README.md",
+    "changes_since_v3.csv",
+    "client_input_needed.csv",
+    "csv/faqs.csv",
+    "csv/seo_meta.csv",
+    "csv/shopify_category_attributes.csv",
+    "csv/specs.csv",
+    "html/PM2086340AA0200030.html",
+    "html/PM210007071530.html",
+    "html/PM3091529043XL.html",
+    "html/PM4027231999S.html",
+    "html/PM5010800255S.html",
+    "jsonld/PM2086340AA0200030.json",
+    "jsonld/PM210007071530.json",
+    "jsonld/PM3091529043XL.json",
+    "jsonld/PM4027231999S.json",
+    "jsonld/PM5010800255S.json",
+    "manifest.json",
+    "products.jsonl",
+    "provenance.csv",
+    "suggestions.csv",
+    "templates/agent-block.html",
+    "templates/agent-block.liquid"
+  ]
+}

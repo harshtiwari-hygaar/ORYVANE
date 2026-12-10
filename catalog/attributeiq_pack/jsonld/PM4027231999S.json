@@ -1,0 +1,140 @@
+{
+  "sku": "PM4027231999S",
+  "url": "https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html",
+  "name": "Men Black All Over Print Quilted Puffer Jacket",
+  "@type": "Product",
+  "brand": {
+    "name": "ORYVANE",
+    "@type": "Brand"
+  },
+  "image": [
+    "https://oryvane-beta.vercel.app/images/products/8905875534792/8905875534792-9.JPG"
+  ],
+  "@context": "https://schema.org",
+  "description": "This Men's Black Quilted Puffer Jacket by ORYVANE is designed for warmth and comfort during the winter season. It features a high-neck style with a full front zip closure and a subtle all-over tonal print with a text-inspired design. Crafted from 100% polyester, the jacket includes ribbed cuffs and a ribbed hem to help lock in heat while providing a structured regular fit. Two side welt pockets offer space for essentials or hand warmth during cold weather.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Fit",
+      "value": "Regular fit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Color",
+      "value": "WHITE, BLACK"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fabric",
+      "value": "quilted polyester"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Gender",
+      "value": "Men"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Season",
+      "value": "winter"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Closure",
+      "value": "Front zip closure"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pattern",
+      "value": "All-over tonal print featuring a subtle text-inspired design"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Occasion",
+      "value": "casual"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Age group",
+      "value": "adult"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Size range",
+      "value": "S, M, L, XL, XXL, XXXL"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Collar type",
+      "value": "High neck"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Composition",
+      "value": "100% Polyester"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pocket count",
+      "value": "Two side welt pockets"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sleeve length",
+      "value": "full sleeve"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fit and details",
+      "value": "All-over tonal print featuring a subtle text-inspired design; High neck; Front zip closure; Two side welt pockets; Ribbed Hem & Cuffs,Regular fit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Country of origin",
+      "value": "India"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Care",
+      "value": "Machine wash cold, Do not bleach, Tumble dry low, Warm iron if needed, Do not dry clean, Wash and dry inside out with like colors, Mild detergent is recommended, Do not iron on decorations"
+    }
+  ],
+  "@id": "https://oryvane-beta.vercel.app/men-black-all-over-print-quilted-puffer-jacket/8905875534792.html#product",
+  "subjectOf": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the material of this puffer jacket?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The jacket is made from 100% polyester."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How should I wash this jacket?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Machine wash cold with a mild detergent, wash and dry inside out with like colors. Tumble dry low and use a warm iron if needed, but do not iron on decorations or dry clean."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this jacket have pockets?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, it features two side welt pockets."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What kind of fit does this jacket have?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is designed in a regular fit to allow for ease of movement."
+        }
+      }
+    ]
+  }
+}

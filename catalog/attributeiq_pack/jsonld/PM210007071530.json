@@ -1,0 +1,140 @@
+{
+  "sku": "PM210007071530",
+  "url": "https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html",
+  "name": "Men Khaki Mid Rise Straight Fit Chinos",
+  "@type": "Product",
+  "brand": {
+    "name": "ORYVANE",
+    "@type": "Brand"
+  },
+  "image": [
+    "https://oryvane-beta.vercel.app/images/products/8905875545361/8905875545354-9.jpg"
+  ],
+  "@context": "https://schema.org",
+  "description": "These Men’s khaki chinos offer a balance between smart and casual styles with a timeless straight-leg silhouette. Crafted from a breathable cotton-blend fabric with 2% spandex for stretch, they feature a clean front design and a classic mid-rise fit. The pants are equipped with four functional pockets and a secure zip fly with a single-button closure. Designed for versatility, these solid beige trousers transition easily from professional office settings to weekend outings.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Fit",
+      "value": "Straight Fit"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Rise",
+      "value": "Mid Rise"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Color",
+      "value": "LIGHT KHAKI GREEN"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fabric",
+      "value": "cotton-blend fabric"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Gender",
+      "value": "Men"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Closure",
+      "value": "zip fly with a single-button closure"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Occasion",
+      "value": "casual"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Age group",
+      "value": "adult"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Leg style",
+      "value": "Straight leg"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Belt loops",
+      "value": "Yes"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Size range",
+      "value": "28, 30, 32, 34, 36, 38, 40"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Composition",
+      "value": "98% Cotton + 2% Spandex"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pocket count",
+      "value": "4"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fit and details",
+      "value": "Mid Rise; Regular Thigh; Slim Knee; Slim Leg; Stretchable; 2 slant front pockets, 2 back welt pockets"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Country of origin",
+      "value": "India"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Stretch percentage",
+      "value": "2% Spandex"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Care",
+      "value": "Machine wash cold, Do not bleach, Tumble dry low, Warm iron if needed, Do not dry clean, Wash and dry inside out with like colours, Mild detergent is recommended, Do not iron on decorations"
+    }
+  ],
+  "@id": "https://oryvane-beta.vercel.app/men-khaki-mid-rise-straight-fit-chinos/8905875545361.html#product",
+  "subjectOf": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the material composition of these chinos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "These chinos are made from 98% cotton and 2% spandex."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many pockets do these pants have?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "These pants have a total of four pockets: two slant side pockets and two back welt pockets."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the rise and leg style of this garment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "These trousers feature a mid-rise waist and a straight-leg style."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How should I wash these chinos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Machine wash cold with mild detergent, wash and dry inside out with like colors. Do not bleach, tumble dry low, and use a warm iron if needed."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{%- comment -%}
+  AttributeIQ product details, for Shopify stores without the HyGaar app.
+  Add once: Online Store, Themes, Customize, open a product, then Add block (or Add section),
+  Custom Liquid, paste this code, Save. Any place on the product page works, for example under
+  the Add to cart button.
+  Switches below: change true or false (or the words in quotes), then Save.
+    display              link = an underlined link that opens a window with all details
+                         rows = closed rows on the page
+    link_text            words of the link; leave empty for an automatic label
+    show_highlights      approved highlights
+    show_specifications  verified specifications and care
+    show_faqs            approved questions and answers
+    show_details         the approved product text (off: your own description already shows it)
+    add_product_summary  hidden summary for search engines and AI assistants, with live price and stock
+  Nothing here changes your title, description, price or stock.
+{%- endcomment -%}
+{%- liquid
+  assign display = 'link'
+  assign link_text = ''
+  assign show_highlights = true
+  assign show_specifications = true
+  assign show_faqs = true
+  assign show_details = false
+  assign add_product_summary = true
+
+  assign geo = product.metafields.hygaar_geo
+  assign hygaar_highlights = geo.bullet_points.value
+  assign hygaar_specs = geo.specifications.value
+  assign hygaar_care = geo.care_instructions.value
+  assign hygaar_faqs = geo.faqs.value
+  assign hygaar_details = geo.pdp_content.value
+  assign hygaar_close = '}'
+
+  assign has_highlights = false
+  if show_highlights and hygaar_highlights != blank
+    assign has_highlights = true
+  endif
+  assign has_specs = false
+  if show_specifications and hygaar_specs != blank
+    assign has_specs = true
+  endif
+  assign has_faqs = false
+  if show_faqs and hygaar_faqs != blank
+    assign has_faqs = true
+  endif
+  assign has_details = false
+  if show_details and hygaar_details != blank
+    assign has_details = true
+  endif
+
+  if link_text == blank
+    assign link_text = 'View more product details'
+    if has_specs and has_faqs
+      assign link_text = 'View specifications & FAQs'
+    elsif has_specs
+      assign link_text = 'View full specifications'
+    elsif has_faqs
+      assign link_text = 'View product FAQs'
+    endif
+  endif
+
+  if display == 'rows'
+    assign open_a = '<details class="hygaar-geo__row"><summary>'
+    assign open_b = '</summary><div class="hygaar-geo__body">'
+    assign shut = '</div></details>'
+  else
+    assign open_a = '<section class="hygaar-geo__section"><h3 class="hygaar-geo__h">'
+    assign open_b = '</h3>'
+    assign shut = '</section>'
+  endif
+-%}
+{%- if add_product_summary and geo.product_jsonld.value != blank -%}
+  {%- capture hygaar_offers -%}"offers":[{%- for variant in product.variants -%}{"@type":"Offer","price":{{ variant.price | divided_by: 100.0 | json }},"priceCurrency":{{ cart.currency.iso_code | json }},"availability":"https://schema.org/{% if variant.available %}InStock{% else %}OutOfStock{% endif %}","url":{{ request.origin | append: variant.url | json }}{% if variant.sku != blank %},"sku":{{ variant.sku | json }}{% endif %}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]{%- endcapture -%}
+  <script type="application/ld+json">{{ geo.product_jsonld.value | strip | remove_last: hygaar_close }},"@id":{{ product.url | prepend: request.origin | append: '#product' | json }},{{ hygaar_offers }}{{ hygaar_close }}</script>
+{%- endif -%}
+{%- if has_highlights or has_specs or has_faqs or has_details -%}
+{%- capture hygaar_sections -%}
+  {%- if has_highlights -%}{{ open_a }}Highlights{{ open_b }}<ul class="hygaar-geo__list">{%- for h in hygaar_highlights -%}<li>{{ h | escape }}</li>{%- endfor -%}</ul>{{ shut }}{%- endif -%}
+  {%- if has_specs -%}{{ open_a }}Specifications{{ open_b }}<dl class="hygaar-geo__specs">{%- for pair in hygaar_specs -%}<div><dt>{{ pair[0] | replace: '_', ' ' | capitalize | escape }}</dt>{%- assign hygaar_v = pair[1] | append: '' -%}<dd>{{ hygaar_v | slice: 0 | upcase | escape }}{{ hygaar_v | slice: 1, 500 | escape }}</dd></div>{%- endfor -%}{%- if hygaar_care != blank -%}<div><dt>Care</dt><dd>{{ hygaar_care | escape }}</dd></div>{%- endif -%}</dl>{{ shut }}{%- endif -%}
+  {%- if has_faqs -%}{{ open_a }}Questions &amp; answers{{ open_b }}{%- for faq in hygaar_faqs -%}<div class="hygaar-geo__qa"><p class="hygaar-geo__q">{{ faq.question | escape }}</p><p>{{ faq.answer | escape }}</p></div>{%- endfor -%}{{ shut }}{%- endif -%}
+  {%- if has_details -%}{{ open_a }}About this product{{ open_b }}<p>{{ hygaar_details | escape | newline_to_br }}</p>{{ shut }}{%- endif -%}
+{%- endcapture -%}
+<div class="hygaar-geo" data-hygaar-geo-block>
+  {%- if display == 'rows' -%}
+    {{ hygaar_sections }}
+  {%- else -%}
+    <button type="button" class="hygaar-geo__open" data-hygaar-geo-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>{{ link_text | escape }}</button>
+    <dialog class="hygaar-geo__dialog" aria-labelledby="hygaar-geo-title-{{ product.id }}">
+      <div class="hygaar-geo__sheet">
+        <div class="hygaar-geo__top"><p class="hygaar-geo__title" id="hygaar-geo-title-{{ product.id }}">{{ product.title | escape }}</p><button type="button" class="hygaar-geo__close" data-hygaar-geo-close aria-label="Close">&times;</button></div>
+        {{ hygaar_sections }}
+      </div>
+    </dialog>
+  {%- endif -%}
+</div>
+<style>/* AttributeIQ product details: one theme-independent component (2026-12-09).
+   "link" (default): an underlined text link in the theme's own font and colour opens a window
+   on the same page with highlights, specifications and questions & answers.
+   "rows": closed rows. Everything is in the page HTML, so search engines and AI assistants read it,
+   and every word is one click away for shoppers. */
+.hygaar-geo { margin: 12px 0; }
+.hygaar-geo__open { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: 6px;
+  cursor: pointer; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.hygaar-geo__open:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.hygaar-geo__open svg { width: 1em; height: 1em; flex-shrink: 0; }
+
+.hygaar-geo__dialog { box-sizing: border-box; padding: 0; border: 0; border-radius: 12px;
+  width: min(640px, calc(100vw - 32px)); max-width: none; max-height: min(85vh, 820px);
+  background: #fff; color: #1a1a1a; color-scheme: light; font: inherit; line-height: 1.5;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28); }
+.hygaar-geo__dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
+.hygaar-geo__sheet { box-sizing: border-box; max-height: inherit; overflow: auto; padding: 0 24px 24px; }
+.hygaar-geo__top { position: sticky; top: 0; z-index: 1; display: flex; align-items: flex-start;
+  justify-content: space-between; gap: 16px; padding: 20px 0 12px; background: #fff; border-bottom: 1px solid #ececec; }
+.hygaar-geo__title { margin: 0; font-size: 1.05em; font-weight: 600; }
+.hygaar-geo__close { all: unset; cursor: pointer; font-size: 1.6em; line-height: 1; padding: 0 4px; color: inherit; }
+.hygaar-geo__close:focus-visible { outline: 2px solid currentColor; }
+@media (max-width: 640px) {
+  .hygaar-geo__dialog { width: 100vw; margin: auto 0 0; border-radius: 16px 16px 0 0; max-height: 88vh; }
+  .hygaar-geo__sheet { padding: 0 18px 20px; }
+}
+
+.hygaar-geo__section { padding-top: 18px; }
+.hygaar-geo__h { margin: 0 0 10px; font-size: 0.78em; font-weight: 600; letter-spacing: 0.06em;
+  text-transform: uppercase; opacity: 0.7; }
+.hygaar-geo__list { margin: 0; padding-left: 1.1em; }
+.hygaar-geo__list li + li { margin-top: 4px; }
+.hygaar-geo__specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 20px; margin: 0; }
+.hygaar-geo__specs dt { font-size: 0.8em; opacity: 0.7; }
+.hygaar-geo__specs dd { margin: 2px 0 0; font-weight: 500; }
+.hygaar-geo__qa + .hygaar-geo__qa { margin-top: 12px; }
+.hygaar-geo__qa p { margin: 0; }
+.hygaar-geo__q { font-weight: 600; margin-bottom: 2px; }
+
+.hygaar-geo__row { border-bottom: 1px solid rgba(127, 127, 127, 0.25); }
+.hygaar-geo__row:first-child { border-top: 1px solid rgba(127, 127, 127, 0.25); }
+.hygaar-geo__row > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 14px 0; font-weight: 600; cursor: pointer; list-style: none; }
+.hygaar-geo__row > summary::-webkit-details-marker { display: none; }
+.hygaar-geo__row > summary::after { content: "+"; font-weight: 400; font-size: 1.2em; line-height: 1; }
+.hygaar-geo__row[open] > summary::after { content: "−"; }
+.hygaar-geo__row > .hygaar-geo__body { padding: 0 0 16px; }</style>
+<script>(function () {
+  /* Opens and closes the AttributeIQ details window. Theme-independent: it only uses the
+     browser's own <dialog> (Esc closes it; a click outside the sheet closes it). The text is
+     already in the page HTML; this script never changes it. */
+  document.querySelectorAll("[data-hygaar-geo-block]").forEach(function (block) {
+    if (block.getAttribute("data-hygaar-geo-ready")) return;
+    block.setAttribute("data-hygaar-geo-ready", "true");
+    var dialog = block.querySelector("dialog");
+    var opener = block.querySelector("[data-hygaar-geo-open]");
+    if (!dialog || !opener) return;
+    function close() {
+      if (typeof dialog.close === "function") dialog.close(); else dialog.removeAttribute("open");
+      opener.focus();
+    }
+    opener.addEventListener("click", function () {
+      if (typeof dialog.showModal === "function") { if (!dialog.open) dialog.showModal(); }
+      else dialog.setAttribute("open", "");
+    });
+    dialog.addEventListener("click", function (e) {
+      if (e.target === dialog || (e.target.closest && e.target.closest("[data-hygaar-geo-close]"))) close();
+    });
+  });
+})();</script>
+{%- endif -%}

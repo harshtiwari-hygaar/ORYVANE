@@ -19,3 +19,6 @@ out/
 Thumbs.db
 __pycache__/
 *.pyc
+
+# Generated from catalog/attributeiq_pack/ before each build
+/catalog/attributeiq.json
