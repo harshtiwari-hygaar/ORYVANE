@@ -18,6 +18,11 @@ const lato = Lato({
 
 const siteUrl = getSiteUrl();
 
+// HyGaar attribution (AttributeIQ → Distribution → Attribution). The tracking address comes from Vercel's
+// NEXT_PUBLIC_HYGAAR_TRACKING_URL so a new address needs only a redeploy, not a code change.
+const HYGAAR_TRACKING_URL = (process.env.NEXT_PUBLIC_HYGAAR_TRACKING_URL || "https://communal-subtle-turtle.ngrok-free.app").replace(/\/+$/, "");
+const HYGAAR_SITE = "ws_VUrbthS07UKF8_P7PzFLcQ";
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   icons: {
@@ -45,8 +50,13 @@ export default function RootLayout({
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <script async src={`${HYGAAR_TRACKING_URL}/t/hy.js`} data-site={HYGAAR_SITE} data-consent="auto"></script>
       </head>
       <body className="flex min-h-screen flex-col bg-white text-gray-900">
+        <noscript>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`${HYGAAR_TRACKING_URL}/t/p.gif?s=${HYGAAR_SITE}`} alt="" width="1" height="1" style={{ display: "none" }} />
+        </noscript>
         <CartProvider>
           <Header />
           <main id="maincontent" className="flex-1">
