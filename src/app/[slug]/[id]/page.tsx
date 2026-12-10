@@ -79,9 +79,12 @@ export default async function ProductDetailPage({
     <>
       <meta property="og:type" content={product.seo.og.type} />
       <meta property="og:site_name" content={product.seo.og.site_name} />
-      <meta property="og:title" content={product.seo.og.title} />
+      <meta property="og:title" content={approved?.seo?.title || product.seo.og.title} />
       <meta property="og:url" content={canonicalUrl} />
-      <meta property="og:description" content={product.seo.og.description} />
+      <meta
+        property="og:description"
+        content={approved?.seo?.description || product.seo.og.description}
+      />
       <meta property="og:price:amount" content={product.seo.og.price_amount} />
       <meta property="og:price:currency" content={product.seo.og.price_currency} />
 
