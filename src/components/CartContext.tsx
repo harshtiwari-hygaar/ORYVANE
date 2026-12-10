@@ -1,8 +1,11 @@
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
+import { hy } from "@/lib/hy";
 
 export interface CartItem {
+  /** Catalog SKU: the ID AttributeIQ knows the product by (sales are matched to products with it). */
+  sku?: string;
   ean: string;
   mpn: string;
   url_path: string;
@@ -78,6 +81,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   }, [items, hydrated]);
 
   const addItem = (item: Omit<CartItem, "quantity">, qty = 1) => {
+    hy("add_to_cart", { item_id: item.sku || item.ean, value: item.price * qty, currency: "INR",
+      items: [{ item_id: item.sku || item.ean, quantity: qty, price: item.price }] });
     setItems((prev) => {
       const idx = prev.findIndex(
         (x) =>
@@ -126,6 +131,10 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   };
 
   const saveOrder = (order: OrderRecord) => {
+    hy("purchase", {
+      order_id: order.orderId, value: order.subtotal, currency: "INR",
+      items: order.items.map((i) => ({ item_id: i.sku || i.ean, quantity: i.quantity, price: i.price })),
+    });
     setLastOrder(order);
     try {
       localStorage.setItem(ORDER_KEY, JSON.stringify(order));

@@ -85,6 +85,7 @@ export function PdpView({
 
   const handleAddToCart = () => {
     addItem({
+      sku: product.sku,
       ean: product.ean,
       mpn: product.mpn,
       url_path: product.url_path,
@@ -101,6 +102,7 @@ export function PdpView({
 
   const handleBuyNow = () => {
     addItem({
+      sku: product.sku,
       ean: product.ean,
       mpn: product.mpn,
       url_path: product.url_path,

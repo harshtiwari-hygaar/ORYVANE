@@ -1,14 +1,23 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ShieldCheck } from "lucide-react";
 import { useCart } from "@/components/CartContext";
+import { hy } from "@/lib/hy";
 
 export default function CheckoutPage() {
   const router = useRouter();
   const { items, subtotal, clearCart, saveOrder } = useCart();
+  // HyGaar attribution: checkout started (once per visit to this page, only with something in the bag).
+  const checkoutTracked = useRef(false);
+  useEffect(() => {
+    if (checkoutTracked.current || !items.length) return;
+    checkoutTracked.current = true;
+    hy("begin_checkout", { value: items.reduce((n, i) => n + i.price * i.quantity, 0), currency: "INR",
+      items: items.map((i) => ({ item_id: i.sku || i.ean, quantity: i.quantity, price: i.price })) });
+  }, [items]);
 
   const [fullName, setFullName] = useState("Aarav Sharma");
   const [email, setEmail] = useState("aarav.sharma@example.com");
