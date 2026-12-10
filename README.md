@@ -44,3 +44,7 @@ To update after new approvals:
 2. Unzip it and replace the whole `catalog/attributeiq_pack/` folder with the unzipped `attributeiq_pack_vN` folder (keep the folder name `attributeiq_pack`).
 3. Commit and push. Vercel runs `npm run build`, which first runs `scripts/import_attributeiq_pack.mjs` to turn the pack into `catalog/attributeiq.json` (generated, not committed). It also copies the pack's `templates/agent-block.js` to `public/attributeiq/` (loaded once in `src/app/layout.tsx`); the pack's `templates/agent-block.css` is imported there too. Locally, `npm run import-pack` does the same.
 4. In AttributeIQ, open each product → **Check live page** to confirm what AI assistants can now read.
+
+## Price & stock file for AttributeIQ
+
+`/feeds/prices.csv` lists every product's price and stock (`item_id,price,sale_price,currency,availability`), built from the same catalog the pages show, so feed prices always match the visible price. In AttributeIQ: Distribution → Syndication → Data sources → add this URL as a price file for India. AttributeIQ reads it every 30 minutes; products not imported into AttributeIQ are skipped.
